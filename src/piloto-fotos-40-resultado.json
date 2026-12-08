@@ -1,0 +1,364 @@
+[
+ {
+  "qb": "QB-351",
+  "parte": "SL-45DC PRO",
+  "pagina": "https://allomatic.net/product/sl-45-dc-pro/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/sl-45dc-render.jpg",
+  "manual": "https://allomatic.net/wp-content/uploads/2025/12/DC-PRO-SLIDE-MANUAL-10.2025.pdf",
+  "coincide": true,
+  "nota": "Página oficial de All-O-Matic (allomatic.net; allomatic.com es otra empresa, de transmisiones). Render 1200x1200 en fondo blanco. Manual DC PRO de oct-2025; hay otro para equipos de 2024 o antes."
+ },
+ {
+  "qb": "QB-134",
+  "parte": "811LMX",
+  "pagina": "https://www.liftmaster.com/single-button-programmable-dip-remote/p/811LMXMC",
+  "imagen": "https://embed.widencdn.net/img/cgi/vqvuxcrtzv/2048px/811LM_hero_1.png",
+  "manual": "https://cgi.widen.net/content/dqgt68ujbk/original/114-5685-000.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "La página es del 811LMX; LiftMaster usa allí la misma foto del cuerpo 811LM (archivo 811LM_hero). Imagen 2048x2048."
+ },
+ {
+  "qb": "QB-332",
+  "parte": "PR-K1S1-A",
+  "pagina": "https://www.seco-larm.com/product/pr-k1s1-a/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/PR-K1S1-A_600x600.png",
+  "manual": null,
+  "coincide": true,
+  "nota": "La página dice que se venden en paquetes de diez. La mayor disponible es 600x600. Seco-Larm bloquea los scripts (403): carga en navegador, no al descargarla desde un servidor."
+ },
+ {
+  "qb": "QB-674",
+  "parte": "SPM055P-WP-F (sin confirmar)",
+  "pagina": "https://solartechpower.com/product/spm055p-wp-f/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Solartech tiene 4 variantes del 55 W (SPM055P-F, -N, -WP-F, -WP-N) y ninguna se llama solo SPM055P. La foto es la de SPM055P-WP-F: confirmar con All-O-Matic cuál variante es. | 8-dic: la imagen era la ficha técnica, no una foto del panel; se descartó.",
+  "imagen_rechazada": "https://solartechpower.com/WordPress/wp-content/uploads/2023/04/SPM055P-WP-F.jpg"
+ },
+ {
+  "qb": "QB-913",
+  "parte": "OPYN-4G-IBK-US",
+  "pagina": "https://www.aesglobalus.com/opyn",
+  "imagen": "https://static.wixstatic.com/media/ad9cc9_8f4e7f2a3a7940bd92eec8ad819e35e4~mv2.jpg",
+  "manual": null,
+  "coincide": true,
+  "nota": "Sitio de AES Global en EE. UU. (aes-global.com está parqueado). Allí el kit figura como OPYN-4G-IBK-US: misma descripción (capucha negra, luz blanca, módem 4G y fuente). Imagen 1000x1000. Sin manual en el sitio."
+ },
+ {
+  "qb": "QB-327",
+  "parte": "DP-266-1C7Q",
+  "pagina": "https://www.seco-larm.com/product/dp-266-1c7q/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/DP-266-1C7Q_220310_1440x1440.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2020/12/MI_DP-266-1C7Q_220930.pdf",
+  "coincide": true,
+  "nota": "Seco-Larm lo marca como DESCONTINUADO. Imagen 1440x1440. Seco-Larm bloquea los scripts (403); las URL se comprobaron en navegador."
+ },
+ {
+  "qb": "QB-424",
+  "parte": "NXG-300",
+  "pagina": "https://getnexx.com/products/nexx-smart-wi-fi-garage-door-controller-nxg-300",
+  "imagen": "https://cdn.shopify.com/s/files/1/1956/9869/products/NXG300-ShopifyProduct.png?v=1637779506",
+  "manual": null,
+  "coincide": true,
+  "nota": "El fabricante es Nexx (getnexx.com), no All-O-Matic; el SKU de la página es NXG-300. Imagen 1050x704. Sin manual PDF en la página."
+ },
+ {
+  "qb": "QB-916",
+  "parte": "EL00C-RAD-KT",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "No hay página oficial con este número: el sitio de AES en EE. UU. no lista los kits e-Loop por número de parte (aes-global.com está parqueado y aesglobal.com redirige a una página dudosa). Solo aparece en distribuidores."
+ },
+ {
+  "qb": "QB-501",
+  "parte": "IRB-MON2-HD-GREY (EMX-1915-1)",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/irb-mon2/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/10274-IRB-MON2-HD-GREY-Optional-Aluminum-Hood-Accessory.png",
+  "manual": null,
+  "coincide": true,
+  "nota": "EMX lo nombra IRB-MON2-HD-GREY y lo muestra en las páginas de IRB-MON2 e IRB-4X2: es la misma capucha gris que la tienda llama IRB-MON2-4X2-HD-GREY. Imagen 1080x1080."
+ },
+ {
+  "qb": "QB-390",
+  "parte": "AML-1200B (sin confirmar)",
+  "pagina": "https://allomatic.net/product/gate-operator-magnetic-lock/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/09/mag-lock-render.jpg",
+  "manual": "https://allomatic.net/wp-content/uploads/2022/09/mag-logck-AML-1200-manual.pdf",
+  "coincide": false,
+  "nota": "La página es genérica («Mag Lock»). AML-1200B solo aparece en el nombre del PDF del dibujo, no en el texto, y no se puede confirmar que la foto sea el kit con transformador y soporte Z."
+ },
+ {
+  "qb": "QB-98",
+  "parte": "CSW24UL",
+  "pagina": "https://www.liftmaster.com/csw24ul-24vdc-swing-gate-operator/p/CSW24UL",
+  "imagen": "https://embed.widencdn.net/img/cgi/gjfbqv3s7g/2048px/CSW24UL_hero_1.png",
+  "manual": "https://cgi.widen.net/content/g5vfstqguk/original/0139380.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. La página trae manuales por fecha de fabricación: revisar cuál aplica a la unidad."
+ },
+ {
+  "qb": "QB-102",
+  "parte": "892LT",
+  "pagina": "https://www.liftmaster.com/892lt-remote-control/p/892LTMC",
+  "imagen": "https://embed.widencdn.net/img/cgi/bbi9bbbczg/2048px/892LT_hero_1.png",
+  "manual": "https://cgi.widen.net/content/g5zedirjm6/original/114a3935.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. El manual es de 892LT/894LT."
+ },
+ {
+  "qb": "QB-128",
+  "parte": "AK-11",
+  "pagina": "https://linear-solutions.com/product/exterior-digital-keypad/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/AK-11.jpg",
+  "manual": "https://www.linear-solutions.com/wp-content/uploads/AK-11.pdf",
+  "coincide": true,
+  "nota": "Sitio oficial de Nice/Linear (linear-solutions.com). Imagen 800x600 en el CDN de Linear. nortekcontrol.com no responde (error TLS)."
+ },
+ {
+  "qb": "QB-489",
+  "parte": "2600-102",
+  "pagina": "https://www.doorking.com/?s=2600-102",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "DoorKing no tiene página ni foto para este repuesto: la búsqueda en su sitio no da resultados."
+ },
+ {
+  "qb": "QB-912",
+  "parte": "RB-4G-US (kit AES) / router Robustel R1511",
+  "pagina": "https://robustel.com/product/r1511/",
+  "imagen": "https://robustel.com/wp-content/uploads/2025/09/Robustel-R1511-1v2.png",
+  "manual": null,
+  "coincide": false,
+  "nota": "El kit RB-4G-US no aparece en el sitio de AES. La foto es del router R1511 en la página de Robustel, que no confirma la versión EC25-AF para Norteamérica ni muestra lo que trae el kit."
+ },
+ {
+  "qb": "QB-136",
+  "parte": "828LM",
+  "pagina": "https://www.liftmaster.com/liftmaster-internet-gateway/p/G828LMMC",
+  "imagen": "https://embed.widencdn.net/img/cgi/0rdyktcpzp/2048px/828LM_hero_1.png",
+  "manual": "https://cgi.widen.net/content/xw4y4jvhnm/original/114-5781-000.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. El PDF es la guía de inicio rápido (Quick Start)."
+ },
+ {
+  "qb": "QB-915",
+  "parte": "EL00C-K",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Igual que los demás e-Loop: no hay página oficial de AES con este número de parte."
+ },
+ {
+  "qb": "QB-127",
+  "parte": "PGN-42 (sin confirmar el sufijo BM)",
+  "pagina": "https://platinumasi.com/product/pgn-42/",
+  "imagen": "https://platinumasi.com/wp-content/uploads/2019/05/pgn-42.png",
+  "manual": null,
+  "coincide": false,
+  "nota": "El sitio oficial es platinumasi.com (platinumaccess.com no existe). La página dice PGN-42 (pedestal de 42 pulgadas para montar sobre base), no PGN-42BM. Es probable que sea el mismo, pero no está confirmado. Imagen pequeña (433x287)."
+ },
+ {
+  "qb": "QB-176",
+  "parte": "MG1300",
+  "pagina": "https://www.liftmaster.com/mg1300-maglock/p/MG1300",
+  "imagen": "https://embed.widencdn.net/img/cgi/akagfxhidw/2048px/MG1300_HERO_1.png",
+  "manual": "https://cgi.widen.net/content/gfklne9v7o/original/0150688.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. El PDF es el manual del propietario del MG1300."
+ },
+ {
+  "qb": "QB-497",
+  "parte": "800-95-02 (RAM 100 INT'L, sin confirmar)",
+  "pagina": "https://www.ramsetinc.com/ram100",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/11377a96-2d90-4475-bb58-bcc3818ca650/R100+COVER_MASTER.jpg",
+  "manual": "https://static1.squarespace.com/static/661ede637debc2217e01eaa1/t/666a629f53ea68250d162076/1719949826852/R100-1000-5500-MANUAL-7TH.pdf",
+  "coincide": false,
+  "nota": "El sitio oficial (ramsetinc.com; ramsetgate.com redirige a California Gate, otra empresa) solo tiene el RAM 100 AC con UL. Ni la versión internacional ni el número 800-95-02 aparecen. Foto 2500x2500 y manual del modelo RAM 100/1000/5500 AC."
+ },
+ {
+  "qb": "QB-137",
+  "parte": "893MAX",
+  "pagina": "https://www.liftmaster.com/893max-universal-gate-and-garage-door-opener-remote/p/G893MAXMC",
+  "imagen": "https://embed.widencdn.net/img/cgi/3ttq1ozgvq/2048px/893MAX_hero_1.png",
+  "manual": "https://cgi.widen.net/content/ercz26qibb/original/114a3930.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. El manual cubre 890MAX, 893MAX y 895MAX."
+ },
+ {
+  "qb": "QB-334",
+  "parte": "SK-1123-SDQ",
+  "pagina": "https://www.seco-larm.com/product/sk-1123-sdq/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/SK-1123-SDQ_230810_1440x1440.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2020/12/MI_SK-1123-SxQ_230816.pdf",
+  "coincide": true,
+  "nota": "Imagen 1440x1440. El manual de instalación cubre la serie SK-1123-SxQ. Seco-Larm bloquea los scripts (403); las URL se comprobaron en navegador."
+ },
+ {
+  "qb": "QB-261",
+  "parte": "800-60-02",
+  "pagina": "https://www.ramsetinc.com/ram100",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Ramset lo nombra solo en la tabla de repuestos del RAM 100 AC («Transformer, 115/230VAC to 24VAC»). No tiene foto."
+ },
+ {
+  "qb": "QB-910",
+  "parte": "OPYN-IP-IBK-US",
+  "pagina": "https://www.aesglobalus.com/opyn",
+  "imagen": "https://static.wixstatic.com/media/ad9cc9_7932d980b88c4004bb80b2ac428e93ba~mv2.jpg",
+  "manual": null,
+  "coincide": true,
+  "nota": "La galería de la página de OPYN tiene la foto con el título exacto OPYN-IP-IBK-US. Imagen 1000x1000. Sin manual en el sitio."
+ },
+ {
+  "qb": "QB-458",
+  "parte": "VKP1-LM (sin confirmar)",
+  "pagina": "https://www.liftmaster.com/myq-smart-garage-video-keypad/p/VKP1-LMMC",
+  "imagen": "https://embed.widencdn.net/img/cgi/pp4xvsqx7n/2048px/lm-vkp-gallery-2.png",
+  "manual": "https://cgi.widen.net/content/cdb3n4m1on/original/114-5890-000.pdf?u=mcyivk&download=true",
+  "coincide": false,
+  "nota": "La tienda no tiene número de parte. Lo más cercano es el VKP1-LM, la versión para instaladores con soporte giratorio, pero no está confirmado que sea el mismo kit. Imagen del teclado sobre fondo blanco, 2048x2560."
+ },
+ {
+  "qb": "QB-987",
+  "parte": "EL00C-RAD-K",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "No hay página oficial de AES con este número de parte (ver EL00C-RAD-KT)."
+ },
+ {
+  "qb": "QB-126",
+  "parte": "PGN-72 Direct Burial (sin confirmar el sufijo DB)",
+  "pagina": "https://platinumasi.com/product/pgn-72/",
+  "imagen": "https://platinumasi.com/wp-content/uploads/2019/05/PGN-72.jpg",
+  "manual": null,
+  "coincide": false,
+  "nota": "La página dice PGN-72, pedestal de 72 pulgadas para enterrar directo (Direct Burial). DB casi seguro quiere decir eso, pero el número exacto no aparece. Imagen pequeña (485x321)."
+ },
+ {
+  "qb": "QB-838",
+  "parte": "3830SCMG",
+  "pagina": "https://lockeyusa.com/product/3830/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2020/07/3830MG.jpg",
+  "manual": "https://lockeyusa.com/wp-content/uploads/2020/02/3830-3835-Instructions-Template.pdf",
+  "coincide": true,
+  "nota": "La página trae el acabado Satin Chrome Marine Grade (SCMG); la foto es la principal (3830MG.jpg), de 500x500. Ojo: «-DC» es la versión de doble combinación."
+ },
+ {
+  "qb": "QB-5",
+  "parte": "800-95-03 (RAM 1000 INT'L, sin confirmar)",
+  "pagina": "https://www.ramsetinc.com/ram1000ac",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/c6e0358f-8de6-40d7-ad7f-d0b6ffd9c37d/RAM+1000_5500+COVER_MASTER.jpg",
+  "manual": "https://static1.squarespace.com/static/661ede637debc2217e01eaa1/t/666a629f53ea68250d162076/1719949826852/R100-1000-5500-MANUAL-7TH.pdf",
+  "coincide": false,
+  "nota": "Ramset solo publica el RAM 1000 AC (con UL). Ni la versión internacional ni el número 800-95-03 aparecen. La foto es la de RAM 1000/5500."
+ },
+ {
+  "qb": "QB-159",
+  "parte": "894LT",
+  "pagina": "https://www.liftmaster.com/894lt-remote-control/p/894LTMC",
+  "imagen": "https://embed.widencdn.net/img/cgi/9gniag4w4c/2048px/894LT_hero_1.png",
+  "manual": "https://cgi.widen.net/content/g5zedirjm6/original/114a3935.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. El manual es de 892LT/894LT."
+ },
+ {
+  "qb": "QB-103",
+  "parte": "KPW250",
+  "pagina": "https://www.liftmaster.com/kpw250-wireless-keypad/p/KPW250MC",
+  "imagen": "https://embed.widencdn.net/img/cgi/8e8chb186k/2048px/KPW250_hero_1.png",
+  "manual": "https://cgi.widen.net/content/jfdigtsl4v/original/0137534.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. El manual del propietario cubre KPW5 y KPW250."
+ },
+ {
+  "qb": "QB-781",
+  "parte": "SOL-SPM030M-WP",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Solartech no tiene un panel monocristalino SPM030M en su sitio, solo los policristalinos SPM030P (-A, -BP, -F, -WP-F, -WP-N). Sin foto."
+ },
+ {
+  "qb": "QB-121",
+  "parte": "Platinum WiFi (Wifi-go)",
+  "pagina": "https://platinumasi.com/platinum-wifi-gate-opener-user-manual/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Platinum no tiene página de producto ni foto del «Wifi-go». Hay un «Platinum WiFi Gate Opener User Manual» (https://platinumasi.com/wp-content/uploads/2026/08/Platinum-WIFI-Gate-Opener-User-Manual061024.pdf), pero no se pudo confirmar que sea este modelo."
+ },
+ {
+  "qb": "QB-1015",
+  "parte": "EL00IG-RAD-K",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "No hay página oficial de AES con este número de parte (ver EL00C-RAD-KT)."
+ },
+ {
+  "qb": "QB-866",
+  "parte": "2830JBMG",
+  "pagina": "https://lockeyusa.com/product/2830/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2021/12/LKY-2830JBMG.jpg",
+  "manual": "https://lockeyusa.com/wp-content/uploads/2020/01/2830-2835-Installation-Instructions-updated-1.8.2020-reduced.pdf",
+  "coincide": true,
+  "nota": "Foto con el número exacto en el nombre (LKY-2830JBMG), 800x800."
+ },
+ {
+  "qb": "QB-729",
+  "parte": "9100-380 (sin confirmar)",
+  "pagina": "https://www.doorking.com/gate-operators/9100-slide-gate-operator/",
+  "imagen": null,
+  "manual": "https://www.doorking.com/wp-content/uploads/2018/08/9100-065-D-9-24.pdf",
+  "coincide": false,
+  "nota": "La página es de toda la serie 9100 y no nombra la 9100-380 (tapa metálica). La única foto es el equipo instalado, con tapa que parece de polipropileno (la 9100-385), y no tiene fondo blanco: no se usó. El manual sí es del modelo 9100."
+ },
+ {
+  "qb": "QB-109",
+  "parte": "MCS308911 (modelo 308911)",
+  "pagina": "https://linear-solutions.com/product/visor-transmitter/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42016664-332.jpeg",
+  "manual": "https://s3.niceforyou.support/products/MCS308911/10029379_Rev-A_INSTR_INSTL_MC3089_1CH_TX.pdf",
+  "coincide": true,
+  "nota": "La página dice «Model 308911 1-Channel Visor Transmitter», Multi-Code de 300 MHz con 10 DIP; la ruta del manual lleva MCS308911. Imagen 1000x1000."
+ },
+ {
+  "qb": "QB-104",
+  "parte": "KPW5",
+  "pagina": "https://www.liftmaster.com/kpw5-key-card-access-system/p/KPW5MC",
+  "imagen": "https://embed.widencdn.net/img/cgi/6odhfkfbrd/2048px/KPW5_hero_1.png",
+  "manual": "https://cgi.widen.net/content/jfdigtsl4v/original/0137534.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048. El manual del propietario cubre KPW5 y KPW250."
+ },
+ {
+  "qb": "QB-778",
+  "parte": "SPM150P-WP-F",
+  "pagina": "https://solartechpower.com/product/spm150p-wp-f/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Coincide con el SOL-SPM150P-WP-F de la descripción. Imagen 922x493. Sin PDF en la página. | 8-dic: la imagen era la ficha técnica, no una foto del panel; se descartó.",
+  "imagen_rechazada": "https://solartechpower.com/WordPress/wp-content/uploads/2023/04/SPM150P-WP-F.jpg"
+ },
+ {
+  "qb": "QB-917",
+  "parte": "EL00M-K",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "No hay página oficial de AES con este número de parte (ver EL00C-RAD-KT)."
+ }
+]

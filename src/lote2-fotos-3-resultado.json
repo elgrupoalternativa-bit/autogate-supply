@@ -1,0 +1,371 @@
+[
+ {
+  "qb": "QB-561",
+  "parte": "SK-3133-PPQ",
+  "pagina": "https://www.seco-larm.com/product/sk-3133-ppq/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/SK-3133-PPQ_180807_1440x1440.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2020/12/MI_SK-3133-PPQ_240405.pdf",
+  "coincide": true,
+  "nota": "Página oficial del SK-3133-PPQ; foto 1440px fondo transparente."
+ },
+ {
+  "qb": "QB-106",
+  "parte": "LA400DCS",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "LA400DCS no aparece en liftmaster.com (la URL del modelo redirige al inicio). Sin foto oficial verificable."
+ },
+ {
+  "qb": "QB-280",
+  "parte": "HDSL24UL",
+  "pagina": "https://www.liftmaster.com/24vdc-heavy-duty-variable-speed-slide-gate-operator/p/HDSL24UL",
+  "imagen": "https://embed.widencdn.net/img/cgi/dee2lduv9w/1200px/HDSL24ULC1200.png",
+  "manual": "https://cgi.widen.net/content/tsfipdggph/original/114-5331-000.pdf",
+  "coincide": true,
+  "nota": "Página oficial HDSL24UL; foto 1200px; manual de instalación en inglés."
+ },
+ {
+  "qb": "QB-96",
+  "parte": "RSL12UL",
+  "pagina": "https://www.liftmaster.com/rsl12ul/p/RSL12UL",
+  "imagen": "https://embed.widencdn.net/img/cgi/invgzfuuo0/1200px/RSL12UL_hero_1.png",
+  "manual": "https://cgi.widen.net/content/qhikcjfok6/original/01-39379.pdf",
+  "coincide": true,
+  "nota": "Página oficial RSL12UL; foto 1200px; manual de instalación en inglés."
+ },
+ {
+  "qb": "QB-19",
+  "parte": "RAM 2000",
+  "pagina": "https://www.ramsetinc.com/ram2000ac",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/ad9e31a1-face-4929-94e4-1c5b03307429/RAM+2000+COVER_MASTER.jpg",
+  "manual": "https://www.ramsetinc.com/s/RAM2000SMANUAL.pdf",
+  "coincide": true,
+  "nota": "Ramset tiene RAM 2000 AC y RAM 2000 DC (misma carcasa y misma foto). El producto no dice cuál; se usó la página AC. Confirmar versión. Foto 2500px fondo blanco."
+ },
+ {
+  "qb": "QB-752",
+  "parte": "4302-312",
+  "pagina": null,
+  "imagen": null,
+  "manual": "https://www.doorking.com/wp-content/uploads/2020/04/4302-065-L-1-25.pdf",
+  "coincide": false,
+  "nota": "El manual oficial de DoorKing (4302 115 VAC) confirma P/N 4302-312 = Deluxe Control Box, pero no hay página ni foto oficial del producto. Sin foto."
+ },
+ {
+  "qb": "QB-474",
+  "parte": "K77-36541",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "K77-36541 no aparece en liftmaster.com. Sin foto oficial."
+ },
+ {
+  "qb": "QB-492",
+  "parte": "312HM",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "312HM no aparece en liftmaster.com (redirige al inicio). Sin foto oficial."
+ },
+ {
+  "qb": "QB-785",
+  "parte": "MCS307010",
+  "pagina": "https://linear-solutions.com/product/key-ring-transmitter-2/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42417705-166.jpeg",
+  "manual": "https://s3.niceforyou.support/products/MCS307010/214946%20_Rev-D_INSTR_INSTL_MC307010_MICRO-TX.pdf",
+  "coincide": true,
+  "nota": "La página dice \"Model 307010\" y su manual está bajo MCS307010 (MCS = prefijo Multi-Code). Foto 1000px fondo blanco."
+ },
+ {
+  "qb": "QB-295",
+  "parte": "MCS414001",
+  "pagina": "https://linear-solutions.com/product/visor-transmitter-3/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42417596-164.jpeg",
+  "manual": "https://s3.niceforyou.support/products/MCS414001/215642_Rev-D_INSTR_INSTL_MC4140_4%20CH_TX.pdf",
+  "coincide": true,
+  "nota": "La página dice \"Model 414001\" y su manual está bajo MCS414001. Foto 1000px fondo blanco."
+ },
+ {
+  "qb": "QB-657",
+  "parte": "EXA-2000 (AAE00331)",
+  "pagina": "https://linear-solutions.com/product/directional-remote-antenna/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42367385-166.jpeg",
+  "manual": "https://www.linear-solutions.com/wp-content/uploads/EXA-2000.pdf",
+  "coincide": true,
+  "nota": "La página muestra EXA-2000 y AAE00331. Foto 1000px fondo blanco."
+ },
+ {
+  "qb": "QB-337",
+  "parte": "SK-919T1-GBQ",
+  "pagina": "https://www.seco-larm.com/product/sk-919t1-gbq/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2021/05/2_SK-9x9T1-xxQ_600x600_220601.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2022/04/SK-919Tx-xxxx_190125_web.pdf",
+  "coincide": true,
+  "nota": "Página oficial del SK-919T1-GBQ; la foto es la de la familia SK-9x9T1 que usa esa misma página (600px). El PDF es la hoja de instrucciones de la serie SK-919Tx."
+ },
+ {
+  "qb": "QB-519",
+  "parte": "1400-080",
+  "pagina": "https://www.doorking.com/accessories/lock-boxes/",
+  "imagen": "https://www.doorking.com/wp-content/uploads/2014/02/DKS-Doorking-lock-box-fire-pad.webp",
+  "manual": null,
+  "coincide": false,
+  "nota": "La página de cajas de DoorKing tiene la foto de la caja Fire Dept con candado, pero NO muestra el número 1400-080 (solo aparece en su guía de precios PDF). Foto candidata de 700px; revisar antes de usar."
+ },
+ {
+  "qb": "QB-214",
+  "parte": "CAP2D",
+  "pagina": "https://www.liftmaster.com/cap2d-connected-access-portal-2-door-controller/p/CAP2D",
+  "imagen": "https://embed.widencdn.net/img/cgi/ft3yk91ifb/1200px/CAP2D_left_2.png",
+  "manual": "https://cgi.widen.net/content/zfpqz4sth4/original/114a4982.pdf",
+  "coincide": true,
+  "nota": "Página oficial CAP2D. Se eligió la vista izquierda: la foto principal trae un sello de premio pegado."
+ },
+ {
+  "qb": "QB-354",
+  "parte": "MCS420001",
+  "pagina": "https://linear-solutions.com/product/wireless-keypad-2/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42016786-332.jpeg",
+  "manual": "https://s3.niceforyou.support/products/MCS420001/216559_Rev-C_INSTR_INSTL_MC4200.pdf",
+  "coincide": true,
+  "nota": "La página dice \"Model 420001\" y su manual está bajo MCS420001. Foto 1000px fondo blanco."
+ },
+ {
+  "qb": "QB-446",
+  "parte": "3326-26A",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Es una tarjeta HID (clamshell), no un producto de LiftMaster; no hay página oficial de LiftMaster con ese número. Sin foto."
+ },
+ {
+  "qb": "QB-335",
+  "parte": "SK-1123-SPQ",
+  "pagina": "https://www.seco-larm.com/product/sk-1123-spq/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/SK-1123-SPQ_230810_1440x1440.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2020/12/MI_SK-1123-SxQ_230816.pdf",
+  "coincide": true,
+  "nota": "Página oficial del SK-1123-SPQ; foto 1440px fondo transparente."
+ },
+ {
+  "qb": "QB-653",
+  "parte": "LPR-2",
+  "pagina": "https://allomatic.net/product/lpr-2-loop-rack-prime-vd-1-detector/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/09/LPR-2_PR-VD1_2022-web.jpg",
+  "manual": null,
+  "coincide": true,
+  "nota": "Página oficial de All-O-Matic (LPR-2 + Prime VD-1). La foto muestra el rack LPR-2 con el detector VD-1 puesto. La página no tiene manual en PDF."
+ },
+ {
+  "qb": "QB-616",
+  "parte": "DSP-19",
+  "pagina": "https://diablocontrols.com/store/access/dsp-19/",
+  "imagen": "https://diablocontrols.com/wp-content/uploads/dsp-19-750x750-front-left-top-5e22591f68f09-2.jpg",
+  "manual": "https://diablocontrols.com/wp-content/uploads/dsp19-man-d-5fd7f1cc1ed87-1.pdf",
+  "coincide": true,
+  "nota": "Fabricante real: Diablo Controls (no LiftMaster). Foto 750px. Ojo: diablocontrols.com bloquea programas tipo curl; la imagen sí abre en navegador."
+ },
+ {
+  "qb": "QB-355",
+  "parte": "DSP-7LP",
+  "pagina": "https://diablocontrols.com/store/access/dsp-7lp/",
+  "imagen": "https://diablocontrols.com/wp-content/uploads/8.png",
+  "manual": null,
+  "coincide": true,
+  "nota": "Fabricante real: Diablo Controls (no Platinum). Foto pequeña (500px, poca calidad) con fondo blanco. Solo hay hoja técnica (Diablo-Controls_DSP7LP_CUT_E.pdf), no manual. Bloquea curl; abre en navegador."
+ },
+ {
+  "qb": "QB-500",
+  "parte": "IRB-MON2",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/irb-mon2/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/IMG_1654-scaled.webp",
+  "manual": "https://www.emxaccesscontrolsensors.com/access-controls-folder/manuals/irb-mon2-manual.pdf",
+  "coincide": true,
+  "nota": "Página oficial IRB-MON2; foto 2560px fondo blanco (webp)."
+ },
+ {
+  "qb": "QB-24",
+  "parte": "NIR-50-325",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/nir-50-325/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/NIR-50-325-KIT.png",
+  "manual": "https://www.emxaccesscontrolsensors.com/access-controls-folder/manuals/nir-50-325.pdf",
+  "coincide": true,
+  "nota": "Página oficial NIR-50-325; foto del kit 2400px fondo blanco."
+ },
+ {
+  "qb": "QB-154",
+  "parte": "K1D6761-1CC",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "K1D6761-1CC no aparece en liftmaster.com. Sin foto oficial."
+ },
+ {
+  "qb": "QB-131",
+  "parte": "AELD",
+  "pagina": "https://www.liftmaster.com/aeld-loop-detector/p/AELD",
+  "imagen": "https://embed.widencdn.net/img/cgi/qs8kqd7qhe/1200px/AELD_HERO_1.png",
+  "manual": "https://cgi.widen.net/content/ho3utqdotq/original/0150969.pdf",
+  "coincide": true,
+  "nota": "Página oficial AELD; foto 1200px; manual del propietario."
+ },
+ {
+  "qb": "QB-971",
+  "parte": "AL 25-14 (75-39284)",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Ni AL25-14 ni 75-39284 aparecen en liftmaster.com. Sin foto oficial."
+ },
+ {
+  "qb": "QB-129",
+  "parte": "LOOPDETLM",
+  "pagina": "https://www.liftmaster.com/loopdetlm-loop-detector/p/LOOPDETLM",
+  "imagen": "https://embed.widencdn.net/img/cgi/ssqsnuef8y/1200px/LOOPDETLM_hero_1.png",
+  "manual": null,
+  "coincide": true,
+  "nota": "Página oficial LOOPDETLM; foto 1200px. La página no trae manual en PDF."
+ },
+ {
+  "qb": "QB-802",
+  "parte": "RPC-24DJ",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "RPC-24DJ no aparece en ramsetinc.com (su catálogo de accesorios no lo tiene). Sin foto."
+ },
+ {
+  "qb": "QB-992",
+  "parte": null,
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Sin número de parte. solartechpower.com no tiene un panel de 20W a 24V identificable (solo la serie SPM020P). Sin foto."
+ },
+ {
+  "qb": "QB-1074",
+  "parte": "SOL-SPC030M-F",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "SPC030M-F no está en el catálogo de solartechpower.com (solo SPM030P, policristalinos). Sin foto."
+ },
+ {
+  "qb": "QB-217",
+  "parte": "PTM-12",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/ptm/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/PTM_V2_600x600-e1616089340379.png",
+  "manual": "https://www.emxaccesscontrolsensors.com/access-controls-folder/manuals/ptm.pdf",
+  "coincide": true,
+  "nota": "EMX lo llama PTM-12 (12 VDC/AC) en la página del PTM; \"PTM-12V\" es la forma del distribuidor. Foto pequeña (300px), fondo transparente."
+ },
+ {
+  "qb": "QB-483",
+  "parte": "APOW3",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "APOW3 no aparece en liftmaster.com. Sin foto oficial."
+ },
+ {
+  "qb": "QB-192",
+  "parte": "K94-37236",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "K94-37236 no aparece en liftmaster.com. Sin foto oficial."
+ },
+ {
+  "qb": "QB-555",
+  "parte": "ES20-12C",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "El fabricante es MK Battery (no Platinum). mkbattery.com tiene una URL del ES20-12C pero muestra otro contenido (Deka Duration), sin foto del modelo. Sin foto."
+ },
+ {
+  "qb": "QB-182",
+  "parte": "SOL-24V-20CS",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "platinumasi.com no publica productos solares ni este número. Sin foto."
+ },
+ {
+  "qb": "QB-377",
+  "parte": "SOL-120W",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "platinumasi.com no publica este panel. Sin foto."
+ },
+ {
+  "qb": "QB-382",
+  "parte": "SOL-MTK-125W",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "platinumasi.com no publica este soporte. Sin foto."
+ },
+ {
+  "qb": "QB-787",
+  "parte": "HPM50U-AZP",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "HPM-50U no está en el catálogo de solartechpower.com. Sin foto."
+ },
+ {
+  "qb": "QB-628",
+  "parte": "DUTT10",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "vikingaccess.com no publica repuestos ni el DUTT10. Sin foto."
+ },
+ {
+  "qb": "QB-437",
+  "parte": "2835 JB",
+  "pagina": "https://lockeyusa.com/product/2835/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2021/01/2835JB.jpg",
+  "manual": "https://lockeyusa.com/wp-content/uploads/2020/01/2830-2835-Installation-Instructions-updated-1.8.2020-reduced.pdf",
+  "coincide": true,
+  "nota": "Página oficial del 2835; foto del acabado JB (negro), combinación sencilla, 2000px fondo blanco. La página llama al acabado negro \"JBMG\"."
+ },
+ {
+  "qb": "QB-26",
+  "parte": "800-80-20 (Ramlock)",
+  "pagina": "https://www.ramsetinc.com/accessories/p/country-feast-set-3nybt-73mww",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/e34b5e04-47a5-4445-9e8d-84152a18392a/2312-Ramset-6963.jpg",
+  "manual": "https://www.ramsetinc.com/s/20250602135816312.pdf",
+  "coincide": false,
+  "nota": "La única chapa magnética de Ramset es la Ramlock (P/N 800-80-20), pero dice 1.000 lb y el producto dice 1.200 lb. Puede ser otro modelo o una versión anterior; revisar antes de usar la foto."
+ },
+ {
+  "qb": "QB-518",
+  "parte": "E-941SA-600",
+  "pagina": "https://www.seco-larm.com/product/e-941sa-600/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/E-941SA-600_220628_1440x1440.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2020/12/MI_E-941Sx-xx00_211025_V260504.pdf",
+  "coincide": false,
+  "nota": "El producto no trae número de parte. La chapa sencilla de 600 lb y 12/24 VDC de Seco-Larm es la E-941SA-600, pero hay variantes (con sensor, LED, etc.). Foto candidata; confirmar el modelo exacto."
+ }
+]

@@ -156,7 +156,42 @@ rep('</style>\n</head>', r'''
 </style>
 </head>''')
 
+# ---------- fotos oficiales del fabricante + manual (8-dic) ----------
+# El bloque «Documentos» de la demo mostraba dos botones de mentira: ahora solo sale si hay manual real.
+rep("<div><b style=\"font-size:15px\">${t('mDocs')}</b><div class=\"docs\" style=\"margin-top:6px\"><span>${t('mManual')}</span><span>${t('mSheet')}</span></div></div>",
+    "${p.man?`<div><b style=\"font-size:15px\">${t('mDocs')}</b><div class=\"docs\" style=\"margin-top:6px\"><a class=\"manual\" href=\"${esc(p.man)}\" target=\"_blank\" rel=\"noopener\">${t('mManual')}</a></div></div>`:''}")
+# Solo fotos de la pagina del fabricante con el mismo numero de parte (o dudosas que Ricardo aprobo a ojo).
+# Las fotos viven en assets/prod/qb-XXX.webp; los resultados de la busqueda en src/*-resultado.json.
+rep("function ph(p){return p.img?",
+    'function ph(p){if(p.foto)return `<img class="prod" src="assets/prod/${p.foto}" alt="${esc(nm(p))}" loading="lazy">`;return p.img?')
+rep("<table class=\"spec\">${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>",
+    "<table class=\"spec\">${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</table>")
+rep('</style>\n</head>', '''
+.card .ph img.prod,.mcard .mph img.prod,.sres .mini img.prod{object-fit:contain;background:#fff;padding:6%}
+.card .ph:has(img.prod),.mcard .mph:has(img.prod){background:#fff}
+.mcard .mph{overflow:hidden}.mcard .mph img.prod{height:300px;max-height:300px}
+@media (max-width:860px){.mcard .mph img.prod{height:170px;max-height:170px}}
+.manual{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--blue-ink);text-decoration:underline;text-underline-offset:3px;min-height:44px}
+</style>
+</head>''')
+
 B.main(tpl=s, salida=os.path.join(RAIZ, 'index.html'), sin_precios=True)
 html = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
+import json, glob
+fotos = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(RAIZ, 'assets', 'prod', '*.webp'))}
+man = {}
+for f in glob.glob(os.path.join(AQUI, '*-resultado.json')):
+    for x in json.load(open(f, encoding='utf-8')):
+        if x.get('manual') and (x.get('coincide') or x['qb'].lower() in fotos):
+            man[x['qb'].lower()] = x['manual']
+m = re.search(r'const P=(\[.*?\]);', html, re.S)
+P = json.loads(m.group(1))
+nf = nm_ = 0
+for q in P:
+    if q['id'] in fotos: q['foto'] = q['id'] + '.webp'; nf += 1
+    if q['id'] in man: q['man'] = man[q['id']]; nm_ += 1
+html = html[:m.start(1)] + json.dumps(P, ensure_ascii=False, separators=(',', ':')) + html[m.end(1):]
+open(os.path.join(RAIZ, 'index.html'), 'w', encoding='utf-8').write(html)
+print('fotos', nf, 'manuales', nm_)
 assert '"pub"' not in html and '"pro":' not in html, 'se colo un precio'
 print('version 1 lista:', len(html) // 1024, 'KB')

@@ -1,0 +1,330 @@
+[
+ {
+  "qb": "QB-561",
+  "sku": "SK-3133-PPQ",
+  "brand": "Seco-Larm",
+  "cat": "access",
+  "en": "Seco-Larm heavy-duty keypad with prox reader (SK-3133-PPQ)",
+  "d": "Seco-Larm Heavy Duty Outdoor Keypad with Proximity Reader. Rugged, stainless-steel construction for outdoor use. Individual keys are backlit. Each code can be 4~8 digits. 12~24 VDC/VAC. New Version with wiegand output."
+ },
+ {
+  "qb": "QB-106",
+  "sku": "LA400DCS",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LA400DCS LiftMaster",
+  "d": "LiftMaster LA400DCS 24VDC Secondary Actuator Arm. Includes 40ft of secondary arm cable."
+ },
+ {
+  "qb": "QB-280",
+  "sku": "HDSL24UL",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LiftMaster 24VDC Heavy-Duty Variable Speed Slide Gate Operator (HDSL24UL)",
+  "d": "HDSL24UL LiftMaster 24VDC Heavy-Duty Variable Speed Slide Gate Operator ideal for heavy gate and extreme applications, 24VDC brushless continuous-duty motor, Max Gate Weight 3,000 lbs, Max Gate Length 75ft, with Battery "
+ },
+ {
+  "qb": "QB-96",
+  "sku": "RSL12UL",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LiftMaster Residential / Light Commercial DC Slide Gate Operator 12VDC w/ BBU. (RSL12UL)",
+  "d": "Liftmaster RSL12UL Residential / Light Commercial Slide Gate Operator. Includes: Receiver with myQ, Security 2.0, 50 remote capacity | Monitored retro-reflective photo eye (LMRRUL) | Standard Hood | 30 ft of #41 Black Ox"
+ },
+ {
+  "qb": "QB-19",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "op",
+  "en": "Ramset RAM 2000 Overhead Operator",
+  "d": "Ramset Ram 2000 INT'L"
+ },
+ {
+  "qb": "QB-752",
+  "sku": "4302-312",
+  "brand": "DoorKing",
+  "cat": "remote",
+  "en": "Doorking Deluxe Control Box for 6004, 6400, 6006 Actuator Arm. (4302-312)",
+  "d": "4302-312 Doorking 120 VAC Deluxe Control Box For The 6004, 6400, 6006 Actuator Arm, Three 115 VAC Convenient Outlets, Includes: Two 3.5Ah Batteries (1801-009), One MicroPLUS/Clik Receiver (8040-080), One Photobeam Sensor"
+ },
+ {
+  "qb": "QB-474",
+  "sku": "K77-36541",
+  "brand": "LiftMaster",
+  "cat": "remote",
+  "en": "K77-36541 LiftMaster Antenna for 850LM Receiver",
+  "d": "K77-36541 LiftMaster Antenna only with Cable Assembly for 850LM Receiver"
+ },
+ {
+  "qb": "QB-492",
+  "sku": "312HM",
+  "brand": "LiftMaster",
+  "cat": "remote",
+  "en": "LiftMaster Universal Coaxial Receiver SEC+ , 315MHz (312HM)",
+  "d": "LiftMaster Sec+ Universal 315mhz Co-ax Receiver. Note: Compatible with 811LMX, 892LT."
+ },
+ {
+  "qb": "QB-785",
+  "sku": "MCS307010",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Linear 1-CHANNEL KEY Ring Micro Multi-code Transmitter MCS307010",
+  "d": "MCS307010 3070 Linear Micro Mini Transmitter, Multi-Code, 300MHz, 1 Button, 10 DIP Switches, Molded-In Hole for Key Ring"
+ },
+ {
+  "qb": "QB-295",
+  "sku": "MCS414001",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Linear 4-CHANNEL Visor Multi-code Transmitter MCS414001",
+  "d": "MCS414001 4140 Linear Visor Transmitter Multi-Code 300MHz, 4-Buttons, two sets of 10 DIP Switches, 1090 and 1099 Receiver Compatible"
+ },
+ {
+  "qb": "QB-657",
+  "sku": "EXA-2000",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Linear Directional Remote Antenna EXA-2000 AAE00331",
+  "d": "AAE00331 EXA-2000 Linear Antenna Receiver F Connector Directional for AE-2 AM DRG D-67, Accesspro. Usually an increase of 20-30% range can be expected."
+ },
+ {
+  "qb": "QB-337",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "remote",
+  "en": "Seco-larm 1-BUTTON, 1-CHANNEL RF Transmitter, Pendandt, 315 MHZ SK-919T1-GBQ",
+  "d": "Seco-Larm 1- Button RF Transmitter for use with all 315MHz Seco-Larm receivers. Pre-coded. Operates up to 500ft (150m). Weatherproof. Replacement batteries available: X-930-096 (CR2032)."
+ },
+ {
+  "qb": "QB-519",
+  "sku": "1400-080",
+  "brand": "DoorKing",
+  "cat": "access",
+  "en": "Doorking Firebox Department Lock BOX (1400-080)",
+  "d": "1400-080 Doorking Fire Department Lock Box, Red, Use With Pad Lock, 4.5\" x 5.38\" and 3.63 Deep, Surface or Post Mount."
+ },
+ {
+  "qb": "QB-214",
+  "sku": "CAP2D",
+  "brand": "LiftMaster",
+  "cat": "access",
+  "en": "LiftMaster Smart Access Door Controller (CAP2D)",
+  "d": "CAP2D LiftMaster Connected Access Portal, 2 Wiegand Inputs, 25,000 local resident capacity, 6,000 local event history (FIFO) offline from host, Multiple, Holiday and hold-open scheduling, compatible Wiegand Input formats"
+ },
+ {
+  "qb": "QB-354",
+  "sku": "MCS420001",
+  "brand": "Nice / Linear",
+  "cat": "access",
+  "en": "Nice Linear Wireless Keypad Multi-code MCS420001",
+  "d": "MCS420001 Linear 4200 Wireless Keypad Multi-Code 300MHz, 12-Button, 10 DIP Switches, Compatible with 1090, 1099 Receivers, Uses 4-Digit Access Codes"
+ },
+ {
+  "qb": "QB-446",
+  "sku": "3326-26A",
+  "brand": "LiftMaster",
+  "cat": "access",
+  "en": "Proximity Card for LiftMaster KPR2000 (3326-26A)",
+  "d": "Proximity Card Clamshell HID 26A H103010MOQ 100 compatible with LiftMaster KPR2000"
+ },
+ {
+  "qb": "QB-335",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "access",
+  "en": "Seco-larm Vandal Resistant Outdoor Access Control Keypad W/ Proximity Reader SK-1123-SPQ",
+  "d": "Seco-Larm Surface-Mount Outdoor Illuminated Stand-Alone Keypad with proximity reader. Weather resistant and vandal resistant. 1100 Users, two outputs, 12~24 VDC/VAC operation. Includes duress, quick code, wrong-code lock"
+ },
+ {
+  "qb": "QB-653",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "safety",
+  "en": "ALL O Matic LPR-2 Plug-in Loop Rack",
+  "d": "LPR-2 All-O-Matic Plug-in Loop Rack, New Design, For All AOM Operators (SL-100ACFP, SL-90DC, SL-45DC, OH-200)"
+ },
+ {
+  "qb": "QB-616",
+  "sku": "DSP-19",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "DIABLO DSP-19 Works w/CSW24UL",
+  "d": "Diablo DSP-19 Low Power Loop and Mini-Loop Vehicle Detector 8-35 Volts DC. The DSP-19 is specifically designed to be installed into a LiftMaster® model CSW24 operator or other models that use the same plug-in loop detect"
+ },
+ {
+  "qb": "QB-355",
+  "sku": "",
+  "brand": "Platinum",
+  "cat": "safety",
+  "en": "Diablo DSP-7LP",
+  "d": "Diablo Det. Loop 10-30 vac/dc LP 1 relay F-Safe. Designed for solar powered applications. Designed to be cross talk free between other similar loops detectors. Plug and play. Switchless and self-adapting to most common i"
+ },
+ {
+  "qb": "QB-500",
+  "sku": "",
+  "brand": "EMX",
+  "cat": "safety",
+  "en": "EMX IRB-MON2",
+  "d": "IRB-MON2 EMX Thru Beam PhotoEye Kit, 12-24VAC/DC, UL325 Compliant, 4 Monitoring Interfaces, 115 Ft. Operating Range. Replaces IRB-MON. Molded in hole for attaching conduit. Detachable terminal blocks. Improved cold weath"
+ },
+ {
+  "qb": "QB-24",
+  "sku": "NIR-50-325",
+  "brand": "EMX",
+  "cat": "safety",
+  "en": "EMX NIR-50-325 Retroreflective Photoeye",
+  "d": "EMX NIR-50-325 Kit w/ Sensor and Reflector Hood. Up to 50ft. (PH is inside the plastic bag, no box)"
+ },
+ {
+  "qb": "QB-154",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "K1D6761-1CC",
+  "d": "LiftMaster Main Control Board for all CSW200 and SL3000 Operators **New 2018 UL 325 compliant and requires Edge Kit"
+ },
+ {
+  "qb": "QB-131",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "LiftMaster Elite Omni Loop Detector Plug In Type (AELD)",
+  "d": "AELD LiftMaster Elite Omni Loop Detector Plug In Type, for use with OmniControl Boards, Specifically designed for use on SL3000, CSW200, and HCT gate operators. Note: Compatible with operators prior 2016."
+ },
+ {
+  "qb": "QB-971",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "Liftmaster AL 25-14 Aluminium Mounting Rail",
+  "d": "LiftMaster AL 25-14 Aluminum Mounting Rail 75-39284 2 pieces for Small Profile Edges (S504AL, S505AL, S506AL)"
+ },
+ {
+  "qb": "QB-129",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "Liftmaster Loopdetlm",
+  "d": "LiftMaster Plug-in Loop Detector 24V DC UL325 2016 compliant\nNote: Not compatible with Platinum operators.\n*SIMILAR TO DSP-19 FOR (CSW24UL) ONLY*"
+ },
+ {
+  "qb": "QB-802",
+  "sku": "RPC-24DJ",
+  "brand": "Ramset",
+  "cat": "safety",
+  "en": "RPC-24DJ Ramset Photoeye",
+  "d": null
+ },
+ {
+  "qb": "QB-992",
+  "sku": "",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "Ameresco/solartech 20W 24V Solar Panel NO Cable",
+  "d": "AMERESCO/SOLARTECH 20W 24V SOLAR PANEL  NO CABLE (21.7X138X.98INCH)"
+ },
+ {
+  "qb": "QB-1074",
+  "sku": "SOL-SPC030M-F",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "Ameresco/solartech Monocrystalline Solar Panel Module 30W 12V (SOL-SPC030M-F)",
+  "d": "Solartech 30-Watt 12V Monocrystalline Solar Panel (SOL-SPC030M-F). Includes pre-installed 0.9-meter extension cable with MC4 connectors (CBL-MC4-0.9M). Ideal for quick and secure connections in off-grid systems."
+ },
+ {
+  "qb": "QB-217",
+  "sku": "PTM-12V",
+  "brand": "EMX",
+  "cat": "power",
+  "en": "EMX PTM-12V 7 DAY Digital Timer",
+  "d": "PTM-12V EMX 7 Day Digital Timer, 12 VAC/VDC Power Supply, 16 Events and 15 Daily Program Combinations, Memory Backup in case of Power Failure, DIN Rail Mount"
+ },
+ {
+  "qb": "QB-483",
+  "sku": "APOW3",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "LiftMaster Plug-In AC Transformer In (APOW3)",
+  "d": "APOW3 LiftMaster Plug In (AC) Transformer In: 120VAC, 50Hz or 60Hz Out: 34V, 1170mA (1.17 Amp), 2 Screw Output, for Model Miracle, LA400, LA500, RSL12U and RSW12U Operators also known as: K76-37251"
+ },
+ {
+  "qb": "QB-192",
+  "sku": "K94-37236",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "LiftMaster Universal Harness kit K94-37236",
+  "d": "LiftMaster Universal Solar Harness Kit (7 AH and 33AH Batteries) for use with: 12V Operators RSL12U, RSW12U, LA412 33AH application, requiring use of solar control Box, and 24V operators LA400, LA500, CSL24UL, CSW24U."
+ },
+ {
+  "qb": "QB-555",
+  "sku": "ES20-12C",
+  "brand": "Platinum",
+  "cat": "power",
+  "en": "MK Battery ES20-12C",
+  "d": "MK Battery ES20-12C. . Maintenance-Free Rechargeable Sealed Lead-Acid battery 20AH 12V. Standby use: 3-5 years. Cyclic Use: High-rate performance. Terminal: F3 (Nut & Bolt). Dimensions: 181 × 76 × 167 mm (7.13\" x 2.99\" x"
+ },
+ {
+  "qb": "QB-182",
+  "sku": "SOL-24V-20CS",
+  "brand": "Platinum",
+  "cat": "power",
+  "en": "Platinum GEL Batteries and Metal Chasis SOL-24V-20CS",
+  "d": "Platinum 24V solar charge system,  incl 2 12V 20AH Gel batteries & metal chassis. NOTE: Use two MK BATTERY ES20-12C batteries for the Platinum SOL-24V-20CS system."
+ },
+ {
+  "qb": "QB-377",
+  "sku": "SOL-120W",
+  "brand": "Platinum",
+  "cat": "power",
+  "en": "Platinum Solar Panel 120W, 24V SOL-120W",
+  "d": "Platinum Solar Panel 120 W, 24V"
+ },
+ {
+  "qb": "QB-382",
+  "sku": "MTK-125W",
+  "brand": "Platinum",
+  "cat": "power",
+  "en": "Platinum Solar Panel Mounting KIT SOL-MTK-125W",
+  "d": "Platinum Solar Panel Mounting Bracket Kit, used for 45W-125W panels at a tilt angle from 0°– 90"
+ },
+ {
+  "qb": "QB-787",
+  "sku": "HPM50U-AZP",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "Solartech/ameresco HPM-50U Side-of-pole Mounting Bracket (HPM50U-AZP)",
+  "d": "Solartech/Ameresco HPM-50U (often referenced as HPM50U-AZP) suitable for side-of-pole, wall or roof mounting bracket. Designed to hold solar panels ranging from approximately 50 to 90 watts. Smaller panels compatibility:"
+ },
+ {
+  "qb": "QB-628",
+  "sku": "10AMP",
+  "brand": "Viking",
+  "cat": "power",
+  "en": "Viking DUTT10 Toroid Transformer (10AMP),",
+  "d": "DUTT10 Viking Toroid Transformer, 10amp, For VA-F1NX, VA-K2NX, VA-E4, VA-G5NX, VA-X9, VA-I8, VA-I770 And VA-X390."
+ },
+ {
+  "qb": "QB-437",
+  "sku": "",
+  "brand": "Lockey",
+  "cat": "lock",
+  "en": "Lockey USA 2835-JB Single Combination (black)",
+  "d": "Lockey USA 2835 Digital Door Lock with a programmable passcode. Lever handle on inside/outside Jet Black Finish. Single Combination."
+ },
+ {
+  "qb": "QB-26",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "lock",
+  "en": "Ramset Magnetic Lock",
+  "d": "Ramset Magnetic Lock. Force: 1200 lb. Current Draw: 12vdc - 500mA, 24 VDC - 250mA.  Includes: Mounting Plate, Z-Bracket and transformer. Compatible w/all operators. NOTE: *Do Not use w/Solar Systems"
+ },
+ {
+  "qb": "QB-518",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "lock",
+  "en": "Seco-larm Electromagnetic Lock 600 LB",
+  "d": "Seco-Larm Maglock Single Door 600 lb 12/24 vdc operation."
+ }
+]

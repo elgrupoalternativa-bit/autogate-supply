@@ -1,0 +1,330 @@
+[
+ {
+  "qb": "QB-101",
+  "sku": "850LM",
+  "brand": "LiftMaster",
+  "cat": "remote",
+  "en": "LiftMaster 850LM universal receiver",
+  "d": "850LM LiftMaster Universal Receiver SEC 2.0, 310MHz or 390MHz, 3 Channels, compatible with 811LMX, 813LMX, 891LM, 893LM, all LT and MAX Remotes, 877LM and 878MAX keypads, supports up to 90 remotes. NOTE:150 ft Range."
+ },
+ {
+  "qb": "QB-742",
+  "sku": "6006-380",
+  "brand": "DoorKing",
+  "cat": "op",
+  "en": "Doorking Swing Gate Operator Only (6006-380)",
+  "d": "6006-380 Doorking Swing Gate Operator Only, 24VDC, Continuous Duty, Up To 25 Cycles Per Hour, Max Gate Capacity 8' / 1600lbs, 16' / 800lbs, 18' / 600lbs, Keyed Release for Manual Operation, Class I & II Applications, UL "
+ },
+ {
+  "qb": "QB-94",
+  "sku": "LA500PKGUL",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LA500PKGUL LiftMaster",
+  "d": "LA500PKGUL LiftMaster Residential / Light Commercial, Single Arm Linear Actuator Package with Battery Backup, 24VDC Continuous Duty, 120/230V Single Phase, Max Gate Weight 1,600 lbs, Max Gate Length 18 ft, Includes MyQ T"
+ },
+ {
+  "qb": "QB-100",
+  "sku": "SL3000501UL",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LiftMaster High Traffic Commercial AC Slide Gate Operator 1/2 HP (SL3000501UL)",
+  "d": "SL3000501UL LiftMaster High Traffic Commercial AC Slide Gate Operator, 110V Single Phase, 1/2HP, Continuous Duty, Max Gate Weight 1,000 lbs, Max Gate Length 50 ft., Includes MyQ Technology, Built-in Security 2.0 Receiver"
+ },
+ {
+  "qb": "QB-97",
+  "sku": "RSW12UL",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "RSW12UL",
+  "d": "LiftMaster RSW12UL Residential / Light Commercial DC Swing Gate Pad Mount Operator 12VDC Continuous Duty, with Battery Backup, Max Gate Weight 1,000 lbs, Max Gate Length 16 ft, Includes MyQ Technology, Built-in Security "
+ },
+ {
+  "qb": "QB-632",
+  "sku": "8069-080",
+  "brand": "DoorKing",
+  "cat": "remote",
+  "en": "Doorking 1 Button MicroPlus 318MHz Transmitter (8069-080)",
+  "d": "8069-080 Doorking 1 Button MicroPlus 318MHz Transmitter, Block-Coded (blocks of 10 only)."
+ },
+ {
+  "qb": "QB-741",
+  "sku": "8060-081",
+  "brand": "DoorKing",
+  "cat": "remote",
+  "en": "Doorking MicroPLUS RF Control Set (8060-081)",
+  "d": "8060-081 Doorking MicroPLUS RF Control Set, 318MHz, Includes One 8040-080 Receiver and Two 8069-080 Transmitters."
+ },
+ {
+  "qb": "QB-536",
+  "sku": "893LM",
+  "brand": "LiftMaster",
+  "cat": "remote",
+  "en": "LiftMaster Three Buttons Visor Transmitter(893LM)",
+  "d": "893LM LiftMaster Visor Transmitter, Security 2.0, 315MHz or 390MHz, 3-Button Remote, Yellow Learn Button, controls a single garage door (or commercial door, gate operator) or MyQ enabled Light Accessory, also known as 89"
+ },
+ {
+  "qb": "QB-257",
+  "sku": "DNR00101",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Linear 1-CHANNEL DELTA-3 Gate Receiver (grd) DNR00101",
+  "d": "GRD Linear Gate Receiver, 310MHz, 1-Channel, 12-30VAC or 10.5-30VDC, 4 Wire, compatible with Linear Delta-3 Transmitters, set by 8 Dip Switches, incl Whip Antenna, 3' of Coaxial Cable, & Bulkhead Connector"
+ },
+ {
+  "qb": "QB-584",
+  "sku": "MCS412001",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Linear 2-CHANNEL Visor Multi-code Transmitter MCS412001",
+  "d": "MCS412001 4120 Multi-Code Linear 2 Buttons Transmitter, 300 MHz, 2 sets of 10 DIP switches, 1090 and 1099 receiver compatible."
+ },
+ {
+  "qb": "QB-495",
+  "sku": "DNT00002A",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Linear DELTA-3 Transmitter 1-CHANNEL Visor DELTA-3 Transmitter DNT00002A (dt)",
+  "d": "DNT00002A DT Linear Delta-3 Transmitter, 310MHz, 1-Button, 8 DIP Switches, Compatible with Linear Delta-3 Receivers, also known as DTC."
+ },
+ {
+  "qb": "QB-384",
+  "sku": "ACT715-ARM",
+  "brand": "LiftMaster",
+  "cat": "remote",
+  "en": "Platinum ACT715-ARM Secondary ARM",
+  "d": "Platinum Secondary, Actuator 40 Feet arm only. Note: Recommended work with Nir-50 EMX & Enforcer Photoeyes, compatible w/LiftMaster and Multicode, receivers and transmitters."
+ },
+ {
+  "qb": "QB-559",
+  "sku": "1508-120",
+  "brand": "DoorKing",
+  "cat": "access",
+  "en": "Doorking Clamshell Card for DK Prox Card Readers (1508-120)",
+  "d": "1508-120 Doorking Clamshell Card for DK Prox Card Readers, Sold In Blocks of 50, Card Numbers May, or May Not Be In Numerical Sequence. Model (standard), for a new application."
+ },
+ {
+  "qb": "QB-740",
+  "sku": "1815-330",
+  "brand": "DoorKing",
+  "cat": "access",
+  "en": "Doorking Proximity Card Reader Mounted On A Surface Mount Enclosure (1815-330)",
+  "d": "1815-330 Doorking DKProx 1815-300 Proximity Card Reader Mounted On A Surface Mount Enclosure, Up To 3\" Read Range, 26-Bit Wiegand Output, 5.25\" x 6.25\"."
+ },
+ {
+  "qb": "QB-658",
+  "sku": "KPW250",
+  "brand": "LiftMaster",
+  "cat": "access",
+  "en": "Liftmaster Replacement Keys for KPW5 & KPW250",
+  "d": "K107A0031 LiftMaster Replacement Keys for KPW5 and KPW250 Keypad. Note: Sell it by pair."
+ },
+ {
+  "qb": "QB-125",
+  "sku": "PA1035",
+  "brand": "Platinum",
+  "cat": "access",
+  "en": "Platinum Keypad PA1035",
+  "d": "Platinum Wireless keypad. Note: Is adaptable to wired and wireless installations. Ok to use w/solar applications."
+ },
+ {
+  "qb": "QB-331",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "access",
+  "en": "Seco-larm Proximity KEY Fobs PR-K1K1-AQ",
+  "d": "Proximity Keyfobs (tags) for use w/all SECO-LARM proximity reader products (PR-112S-A, PR-312S-PQ, SK-2323-SPQ, SK-1323-SPQ, etc.). Small size: 1¼”x1½”x¼” (30x36x8 mm). EM-125. Sold in multiples of 10 (price is for 1 pc)"
+ },
+ {
+  "qb": "QB-920",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "safety",
+  "en": "ALL O Matic AOM-REDK-2 RED EYE 2 Photoelectric",
+  "d": "AOM-REDK-2 All-O-Matic Red Eye 2 Photoelectric Sensor, Visible Red Class2 Laser Beam, 55' Sensing Range, LIGHT ON / DARK ON Options, For Use with Monitored and Non-monitored Applications, Includes 10' Wiring Cable, IP65("
+ },
+ {
+  "qb": "QB-1020",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "safety",
+  "en": "ALL O Matic PRIME-VD2 Digital Loop Detector",
+  "d": "PRIME-VD2 All-O-Matic Prime VD-1 Digital Loop Detector"
+ },
+ {
+  "qb": "QB-363",
+  "sku": "",
+  "brand": "Platinum",
+  "cat": "safety",
+  "en": "Diablo DSP-7",
+  "d": "Diablo DSP-7 Loop Detector 10-30 VAC or VDC, Mini with 7 Positions, Removable Terminal Block, Failsafe. Designed for solar powered applications. Plug and play. Switchless and self-adapting to most common installations. N"
+ },
+ {
+  "qb": "QB-845",
+  "sku": "",
+  "brand": "EMX",
+  "cat": "safety",
+  "en": "EMX Exit Probe 50 FT Lead",
+  "d": "PROBE-50 EMX Probe Only With 50' Lead-In For Carsense Driveway Sensor, Not A Stand-Alone Device, Requires CS101 Detector"
+ },
+ {
+  "qb": "QB-322",
+  "sku": "CS101",
+  "brand": "EMX",
+  "cat": "safety",
+  "en": "EMX Motion Detector CS101",
+  "d": "EMX Motion Detector"
+ },
+ {
+  "qb": "QB-349",
+  "sku": "VMD202",
+  "brand": "EMX",
+  "cat": "safety",
+  "en": "EMX VMD202 Vehicle Motion Detector Remote Control",
+  "d": "VMD-202-R EMX Vehicle Motion Detector Remote Control for Tuning and Adjustment of VMD202 Loop"
+ },
+ {
+  "qb": "QB-1014",
+  "sku": "S506AL",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "LIFTMASTER S506AL 6FT Small Profile Resistive Edge",
+  "d": "S506AL LiftMaster 6 feet, Small Profile Resistive Edge in Aluminum Channel"
+ },
+ {
+  "qb": "QB-148",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "LiftMaster Monitored Wireless Edge Kit (LMWEKITU)",
+  "d": "LiftMaster Monitored Wireless Edge Kit. Includes: (1) 2 channel edge transmitter and (1) receiver which can learn up to 4 transmitters. Protects up to 8 entrapment points. Provides a Bluetooth connection between LM Edge "
+ },
+ {
+  "qb": "QB-133",
+  "sku": "LA412PGKUL",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "Liftmaster LA412PGKUL",
+  "d": "LiftMaster 12VDC Solar Residential Linear Actuator Package. Solar optimized system. Rated for gates up to 16ft. or 850 lbs. Includes: (1) LA412DC Primary arm, (1) LA412CONTUL Battery Backup with control board, (1) LMRRUL"
+ },
+ {
+  "qb": "QB-123",
+  "sku": "",
+  "brand": "Platinum",
+  "cat": "safety",
+  "en": "Platinum Wire Edge Sensor",
+  "d": "Platinum wire edge sensor, 4 ft.. Note: Compatible only with Platinum operators."
+ },
+ {
+  "qb": "QB-338",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "safety",
+  "en": "Seco-larm Twin Photobeam Detector E-960-D90Q",
+  "d": "Seco-Larm Twin Photobeam Detector for interior or exterior use. Range: Up to 90ft (30 meters) outdoor and 190ft (60 meters) indoor. Weatherproof, sunlight-filtering enclosure. Laser beam alignment system. 10~30 VAC/VDC."
+ },
+ {
+  "qb": "QB-786",
+  "sku": "NPA120S-24H",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "Ameresco/solartech Monocrystalline Solar Panel Module 120W - 24V (NPA120S-24H)",
+  "d": "NPA120S-24H Newpowa Monocrystalline Solar Panel Module 120W - 24V 60Cell"
+ },
+ {
+  "qb": "QB-939",
+  "sku": "",
+  "brand": "DoorKing",
+  "cat": "power",
+  "en": "Doorking Capacitor 2600-242",
+  "d": "Capacitor, 60 uF 370 VAC(2600-242)"
+ },
+ {
+  "qb": "QB-486",
+  "sku": "K204C0211",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "K204C0211 LiftMaster Toroid Transformer with Hardware for CSW24U, CSL24U and HCTDCUL Operators",
+  "d": null
+ },
+ {
+  "qb": "QB-317",
+  "sku": "85LM",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "LiftMaster Transformer (85LM)",
+  "d": "85LM LiftMaster Plug-in (AC) Transformer, In: 100-240VAC, 50-60Hz, Out: 22VAC, 30mA (.03 Amp), Plug-in Jack for LiftMaster Receivers."
+ },
+ {
+  "qb": "QB-161",
+  "sku": "LA412DCS",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "Liftmaster LA412DCS (secondary Arm)",
+  "d": "LiftMaster 412 Solar Residential Secondary 12VDC Actuator Arm, Junction box, Mounting Hardware and 40' cable included for dual swing gate applications."
+ },
+ {
+  "qb": "QB-656",
+  "sku": "JUNO310",
+  "brand": "Nice / Linear",
+  "cat": "power",
+  "en": "NICE JUNO310 SOLAR - Bundle",
+  "d": "JUNO310SOLAR Nice Residential Slide Gate Operator with 12V Rated Solar Panel Option, Continuous Duty, 12VDC, Maximum Gate Weight 800lbs, Maximum Gate Size 40 feet, Opens at 1 foot per second, UV Stablizied Enclosure, Int"
+ },
+ {
+  "qb": "QB-557",
+  "sku": "",
+  "brand": "Platinum",
+  "cat": "power",
+  "en": "Platinum Solar Harness Plug",
+  "d": null
+ },
+ {
+  "qb": "QB-180",
+  "sku": "SOL-85W",
+  "brand": "Platinum",
+  "cat": "power",
+  "en": "Platinum Solar Panel 85W, 24V SOL-85W",
+  "d": "Platinum Solar Panel 85W, 24V"
+ },
+ {
+  "qb": "QB-788",
+  "sku": "",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "Solartech Power Universal Single-Arm Aluminum Mount for 5 to 30 Watt Solar Panel",
+  "d": "RAC-M530 Solartech Power Universal Single-Arm Aluminum Side-of-Pole PV Mount for (1) 5 to 30 Watt, Solar Panel on 2” or 4” Pole."
+ },
+ {
+  "qb": "QB-968",
+  "sku": "SPM055P-WP-F",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "Solartech/ameresco SPM055P-WP-F Polycrystalline Solar Panel 55W 24V Cable NOT Included",
+  "d": "Ameresco SPM055P-WP-F (manufactured as part of the Solartech \npower W-Series) is a 55 Watt polycrystalline solar panel designed for 24V. Maximum Power (Pmax): 55 W. Voltage at Pmax (Vmp): 34.2 V. Current at Pmax (Imp): 1"
+ },
+ {
+  "qb": "QB-438",
+  "sku": "",
+  "brand": "Lockey",
+  "cat": "lock",
+  "en": "Lockey USA 2835-DC-JB Double Combination (black)",
+  "d": "Lockey USA 2835 Digital Door Lock with a programmable passcode. Lever Handle on inside/outside-Double Combination - Jet Black finished."
+ },
+ {
+  "qb": "QB-724",
+  "sku": "",
+  "brand": "Lockey",
+  "cat": "lock",
+  "en": "Lockey USA 2835-OILDC Double Combination (black & Bronze Line)",
+  "d": "Lockey USA 2835 Digital Door Lock with a programmable passcode. Lever Handle on inside/outside- Double Combination - Oil Rubbed Bronze finish."
+ },
+ {
+  "qb": "QB-329",
+  "sku": "E-942FC-600SQ",
+  "brand": "Seco-Larm",
+  "cat": "lock",
+  "en": "SECO-LARM ELECTROMAGNETIC GATE LOCK 600 lb (E-942FC-600SQ)",
+  "d": "Seco-Larm Electromagnetic Gate Lock w/600-lb (272kg) holding force w/weldable brackets for armature plate & magnet. 12 or 24 VDC operation. Indoor and outdoor use. Includes: Magnetic lock w/brackets for armature & magnet"
+ }
+]

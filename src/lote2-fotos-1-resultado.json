@@ -1,0 +1,382 @@
+[
+ {
+  "qb": "QB-108",
+  "parte": "MCS109950",
+  "pagina": "https://linear-solutions.com/product/1-channel-12-24v-gate-receiver/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/1099201.jpg",
+  "manual": "https://www.linearproaccess.com/wp-content/uploads/109950_302850.pdf",
+  "coincide": true,
+  "nota": "La página dice «Model 109950» y «Part Number: MCS109950». Foto 1000x1000 en fondo blanco. El manual está en linearproaccess.com, el dominio anterior de Linear."
+ },
+ {
+  "qb": "QB-836",
+  "parte": "SL-90DC PRO (la versión SOLAR no aparece aparte)",
+  "pagina": "https://allomatic.net/product/sl-90-dc-pro/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/sl-90dc-render.jpg",
+  "manual": "https://allomatic.net/wp-content/uploads/2025/12/DC-PRO-SLIDE-MANUAL-10.2025.pdf",
+  "coincide": false,
+  "nota": "La página es del SL-90DC PRO y dice que admite panel solar de 24 V, pero no existe un «SL-90DC-PRO-SOLAR» con ese número. Es el mismo operador; el paquete solar no se confirma. Render 1200x1200 en fondo blanco. Manual DC PRO (oct-2025)."
+ },
+ {
+  "qb": "QB-95",
+  "parte": "LA400PKGUL",
+  "pagina": "https://www.liftmaster.com/24vdc-residential-linear-actuator/p/LA400UL",
+  "imagen": "https://embed.widencdn.net/img/cgi/cb1ntmtwm2/2048px/LA400UL_HERO_1.png",
+  "manual": "https://cgi.widen.net/content/jt2mmta55k/original/0139384.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "El paquete no tiene página propia: vive en la página del LA400UL, que trae la «LA400PKGUL Product Guide». La foto es solo el brazo LA400UL (no el paquete con caja de control y fotocelda). Imagen 2048x2048, fondo transparente. Manual de instalación LA400UL."
+ },
+ {
+  "qb": "QB-130",
+  "parte": "SL3000101UL (página SL3000UL)",
+  "pagina": "https://www.liftmaster.com/sl3000ul-slide-gate-operator/p/SL3000UL",
+  "imagen": "https://embed.widencdn.net/img/cgi/qsp0vwnkxt/2048px/sl3000101u_hero_1.png",
+  "manual": "https://cgi.widen.net/content/jstsqwdxcu/original/0139375.pdf?u=mcyivk&download=true",
+  "coincide": false,
+  "nota": "La página es de la serie SL3000UL; la foto se llama sl3000101u_hero y su texto dice «SL3000101U SL3000501U 1 HP». El número exacto SL3000101UL no aparece escrito, aunque es la versión UL de 2018 del mismo equipo. Imagen 2048x2048. Manual de instalación SL3000UL."
+ },
+ {
+  "qb": "QB-242",
+  "parte": "BLSL2250",
+  "pagina": "https://platinumasi.com/product/blsl2250/",
+  "imagen": "https://platinumasi.com/wp-content/uploads/2019/06/blsl2250-290px.jpg",
+  "manual": "https://platinumasi.com/wp-content/uploads/2019/05/BLSL2250-Manual.pdf",
+  "coincide": true,
+  "nota": "Única foto del sitio: pequeña (257x290) y muestra el equipo sin tapa (mecanismo y tarjeta). Ojo: la página dice 2000 lb máx., la tienda dice 2200."
+ },
+ {
+  "qb": "QB-911",
+  "parte": "WIFIA-10-KIT (catálogo AES)",
+  "pagina": "https://www.aesglobalus.com/_files/ugd/ad9cc9_6cea4067e4d849a5af98b4161ece3393.pdf",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "AES no tiene página de este producto. Solo aparece en su catálogo PDF (enlazado desde aesglobalus.com/catalog) como WIFIA-10-KIT, «antena WiFi 2.4 GHz con cable de 10 m y soporte». La foto solo está dentro del PDF; no hay URL de imagen."
+ },
+ {
+  "qb": "QB-730",
+  "parte": "8040-080",
+  "pagina": "https://www.doorking.com/access-control/microplus-rf-controls/",
+  "imagen": null,
+  "manual": "https://www.doorking.com/wp-content/uploads/2013/09/8040-065-L-4-26_Receiver.pdf",
+  "coincide": false,
+  "nota": "El manual oficial sí es del 8040-080 (318 MHz, MicroPLUS/MicroCLIK). La página de MicroPLUS no muestra el número ni tiene foto aislada del receptor (solo gráficas de funciones)."
+ },
+ {
+  "qb": "QB-235",
+  "parte": "890MAX",
+  "pagina": "https://www.liftmaster.com/remote-control-890max/p/G890MAXMC",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "LiftMaster retiró la página: ahora redirige al control nuevo L993M, otro modelo. No se usa esa foto. El manual del 890MAX solo está como artículo del sitio de soporte, no como PDF directo."
+ },
+ {
+  "qb": "QB-451",
+  "parte": "371LM",
+  "pagina": "https://www.liftmaster.com/ca/1-button-remote-control/p/G371LM",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "La página del 371LM ya no existe: redirige al L932M (otro modelo). Sin foto ni manual oficial disponible."
+ },
+ {
+  "qb": "QB-209",
+  "parte": "MCS308301 (modelo 308301)",
+  "pagina": "https://linear-solutions.com/product/key-ring-transmitter-3/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42016783-331.jpeg",
+  "manual": "https://www.linearproaccess.com/wp-content/uploads/MULTI-CODE.pdf",
+  "coincide": true,
+  "nota": "La página dice «Model 308301 2-Channel Key Ring Transmitter», compatible con receptores 109950. Foto 1000x1000 en fondo blanco. El PDF es el documento general de Multi-Code que enlaza la página, no un manual solo de este modelo."
+ },
+ {
+  "qb": "QB-132",
+  "parte": "MCS106603",
+  "pagina": "https://linear-solutions.com/product/remote-whip-antenna/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42367283-167.jpeg",
+  "manual": null,
+  "coincide": true,
+  "nota": "«Part Number: MCS106603», con cable coaxial de 15 pies y conector F. Foto 1000x1000 en fondo blanco. Sin manual en la página."
+ },
+ {
+  "qb": "QB-473",
+  "parte": "DNR00001",
+  "pagina": "https://linear-solutions.com/product/1-channel-receiver-3/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/42422023-166.jpeg",
+  "manual": "https://www.linearproaccess.com/wp-content/uploads/DR.pdf",
+  "coincide": true,
+  "nota": "«Part Number: DNR00001», receptor Delta-3 de 1 canal y 24 V. Foto 1000x1000 en fondo blanco."
+ },
+ {
+  "qb": "QB-606",
+  "parte": "SK-910RD1 (deducido)",
+  "pagina": "https://www.seco-larm.com/product/sk-910rd1/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2024/09/SK-910RD1_1440x1440px.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2024/06/MI_SK-910RD12_231218.pdf",
+  "coincide": true,
+  "nota": "La tienda no trae número; la descripción es copia literal de la página del SK-910RD1 («multiple independently controlled output modes… dual-frequency»). Confirmar que no sea la versión Wiegand (SK-910RD1-W). Imagen 1440x1440. Seco-Larm bloquea scripts (403): se comprobó en navegador."
+ },
+ {
+  "qb": "QB-738",
+  "parte": "1402 (1402-080)",
+  "pagina": "https://www.doorking.com/accessories/lock-boxes/",
+  "imagen": "https://www.doorking.com/wp-content/uploads/2014/02/DKS-Doorking-lock-box-postal.webp",
+  "manual": null,
+  "coincide": true,
+  "nota": "La página lista el modelo 1402 (único buzón postal de DoorKing, azul, 14 gauge); el sufijo -080 no aparece escrito. Foto 700x623 en fondo blanco. Solo hay ficha comercial (cutsheet), no manual."
+ },
+ {
+  "qb": "QB-318",
+  "parte": "878MAX",
+  "pagina": "https://www.liftmaster.com/wireless-keyless-entry-system/p/878MAXMC",
+  "imagen": "https://embed.widencdn.net/img/cgi/mfzgnsvqhj/2048px/878MAX_hero_1B.png",
+  "manual": "https://cgi.widen.net/content/z4ptvahqav/original/114-5433-000.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048, fondo transparente. PDF: guía del usuario del 878MAX."
+ },
+ {
+  "qb": "QB-120",
+  "parte": "Cellink 4G+ (la tienda dice CELLINK4G)",
+  "pagina": "https://platinumasi.com/product/cellink-4g-plus/",
+  "imagen": "https://platinumasi.com/wp-content/uploads/2022/03/cellink4g_2.jpg",
+  "manual": "https://platinumasi.com/wp-content/uploads/2019/11/Cellink4G_Manual-Rev-C-LD.pdf",
+  "coincide": false,
+  "nota": "La página es del «Cellink 4G+». El manual sí se llama Cellink4G, pero no se confirma que el «+» sea el mismo equipo. La foto (1000x1000) muestra el módulo junto a dos celulares con la app, no el módulo solo."
+ },
+ {
+  "qb": "QB-990",
+  "parte": "SK-1323-SPQ",
+  "pagina": "https://www.seco-larm.com/product/sk-1323-spq/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2023/07/3_SK-1323-SxQ_300_1440x1440_230630.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2026/01/MI_SK-x323-SxQ_251027.pdf",
+  "coincide": true,
+  "nota": "La página es del SK-1323-SPQ; la foto es la de la serie SK-1323-SxQ que ella misma usa. Imagen 1440x1440. Comprobado en navegador (Seco-Larm da 403 a scripts)."
+ },
+ {
+  "qb": "QB-919",
+  "parte": "EL00W (no aparece)",
+  "pagina": "https://www.aesglobalus.com/e-loop-version4",
+  "imagen": "https://static.wixstatic.com/media/ad9cc9_4f83447b7c0f4934b6f6de8a93b64819~mv2.png",
+  "manual": null,
+  "coincide": false,
+  "nota": "AES muestra el «e-Loop Wired» como «Coming soon», sin número de parte ni modo de salida (Exit). La foto (2199x2952, fondo transparente) es del e-Loop Wired; no se puede confirmar que sea el EL00W."
+ },
+ {
+  "qb": "QB-652",
+  "parte": "PRIME VD-1",
+  "pagina": "https://allomatic.net/product/lpr-2-loop-rack-prime-vd-1-detector/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/09/LPR-2_PR-VD1_2022-web.jpg",
+  "manual": null,
+  "coincide": true,
+  "nota": "La página es «PRIME VD1 LOOP DETECTOR». La foto (1200x1200, fondo blanco) muestra el detector montado en el rack LPR-2, que se vende aparte. Solo hay un folleto general, no manual."
+ },
+ {
+  "qb": "QB-353",
+  "parte": "DSP-10-LVSA",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Es de Diablo Controls, no de Platinum. El sitio de Diablo (diablocontrols.com) no responde y en platinumasi.com solo hay una ficha del DSP-50. Solo aparece en distribuidores."
+ },
+ {
+  "qb": "QB-756",
+  "parte": "9410-010",
+  "pagina": "https://www.doorking.com/accessories/loop-detectors-loops/",
+  "imagen": "https://www.doorking.com/wp-content/uploads/2014/02/DKS-Doorking-loop-accessory.webp",
+  "manual": "https://www.doorking.com/wp-content/uploads/2013/09/9406-065-D-4-09.pdf",
+  "coincide": false,
+  "nota": "La página lista el 9410-010 junto con otros 5 detectores, y la foto (700x623, fondo blanco) es genérica, sin rótulo del modelo. El manual sí dice «DoorKing Part Number 9410-010»."
+ },
+ {
+  "qb": "QB-448",
+  "parte": "IRB-RET2",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/irb-ret2/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/IRB-RET2-Angle.jpg",
+  "manual": "https://www.emxaccesscontrolsensors.com/access-controls-folder/manuals/irb-ret2.pdf",
+  "coincide": true,
+  "nota": "La página es del kit IRB-RET2. La foto (900x900, fondo blanco) muestra solo el sensor; si se prefiere el kit completo está IRB-RET2-Kit-Contents-1.png, pero lleva textos y rótulos."
+ },
+ {
+  "qb": "QB-958",
+  "parte": "NIR-50-325-KIT",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/nir-50-325/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/NIR-50-325-KIT.png",
+  "manual": "https://www.emxaccesscontrolsensors.com/access-controls-folder/manuals/nir-50-325.pdf",
+  "coincide": true,
+  "nota": "La foto se llama NIR-50-325-KIT y muestra sensor, reflector con capuchas y soporte. Imagen 2400x2400 en fondo blanco."
+ },
+ {
+  "qb": "QB-994",
+  "parte": "K76-34697",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "El repuesto no tiene página en liftmaster.com (el código no abre ninguna ficha) ni aparece en los manuales encontrados. Sin foto."
+ },
+ {
+  "qb": "QB-597",
+  "parte": "LMTBUL",
+  "pagina": "https://www.liftmaster.com/monitored-through-beam-photo-eyes-with-wider-beam/p/LMTBUL",
+  "imagen": "https://embed.widencdn.net/img/cgi/duozgjunlk/2048px/LMTBUL_hero_1.png",
+  "manual": "https://cgi.widen.net/content/wp7wpup7uo/original/0139359.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Imagen 2048x2048, fondo transparente. PDF: instrucciones del LMTBUL."
+ },
+ {
+  "qb": "QB-629",
+  "parte": "K76-34644",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "El repuesto no tiene página en liftmaster.com. Sin foto."
+ },
+ {
+  "qb": "QB-593",
+  "parte": "Photoeye Bypass (sin número)",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Platinum no tiene página de este accesorio. Solo se menciona («Photoeye Bypass Relay Tester») en su guía de fallas, sin foto."
+ },
+ {
+  "qb": "QB-1017",
+  "parte": "800-80-10 (R12-24)",
+  "pagina": "https://www.ramsetinc.com/accessories",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Ramset solo muestra el RLD-24, el modelo anterior ya descontinuado. El R12-24 / 800-80-10 no aparece en su sitio."
+ },
+ {
+  "qb": "QB-783",
+  "parte": "L-BRACKET",
+  "pagina": "https://solartechpower.com/product/l-bracket/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "La página se llama L-BRACKET. La única foto es una miniatura de 150x150 con marco y rótulo rojos: baja calidad. La página no confirma el rango de 5 a 20 W. | 8-dic: miniatura diminuta, se descarta.",
+  "imagen_rechazada": "https://solartechpower.com/WordPress/wp-content/uploads/2023/04/L-BRACKET-z-sm.jpg"
+ },
+ {
+  "qb": "QB-749",
+  "parte": "SPM020P-D",
+  "pagina": "https://solartechpower.com/product/spm020p-d/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "La foto del panel es una miniatura de 150x150 con marco rojo. La imagen grande (SPM020P-D.jpg) es la tabla de especificaciones y no se usa. | 8-dic: miniatura diminuta, se descarta.",
+  "imagen_rechazada": "https://solartechpower.com/WordPress/wp-content/uploads/2023/04/SPM020P-D-z-sm.jpg"
+ },
+ {
+  "qb": "QB-218",
+  "parte": "PTM-24 (EMX-5407-2)",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/ptm/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/PTM_V2_600x600.png",
+  "manual": "https://www.emxaccesscontrolsensors.com/access-controls-folder/manuals/ptm.pdf",
+  "coincide": true,
+  "nota": "EMX lo llama «PTM-24 – 24 VDC/AC Programmable Timer» (EMX-5407-2); la «V» la agrega la tienda. Foto 600x600, fondo transparente. La página dice «out of stock»."
+ },
+ {
+  "qb": "QB-145",
+  "parte": "POWERHINGE",
+  "pagina": "https://www.liftmaster.com/liftmaster-elite-series-power-hinge/p/POWERHINGE",
+  "imagen": "https://embed.widencdn.net/img/cgi/tzxihlhonm/2048px/PowerHinge_HERO_1.png",
+  "manual": "https://cgi.widen.net/content/jffvbfnz0b/original/0150690.pdf?u=mcyivk&download=true",
+  "coincide": true,
+  "nota": "Coincide con la descripción (3.000 lb por par). Imagen 2048x2048, fondo transparente. PDF: instrucciones de instalación."
+ },
+ {
+  "qb": "QB-940",
+  "parte": "K94-35225",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "El repuesto no tiene página en liftmaster.com. Sin foto."
+ },
+ {
+  "qb": "QB-1025",
+  "parte": "MU-1 SLD M (M-33-FT)",
+  "pagina": "https://mkbattery.com/product/mu-1-sld-m-33/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Es de MK Battery, no de Platinum. La página de MK está dañada: carga un texto genérico sin el producto, sin foto ni ficha."
+ },
+ {
+  "qb": "QB-183",
+  "parte": "SOL-24V-33CS",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Platinum no publica este sistema solar en su sitio (la página de accesorios está vacía). Sin foto."
+ },
+ {
+  "qb": "QB-432",
+  "parte": "SOL-50W",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Platinum solo publica la ficha de un panel de 120 W; el SOL-50W no aparece. Sin foto."
+ },
+ {
+  "qb": "QB-611",
+  "parte": "Capacitor 50uF (sin número)",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Ramset no publica repuestos sueltos ni el capacitor en su sitio. Sin foto."
+ },
+ {
+  "qb": "QB-967",
+  "parte": "SPM055M-N (no existe en el sitio)",
+  "pagina": "https://solartechpower.com/?s=SPM055",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "nota": "Solartech solo tiene paneles de 55 W policristalinos (SPM055P-F, -N, -WP-F, -WP-N); no hay monocristalino SPM055M-N. Confirmar con el proveedor cuál es."
+ },
+ {
+  "qb": "QB-837",
+  "parte": "2830JBMG",
+  "pagina": "https://lockeyusa.com/product/2830/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2021/12/LKY-2830JBMG.jpg",
+  "manual": "https://lockeyusa.com/wp-content/uploads/2020/01/2830-2835-Installation-Instructions-updated-1.8.2020-reduced.pdf",
+  "coincide": true,
+  "nota": "La foto lleva el número exacto en el nombre (LKY-2830JBMG). Imagen 800x800, fondo blanco."
+ },
+ {
+  "qb": "QB-723",
+  "parte": "2835 acabado OIL (foto 2835OB)",
+  "pagina": "https://lockeyusa.com/product/2835/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2021/01/2835OB.jpg",
+  "manual": "https://lockeyusa.com/wp-content/uploads/2020/01/2830-2835-Installation-Instructions-updated-1.8.2020-reduced.pdf",
+  "coincide": false,
+  "nota": "La página lista el acabado Oil Rubbed Bronze (OIL), pero la foto se llama 2835OB y no tiene rótulo; por el color parece ese acabado. 2000x2000, fondo blanco. Ojo: la tienda dice cerradura «digital programable», pero la 2835 es mecánica."
+ },
+ {
+  "qb": "QB-328",
+  "parte": "E-942FC-1K3SQ",
+  "pagina": "https://www.seco-larm.com/product/e-942fc-1k3sq/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/E-942FC-1K3SQ_220606_1400x1400.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2021/11/MiE-94xFC-xxxSQ_1410.pdf",
+  "coincide": true,
+  "nota": "Imagen 1440x1440. Manual de la serie E-94xFC. Comprobado en navegador (Seco-Larm da 403 a scripts)."
+ },
+ {
+  "qb": "QB-372",
+  "parte": "SD-998C-D3Q",
+  "pagina": "https://www.seco-larm.com/product/sd-998c-d3q/",
+  "imagen": "https://www.seco-larm.com/wp-content/uploads/2020/12/SD-998C-D3Q_190510_1440x1440.png",
+  "manual": "https://www.seco-larm.com/wp-content/uploads/2020/12/MI_SD-998C-xxxx_230801.pdf",
+  "coincide": true,
+  "nota": "Imagen 1440x1440. Manual de la serie SD-998C. Comprobado en navegador (Seco-Larm da 403 a scripts)."
+ }
+]
