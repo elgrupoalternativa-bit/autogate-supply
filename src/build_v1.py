@@ -156,6 +156,8 @@ rep('</style>\n</head>', r'''
 </style>
 </head>''')
 
+exec(open(os.path.join(AQUI, 'diseno_v2.py'), encoding='utf-8').read())  # vista ancha + celular (8-dic)
+
 # ---------- fotos oficiales del fabricante + manual (8-dic) ----------
 # El bloque «Documentos» de la demo mostraba dos botones de mentira: ahora solo sale si hay manual real.
 rep("<div><b style=\"font-size:15px\">${t('mDocs')}</b><div class=\"docs\" style=\"margin-top:6px\"><span>${t('mManual')}</span><span>${t('mSheet')}</span></div></div>",
