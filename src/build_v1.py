@@ -55,19 +55,29 @@ cinta = ''.join(f'<img src="assets/brands/{m}.webp" alt="{m.replace("-", " ").ti
 rep('    <ul class="trust" id="trust"></ul>', f'''    <ul class="trust" id="trust"></ul>
     <div class="marquee" aria-label="Brands"><div class="mtrack">{cinta}{cinta.replace('alt="', 'aria-hidden="true" alt="')}</div></div>''')
 
-# ---------- sin precios ----------
-rep("<div class=\"price ${PRO?'pro':''}\"><small>${PRO?t('proL'):t('pubL')}</small>${money(price(p))}</div>",
-    "<div class=\"price ask\"><small>${t('pubL')}</small>${t('askP')}</div>", 2)
-rep("<div class=\"sku\">${esc(l.p.sku||l.p.qb||'')} · ${money(price(l.p))}</div>", "<div class=\"sku\">${esc(l.p.sku||l.p.qb||'')}</div>")
-rep("<div class=\"totals\"><div class=\"t\"><span>${t('sub')}</span><span>${money(sub)}</span></div><p class=\"cnote\">${t('confirmNote')}</p></div>",
-    "<div class=\"totals\"><p class=\"cnote\">${t('confirmNote')}</p></div>")
-rep("<div class=\"totals\"><div class=\"t\"><span>${t('sub')}</span><span>${money(tt.sub)}</span></div><p class=\"cnote\">${t('confirmNote')}</p></div>",
-    "<div class=\"totals\"><p class=\"cnote\">${t('confirmNote')}</p></div>")
-rep("<b>${money(price(l.p)*l.q)}</b></li>", "</li>")
-rep("<span>${l.q} &times; ${esc(nm(l.p))}</span><b>${money(price(l.p)*l.q)}</b></div>", "<span>${l.q} &times; ${esc(nm(l.p))}</span></div>")
-rep("    <div class=\"li\"><span><b>${t('sub')}</b></span><b>${money(sub)}</b></div></div>", "    </div>")
-rep("    (es?'Subtotal: ':'Subtotal: ')+money(sub),\n", "")
+# ---------- precios ----------
+# 10-dic-2026, Ricardo: el precio PUBLICO (dueño de casa) = QuickBooks (instalador) + 30 %. Nayra dijo «30 o 35 %, lo vemos»;
+# se usa 30 % y se le informa. El precio de CONTRATISTA (+17,4 %) NUNCA va en la pagina: llega solo a su cuenta.
+PCT_PUBLICO = 30
+CON_PRECIOS = True
+if CON_PRECIOS:
+    rep("const money=n=>'$'+n.toLocaleString(", "const money=n=>(n==null||isNaN(n))?t('askP'):'$'+n.toLocaleString(")
+else:
+    rep("<div class=\"price ${PRO?'pro':''}\"><small>${PRO?t('proL'):t('pubL')}</small>${money(price(p))}</div>",
+        "<div class=\"price ask\"><small>${t('pubL')}</small>${t('askP')}</div>", 2)
+    rep("<div class=\"sku\">${esc(l.p.sku||l.p.qb||'')} · ${money(price(l.p))}</div>", "<div class=\"sku\">${esc(l.p.sku||l.p.qb||'')}</div>")
+    rep("<div class=\"totals\"><div class=\"t\"><span>${t('sub')}</span><span>${money(sub)}</span></div><p class=\"cnote\">${t('confirmNote')}</p></div>",
+        "<div class=\"totals\"><p class=\"cnote\">${t('confirmNote')}</p></div>")
+    rep("<div class=\"totals\"><div class=\"t\"><span>${t('sub')}</span><span>${money(tt.sub)}</span></div><p class=\"cnote\">${t('confirmNote')}</p></div>",
+        "<div class=\"totals\"><p class=\"cnote\">${t('confirmNote')}</p></div>")
+    rep("<b>${money(price(l.p)*l.q)}</b></li>", "</li>")
+    rep("<span>${l.q} &times; ${esc(nm(l.p))}</span><b>${money(price(l.p)*l.q)}</b></div>", "<span>${l.q} &times; ${esc(nm(l.p))}</span></div>")
+    rep("    <div class=\"li\"><span><b>${t('sub')}</b></span><b>${money(sub)}</b></div></div>", "    </div>")
+    rep("    (es?'Subtotal: ':'Subtotal: ')+money(sub),\n", "")
 rep("<span class=\"testtag\">DEMO</span>", "")
+# Nayra (10-dic): «no manejo descuento por volumen» -> fuera de «Lo que debes saber»
+rep("['Descuento por volumen','Desde 5 unidades del mismo producto en el mismo pedido.'],", "")
+rep("['Volume discount','From 5 units of the same product in the same order.'],", "")
 
 # ---------- quitar la cuenta simulada y el correo de cotizacion simulado ----------
 rep("$('#proBtn').onclick=()=>{PRO=!PRO;i18n();if(PRO)toast(t('proOn'))};",
@@ -78,7 +88,7 @@ rep("<div class=\"sku\" style=\"margin-top:4px\">${t('mDocNote')}</div>", "")
 
 # ---------- envio real del pedido ----------
 rep("const b=e.submitter||$('#ordF .paynow');b.disabled=true;b.textContent='...';setTimeout(()=>success(orderText(ls,d)),900)};",
-    "const b=e.submitter||$('#ordF .paynow');b.disabled=true;b.textContent='...';sendCopy({tipo:'pedido',lang:L,nombre:d.name,wa:d.wa,correo:d.mail,entrega:d.ship?'envio':'recoge',direccion:d.addr,notas:d.notes,items:ls.map(l=>({codigo:l.p.sku||'',qb:l.p.qb,nombre:nm(l.p),cant:l.q}))}).then(ok=>success(orderText(ls,d),ok))};")
+    "const b=e.submitter||$('#ordF .paynow');b.disabled=true;b.textContent='...';sendCopy({tipo:'pedido',lang:L,nombre:d.name,wa:d.wa,correo:d.mail,entrega:d.ship?'envio':'recoge',direccion:d.addr,notas:d.notes,items:ls.map(l=>({codigo:l.p.sku||'',qb:l.p.qb,nombre:nm(l.p),cant:l.q,precio:price(l.p)??null}))}).then(ok=>success(orderText(ls,d),ok))};")
 cut("function success(txt){", "/* ---------- pestañas ---------- */", r'''const HOOK='__WEBHOOK__',HKEY='__CLAVE__';
 function sendCopy(body){const hp=$('#hpF');if(hp&&hp.value)body.hp=hp.value;
   return fetch(HOOK,{method:'POST',headers:{'Content-Type':'application/json','x-ags-clave':HKEY},body:JSON.stringify(body)}).then(r=>r.ok).catch(()=>false)}
@@ -119,7 +129,7 @@ Object.assign(T.es,{brandSub:'Distribuidor mayorista · Fresno, CA',
   mailOk:'También le llegó una copia al correo de AutoGate Supply.',mailNo:'Si el botón no te abre WhatsApp, escríbenos al +1 559 281 7238.',
   fSent:'Recibimos tu solicitud. AutoGate verifica tu permiso en el registro de California y te escribe por WhatsApp. Si quieres, mándala también por WhatsApp:',
   mDocNote:'',pk1s:'Cuando AutoGate verifica tu permiso en el registro de California, te damos tu precio de contratista.',
-  shopNote:'AutoGate Supply vende equipo nuevo; no hace instalaciones. Los precios se confirman por WhatsApp.'});
+  shopNote:'AutoGate Supply vende equipo nuevo; no hace instalaciones. El impuesto y el envío se confirman por WhatsApp.'});
 Object.assign(T.en,{brandSub:'Wholesale distributor · Fresno, CA',
   proOff:'Are you a contractor? Request your account: we verify your California permit and give you your pricing.',proBtnOff:'Request my account',
   pubL:'Price',askP:'Ask for your price',
@@ -128,7 +138,7 @@ Object.assign(T.en,{brandSub:'Wholesale distributor · Fresno, CA',
   mailOk:'A copy also went to AutoGate Supply’s email.',mailNo:'If the button does not open WhatsApp, message us at +1 559 281 7238.',
   fSent:'We got your request. AutoGate verifies your permit with the State of California and messages you on WhatsApp. You can also send it on WhatsApp:',
   mDocNote:'',pk1s:'Once AutoGate verifies your permit with the State of California, we give you your contractor pricing.',
-  shopNote:'AutoGate Supply sells new equipment; we do not install. Prices are confirmed on WhatsApp.'});
+  shopNote:'AutoGate Supply sells new equipment; we do not install. Tax and shipping are confirmed on WhatsApp.'});
 for(const l of ['es','en']){T[l].pk5=T[l].pk6;T[l].pk5s=T[l].pk6s;T[l].pk4=l==='es'?'Pedido por código':'Order by part number';T[l].pk4s=l==='es'?'Búscalo por código o por tu motor y arma tu lista en segundos.':'Search by part number or by your operator and build your list in seconds.'}
 '''
 rep("let L='es',PRO=false", TX + "let L=(()=>{try{const v=localStorage.getItem('ags_lang');if(v)return v}catch(e){}return (navigator.language||'en').toLowerCase().startsWith('es')?'es':'en'})(),PRO=false")
@@ -177,7 +187,7 @@ rep('</style>\n</head>', '''
 </style>
 </head>''')
 
-B.main(tpl=s, salida=os.path.join(RAIZ, 'index.html'), sin_precios=True)
+B.main(tpl=s, salida=os.path.join(RAIZ, 'index.html'), sin_precios=not CON_PRECIOS, pct_publico=PCT_PUBLICO if CON_PRECIOS else None)
 html = open(os.path.join(RAIZ, 'index.html'), encoding='utf-8').read()
 import json, glob
 fotos = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(RAIZ, 'assets', 'prod', '*.webp'))}
@@ -195,5 +205,6 @@ for q in P:
 html = html[:m.start(1)] + json.dumps(P, ensure_ascii=False, separators=(',', ':')) + html[m.end(1):]
 open(os.path.join(RAIZ, 'index.html'), 'w', encoding='utf-8').write(html)
 print('fotos', nf, 'manuales', nm_)
-assert '"pub"' not in html and '"pro":' not in html, 'se colo un precio'
+assert '"pro":' not in html, 'se colo el precio de contratista'
+assert CON_PRECIOS or '"pub"' not in html, 'se colo un precio'
 print('version 1 lista:', len(html) // 1024, 'KB')
