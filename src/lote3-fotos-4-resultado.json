@@ -1,0 +1,1292 @@
+[
+ {
+  "qb": "QB-918",
+  "parte": "EL00M-RAD-K",
+  "pagina": "https://elitegates.net/products/aes-e-loop-mini-wireless-vehicle-detection-system",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/e-LOOPMini-50-meters.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "aesglobalus.com habla del e-Loop Mini sin el número de parte; Elite Gates lo lista con EL00M-RAD-K. Hay manual en Elite Gates (copia del distribuidor), no en el sitio del fabricante."
+ },
+ {
+  "qb": "QB-650",
+  "parte": "40BX10",
+  "pagina": "https://allomatic.net/product/roller-chain/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/hardware-roller-chain-photo-700x760-0x0-1.jpeg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "fabricante",
+  "nota": "La página lista 40BX10 (cadena #40 negra, caja de 10 ft), equivalente al «40BLK X 10», pero la foto es genérica de la línea de cadenas y se ve niquelada, no negra. Revisar."
+ },
+ {
+  "qb": "QB-556",
+  "parte": "COM-1007",
+  "pagina": "https://elitegates.net/products/allomatic-com-1007-limit-switch-for-gate-operators",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "Elite Gates lista el COM-1007, pero la imagen es un dibujo de líneas, no una foto. allomatic.net no lo publica. Sin foto."
+ },
+ {
+  "qb": "QB-662",
+  "parte": "40B-CL",
+  "pagina": "https://allomatic.net/product/roller-chain/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "El fabricante lista el eslabón 40B-CL (40 black connecting link) pero no tiene foto del eslabón; la única foto es de la cadena."
+ },
+ {
+  "qb": "QB-930",
+  "parte": "T24S-40",
+  "pagina": "https://www.gatedepot.com/products/all-o-matic-t24s-40-primary-secondary-cable-for-toro-24-and-mach-prime",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/allomatic-toro24-cable.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "allomatic.net no lo publica; foto de Gate Depot. Foto de Gate Depot (marca de agua tenue)."
+ },
+ {
+  "qb": "QB-945",
+  "parte": "HJ-5",
+  "pagina": "https://allomatic.net/product/jamb-track-hardware/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/jamb-track-hardware-featured.jpeg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "fabricante",
+  "nota": "La página lista HJ-5 «5\" Heavy Jumbo Set», pero las fotos muestran varios juegos de la línea sin decir cuál es el HJ-5. Revisar."
+ },
+ {
+  "qb": "QB-807",
+  "parte": "MQ-19 (Magna Q)",
+  "pagina": "https://allomatic.net/product/magna-q-barrier-arm-operator/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2026/12/MQ-19ASY_1-scaled.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial (fondo negro, 2560 px)."
+ },
+ {
+  "qb": "QB-902",
+  "parte": "TK-1000 / TK-2000",
+  "pagina": "https://allomatic.net/product/tk-1000-tandem/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/tk-1000-tandem-kit-render.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "La descripción de la tienda es la misma de esta página (TK-1000; el TK-2000 es la versión pesada). La foto es del TK-1000."
+ },
+ {
+  "qb": "QB-645",
+  "parte": "SL-100 AC",
+  "pagina": "https://allomatic.net/product/sl-100-ac/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/sl-100ac-render.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial. El sitio no publica manual en PDF de este modelo."
+ },
+ {
+  "qb": "QB-680",
+  "parte": "SL-45DC PRO",
+  "pagina": "https://allomatic.net/product/sl-45-dc-pro/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/sl-45dc-render.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial del SL-45DC PRO; la versión SOLAR no tiene página aparte (es el mismo operador con kit solar)."
+ },
+ {
+  "qb": "QB-849",
+  "parte": "SW-320DC PRO",
+  "pagina": "https://allomatic.net/product/sw-320-dc-pro/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/08/sw-320dc-photo.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial (montaje en pedestal)."
+ },
+ {
+  "qb": "QB-630",
+  "parte": "AOM-RED EYE 2 (la tienda: AOM-REDK)",
+  "pagina": "https://allomatic.net/product/aom-red-eye-2/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2023/01/aom-red-eye-render.jpg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "fabricante",
+  "nota": "El fabricante solo publica el AOM-RED EYE 2; el código AOM-REDK no aparece en la página. La descripción coincide (láser rojo clase 2, LIGHT ON/DARK ON). Revisar si es la misma versión."
+ },
+ {
+  "qb": "QB-644",
+  "parte": "SL-100FP AC",
+  "pagina": "https://allomatic.net/product/sl-100fp-ac/",
+  "imagen": "https://allomatic.net/wp-content/uploads/2022/03/sl-100fp-render.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial (con pedal de liberación)."
+ },
+ {
+  "qb": "QB-362",
+  "parte": "FLB100-MINI",
+  "pagina": "https://elitegates.net/products/access-one-flb100-mini-fire-box-ready-for-padlock",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/AccessOneFLB100-Mini.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates."
+ },
+ {
+  "qb": "QB-164",
+  "parte": "CW-SYS",
+  "pagina": "https://elitegates.net/products/cartell-cw-sys-wireless-exit-loop",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/CartellCW-SYS.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (900 px)."
+ },
+ {
+  "qb": "QB-122",
+  "parte": "DSP-55",
+  "pagina": "https://diablocontrols.com/store/access/dsp-55/",
+  "imagen": "https://diablocontrols.com/wp-content/uploads/dsp55-750x750-front-white-background-5e4b27eed131a-2.jpg",
+  "manual": "https://diablocontrols.com/wp-content/uploads/dsp55-man-d-5fd7f1d57636a.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial (750 px, fondo blanco)."
+ },
+ {
+  "qb": "QB-374",
+  "parte": "1815-059",
+  "pagina": "https://www.gatedepot.com/products/doorking-1815-keypads-wiegand-output",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "Gate Depot lista la variante 1815-059 pero solo tiene fotos de los 1815-051/052/053/054. doorking.com no muestra foto con este número. Sin foto."
+ },
+ {
+  "qb": "QB-396",
+  "parte": "1895-022",
+  "pagina": "https://elitegates.net/products/doorking-1895-022-blue-backlit-keypad-replacement",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/Doorking1895-022.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates."
+ },
+ {
+  "qb": "QB-739",
+  "parte": "1401-080",
+  "pagina": "https://www.gatedepot.com/products/doorking-1401-080-fire-department-lock-box-knox",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1401-080.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "doorking.com no tiene foto con este número. Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-800",
+  "parte": "1508-191",
+  "pagina": "https://www.gatedepot.com/products/doorking-1508-191-proximity-cards-iso-uhf-only",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1508-190-191_1.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Tarjeta UHF. Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-398",
+  "parte": "1506-010",
+  "pagina": "https://www.gatedepot.com/products/doorking-1506-010-control-board",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/4e247950602727.02670199.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-283",
+  "parte": "1602-282",
+  "pagina": "https://www.gatedepot.com/products/doorking-1602-282-barrier-arm-wishbone-aluminum-octagonal-20",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1602-282-284-287.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "doorking.com solo tiene el dibujo de despiece; la imagen del distribuidor es de la familia 1602-282/284/287. Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-892",
+  "parte": "1830-404",
+  "pagina": "https://elitegates.net/products/doorking-1830-404-memory-chip-3000-capacity",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/dks-1830-404.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Imagen de producto renderizada (no foto real) de Elite Gates; doorking.com no la publica."
+ },
+ {
+  "qb": "QB-870",
+  "parte": "2112-151",
+  "pagina": "https://www.gatedepot.com/products/doorking-2112-151-cellular-kit-internal-surface-mount-att",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-2112-150-151_1.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-964",
+  "parte": "2600-716",
+  "pagina": "https://www.gatedepot.com/products/doorking-2600-716-crank-arm",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-2600-716.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-938",
+  "parte": "4602-012",
+  "pagina": "https://www.gatedepot.com/products/doorking-4602-012-control-board",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-4602-012-image-1.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-403",
+  "parte": "1506-045",
+  "pagina": "https://www.gatedepot.com/products/doorking-1506-045-digital-lock-memory-chip-1000-memory",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1506-045.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-691",
+  "parte": "3004-020",
+  "pagina": "https://www.gatedepot.com/products/doorking-3004-020-magnetic-counter-probe",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-3004-010.jpg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "La página es del 3004-020 pero el archivo de la foto se llama 3004-010 (otro modelo de sonda). Revisar. Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-241",
+  "parte": "1808-085",
+  "pagina": "https://www.gatedepot.com/products/doorking-1808-access-plus-telephone-entry-system",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1808-surface-with-directory_2.jpg",
+  "manual": "https://www.doorking.com/wp-content/uploads/2013/09/1808-066-C-8-23.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "La página tiene un solo modelo (SKU DKS-1808-085). Foto de Gate Depot (marca de agua tenue). Manual del sitio de DoorKing."
+ },
+ {
+  "qb": "QB-869",
+  "parte": "2112-082",
+  "pagina": "https://www.gatedepot.com/products/doorking-2112-evolve-cellular-wifi-telephone-entry-system-w-video",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-2112-082_1.jpg",
+  "manual": "https://www.doorking.com/wp-content/uploads/2021/12/2112-065-W-8-26.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Variante 2112-082 (curvo) con foto propia. Foto de Gate Depot (marca de agua tenue). Manual del sitio de DoorKing."
+ },
+ {
+  "qb": "QB-404",
+  "parte": "1504-086",
+  "pagina": "https://www.gatedepot.com/products/doorking-1504-stand-alone-keypads-w-intercom",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1504-086_1.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Variante 1504-086 en la página; foto específica de ese modelo. Foto de Gate Depot (marca de agua tenue)."
+ },
+ {
+  "qb": "QB-963",
+  "parte": "1812-099",
+  "pagina": "https://www.gatedepot.com/products/doorking-1812-access-plus-telephone-entry-system",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1812-081-089-090_5.jpg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "La página lista la variante 1812-099 (con cámara) pero no tiene foto propia; la foto es de los 1812-081/089/090 sin cámara. Revisar."
+ },
+ {
+  "qb": "QB-759",
+  "parte": "1834-090",
+  "pagina": "https://www.doorking.com/tech-support/telephone/1834-90-series-entry-system/",
+  "imagen": "https://www.doorking.com/wp-content/uploads/2018/12/dks-1834-90-series-entry-system-black-hood.webp",
+  "manual": "https://www.doorking.com/wp-content/uploads/2013/09/1834-066-Issued-3-19_L_90_Series.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial DoorKing (700 px); la página lista el 1834-090."
+ },
+ {
+  "qb": "QB-316",
+  "parte": "1702-501",
+  "pagina": "https://www.gatedepot.com/products/doorking-1702-501-cam-7-8-quot",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-1702-501.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-821",
+  "parte": "1601-380",
+  "pagina": "https://www.doorking.com/tech-support/traffic-control/1601-parking-gate/",
+  "imagen": "https://www.doorking.com/wp-content/uploads/2014/01/1601-Parking-Control-Barrier-Gate-Operator.jpg",
+  "manual": "https://www.doorking.com/wp-content/uploads/2013/09/1601-065-N-11-26.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial del 1601 (700 px); la página lista el 1601-380."
+ },
+ {
+  "qb": "QB-670",
+  "parte": "9024-380",
+  "pagina": "https://www.doorking.com/tech-support/slide-gate-operator/9024-commercial-and-industrial/",
+  "imagen": "https://www.doorking.com/wp-content/uploads/2014/01/dks-9024-Gate-Operator.webp",
+  "manual": "https://www.doorking.com/wp-content/uploads/2018/08/9024-065-S-7-25.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial del 9024 (700 px); la página lista el 9024-380."
+ },
+ {
+  "qb": "QB-896",
+  "parte": "6100-381",
+  "pagina": "https://www.gatedepot.com/products/doorking-6100-swing-gate-operator",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-6050-6100_5.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "La página lista la variante 6100-381 (secundario); la foto es del 6050/6100, la misma carcasa. Foto de Gate Depot (marca de agua tenue)."
+ },
+ {
+  "qb": "QB-746",
+  "parte": "6550-380",
+  "pagina": "https://www.doorking.com/tech-support/swing-gate-operator/6550-commercial-and-industrial/",
+  "imagen": "https://www.doorking.com/wp-content/uploads/2014/01/dks-6550-Gate-Operator.webp",
+  "manual": "https://www.doorking.com/wp-content/uploads/2018/08/6550-065-Y-9-24.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial del 6550 (700 px); la página lista el 6550-380."
+ },
+ {
+  "qb": "QB-754",
+  "parte": "2600-674",
+  "pagina": "https://www.gatedepot.com/products/doorking-2600-674-post-mount-hardware-kit",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-2600-674.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-998",
+  "parte": "8080-008",
+  "pagina": "https://www.gatedepot.com/products/doorking-8080-008-rf-monitored-gate-link-kit",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/dks-8080-008_v2.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "La foto muestra el kit RBAND de Miller Edge, que es lo que DoorKing vende con este número. Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-690",
+  "parte": "1601-256",
+  "pagina": "https://www.gatedepot.com/products/doorking-1601-256-switch-magnetic-sensor",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "La página existe pero no tiene foto. Sin foto."
+ },
+ {
+  "qb": "QB-755",
+  "parte": "8080-060",
+  "pagina": "https://www.gatedepot.com/products/doorking-8080-060-reflective-photo-eye-35",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/doorking-8080-060.jpg",
+  "manual": "https://www.doorking.com/wp-content/uploads/2022/08/8080-166-C-9-23_DKS_Photoeye_Deluxe_0.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Gate Depot (lleva marca de agua tenue «GATEDEPOT.COM»)."
+ },
+ {
+  "qb": "QB-321",
+  "parte": "KPX-100",
+  "pagina": "https://www.emxaccesscontrolsensors.com/product/kpx-100/",
+  "imagen": "https://www.emxaccesscontrolsensors.com/wp-content/uploads/ChatGPT-Image-Jun-9-2026-09_26_38-AM.png",
+  "manual": "https://www.emxaccesscontrolsensors.com/access-controls-folder/manuals/kpx-100-manual.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto de la página oficial (1254 px). Ojo: el nombre del archivo indica que EMX la generó con IA, aunque coincide con el producto."
+ },
+ {
+  "qb": "QB-1085",
+  "parte": "HAR-11",
+  "pagina": "https://elitegates.net/products/emx-har-11-loop-detector-harness-11-pin",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/LoopDetectorHarness_103ab256-a0d6-4e11-b67a-557fff0cc7de.jpg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "EMX no tiene ficha del HAR-11. Elite Gates sí lista el HAR-11, pero usa la misma foto genérica de arnés de 11 pines que pone para otra marca (Reno). Revisar."
+ },
+ {
+  "qb": "QB-865",
+  "parte": "10675315",
+  "pagina": "https://www.gatedepot.com/products/faac-10675315-770-operator-only",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/4e04fd91bb84b9.66113335.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Operador secundario FAAC 770 (la tienda usa el sufijo .5). La foto muestra el operador en su caja de cimentación con tapa. Foto de Gate Depot (marca de agua tenue)."
+ },
+ {
+  "qb": "QB-863",
+  "parte": "108710151 (S800H CBAC secundario)",
+  "pagina": "https://elitegates.net/products/faac-s800h-in-ground-dual-swing-gate-opener",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/S800H-Dual-Kit.jpg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "Ningún distribuidor tiene página propia del 108710151. Elite Gates lo nombra como parte del kit doble S800H; la foto es del kit doble completo (dos operadores, caja y controles). Revisar."
+ },
+ {
+  "qb": "QB-149",
+  "parte": "KPR2000",
+  "pagina": "https://www.liftmaster.com/kpr2000-proximity-card-reader/p/KPR2000",
+  "imagen": "https://embed.widencdn.net/img/cgi/ewp6lmk0fw/2048px/KPR2000S_hero_1.png",
+  "manual": "https://cgi.widen.net/content/nep24kyzhi/original/0137261.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial LiftMaster; manual de instalación."
+ },
+ {
+  "qb": "QB-221",
+  "parte": "LMUNTG",
+  "pagina": "https://elitegates.net/products/liftmaster-lmuntg-windshield-headlamp-tags-rfid-qty-50",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/LiftmasterLMUNTG.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto. Elite Gates (paquete de 50 en esa tienda)."
+ },
+ {
+  "qb": "QB-383",
+  "parte": "ACTP715-SK",
+  "pagina": "https://elitegates.net/products/platinum-access-actp715-sk-single-swing-gate-opener",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/ACTP715.jpg",
+  "manual": "https://platinumasi.com/wp-content/uploads/2019/05/ACTP715-Manual.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Es marca Platinum (no LiftMaster). Platinum solo muestra «ACTP715» sin el sufijo -SK; foto de Elite Gates con el número exacto; manual del fabricante."
+ },
+ {
+  "qb": "QB-875",
+  "parte": "MYQ-C43AXXW",
+  "pagina": "https://www.liftmaster.com/smart-outdoor-wired-camera/p/MYQ-C43AXXW",
+  "imagen": "https://embed.widencdn.net/img/cgi/fononoydsc/2048px/MYQ-C43AXXW-pdp-1.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial LiftMaster."
+ },
+ {
+  "qb": "QB-713",
+  "parte": "DC7AH",
+  "pagina": "https://www.controlledproducts.com/itemdetail/DC7AH",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/dc7ah.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Kit de batería 7 Ah. Foto de Controlled Products Systems Group (distribuidor de portones y control de acceso)."
+ },
+ {
+  "qb": "QB-521",
+  "parte": "JHDC7S1BMC",
+  "pagina": "https://www.controlledproducts.com/itemdetail/JHDC7S1BMC",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/jhdc-13.png",
+  "manual": "https://cgi.widen.net/content/1wdhdwrodo/original/114-6042-000.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "liftmaster.com solo tiene la página de la familia JHDC sin este número. Foto de Controlled Products Systems Group (distribuidor de portones y control de acceso). Manual oficial MAXUM (JDC/RJDC/JHDC/TDC)."
+ },
+ {
+  "qb": "QB-714",
+  "parte": "H501L5L-MC",
+  "pagina": "https://www.controlledproducts.com/itemdetail/H501L5L-MC",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/h3.png",
+  "manual": "https://cgi.widen.net/content/fad0xiatt0/original/01-39130.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de 458 px. Foto de Controlled Products Systems Group (distribuidor de portones y control de acceso). Manual oficial Logic 5.0 (H, J, T...)."
+ },
+ {
+  "qb": "QB-614",
+  "parte": "TDC12S1BMC",
+  "pagina": "https://www.controlledproducts.com/itemdetail/TDC12S1BMC",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/tdc-1.png",
+  "manual": "https://cgi.widen.net/content/1wdhdwrodo/original/114-6042-000.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "liftmaster.com solo tiene la página de la familia TDC. Foto de Controlled Products Systems Group (distribuidor de portones y control de acceso). Manual oficial MAXUM."
+ },
+ {
+  "qb": "QB-1031",
+  "parte": "MJ5011U (la tienda: MJ5011U-ROL)",
+  "pagina": "https://www.controlledproducts.com/itemdetail/MJ5011U",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/mj5011u1.jpg",
+  "manual": "https://cgi.widen.net/content/sav7rqm4ba/original/01-34213.pdf",
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "No se encontró el sufijo -ROL en ninguna fuente; la foto es del MJ5011U (lleva marca de agua del distribuidor). Manual oficial MJ5011U."
+ },
+ {
+  "qb": "QB-1088",
+  "parte": "041A5250-2",
+  "pagina": "https://www.liftmaster.com/belt-kit-10/p/041A5250-2",
+  "imagen": "https://embed.widencdn.net/img/cgi/zlxmmab41w/2048px/041A5250-2_pbelt_hero-1.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Página oficial del 041A5250-2 (el título dice 041S5250-2, misma pieza)."
+ },
+ {
+  "qb": "QB-1070",
+  "parte": "2420L",
+  "pagina": "https://www.liftmaster.com/3-4-hps-chain-drive-opener-with-built-in-camera-battery-backup-and-myq-connectivity/p/2420L",
+  "imagen": "https://embed.widencdn.net/img/cgi/gjlfij1aco/2048px/2420L_1BEN_LM_1.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial LiftMaster."
+ },
+ {
+  "qb": "QB-211",
+  "parte": "K16-GT2-7",
+  "pagina": "https://elitegates.net/products/liftmaster-k16-gt2-7-timing-belt-for-csl24-gate-systems",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/K16-GT2-7.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-156",
+  "parte": "K1D8389-1CC",
+  "pagina": "https://elitegates.net/products/liftmaster-k1d8389-1cc-circuit-board",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/LiftmasterK1D8389-1CC.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-681",
+  "parte": "K80-50295",
+  "pagina": "https://elitegates.net/products/liftmaster-elite-q118-access-key-k80-50295",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/K80-50295_1c4f79e9-5461-40cc-8581-ae49daa44ace.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto. Una sola llave en la foto (el producto trae 2)."
+ },
+ {
+  "qb": "QB-392",
+  "parte": "Q003 (K07-50637)",
+  "pagina": "https://elitegates.net/products/elite-q003-chain-bolt",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/EliteQ003ChainBolt.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto. La tienda lo lista como K07-50637 (Elite Q003)."
+ },
+ {
+  "qb": "QB-391",
+  "parte": "K23-50099 (Q029)",
+  "pagina": "https://elitegates.net/products/liftmaster-k23-50099-limit-switch",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/K23-50099.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-544",
+  "parte": "K1D6597-1CC",
+  "pagina": "https://elitegates.net/products/liftmaster-k1d6597-1cc-main-circuit-board",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/K1D6597-1CC.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-290",
+  "parte": "K75-50156",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "No se encontró en el fabricante ni en distribuidores de portones. Sin foto."
+ },
+ {
+  "qb": "QB-425",
+  "parte": "02-108 (la tienda: G02108)",
+  "pagina": "https://www.controlledproducts.com/itemdetail?auto=1&itemcode=02-108",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/02-108.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "La tienda usa el prefijo G; el número de LiftMaster es 02-108, estación de 3 botones para empotrar (flush mount). Foto de Controlled Products Systems Group (distribuidor de portones y control de acceso)."
+ },
+ {
+  "qb": "QB-733",
+  "parte": "K001A6837",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Elite Gates retiró la ficha (404); las demás tiendas bloquean el acceso automático o son marketplaces. Sin foto."
+ },
+ {
+  "qb": "QB-1089",
+  "parte": "K76-37016",
+  "pagina": "https://elitegates.net/products/liftmaster-k76-37016-receptacle-assembly",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/K76-37016_6210f577-662c-485e-ac35-5857249321fd.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-410",
+  "parte": "K20-1050B-1RSX",
+  "pagina": "https://elitegates.net/products/liftmaster-k20-1050b-1rsx-motor-1-2-horsepower",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/LiftmasterK20-1050B-1RSX.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-625",
+  "parte": "K76-35321",
+  "pagina": "https://elitegates.net/products/liftmaster-k76-35321-limit-assembly-kit",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/LM-K76-35321.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto. El número real es K76-35321 (el SKU de entrada decía RSW12UL)."
+ },
+ {
+  "qb": "QB-592",
+  "parte": "K1D8402-1CC",
+  "pagina": "https://elitegates.net/products/liftmaster-k1d84021-cc-motor-drive-power-board-1-hp",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/Liftmaster_K1D8402-1CC.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto. El título de la tienda tiene un error de tipeo (K1D84021-CC); la foto se llama K1D8402-1CC."
+ },
+ {
+  "qb": "QB-816",
+  "parte": "MA031",
+  "pagina": "https://elitegates.net/products/liftmaster-ma031-adapter-collars-for-padded-arm",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/LiftmasterMA031.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-222",
+  "parte": "MALED17",
+  "pagina": "https://elitegates.net/products/liftmaster-maled17-barrier-arm-with-led-strip-17-ft",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/MALED17_arm_with_led.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-819",
+  "parte": "RGL24LY",
+  "pagina": "https://www.liftmaster.com/red-green-light/p/RGL24LY",
+  "imagen": "https://embed.widencdn.net/img/cgi/0tnhyjwzml/2048px/RGL24LY_HERO_1.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial LiftMaster."
+ },
+ {
+  "qb": "QB-265",
+  "parte": "HDSW24UL",
+  "pagina": "https://www.liftmaster.com/24vdc-heavy-duty-variable-speed-swing-gate-operator/p/HDSW24UL",
+  "imagen": "https://embed.widencdn.net/img/cgi/teyuxd0nvb/2048px/HDSW24UL_hero_1.png",
+  "manual": "https://cgi.widen.net/content/6ivrio63xn/original/114-5335.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial; el manual en inglés publicado es el de equipos fabricados antes de 2022."
+ },
+ {
+  "qb": "QB-581",
+  "parte": "LA500CONTXLMUL",
+  "pagina": "https://elitegates.net/products/liftmaster-la500contxlmul-control-panel-extra-large-metal-box",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/LiftmasterLA500CONTXLMULControlPanelExtraLargeMetalBox.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-158",
+  "parte": "CSL24ULWK (CSL24ULWK-MC)",
+  "pagina": "https://www.controlledproducts.com/itemdetail?auto=1&itemcode=CSL24ULWK-MC",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/csl24ulwk.jpg",
+  "manual": "https://cgi.widen.net/content/pokumurqoy/original/0139381.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "El distribuidor añade el sufijo -MC. La foto muestra el operador con sus accesorios (kit inalámbrico de borde). Manual oficial del CSL24UL."
+ },
+ {
+  "qb": "QB-578",
+  "parte": "K77-37857",
+  "pagina": "https://elitegates.net/products/liftmaster-k77-37857-operator-housing-cover-for-rsl12ul",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/rsl12ul-elitegates_593fdb7d-5fb3-4358-bc69-e164d8604408.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto. La foto muestra el operador RSL12UL con su cubierta puesta. El número real es K77-37857 (el SKU de entrada decía RSL12UL)."
+ },
+ {
+  "qb": "QB-286",
+  "parte": "MATDCBB3 (MATDCBB3-MC)",
+  "pagina": "https://www.controlledproducts.com/itemdetail?auto=1&itemcode=MATDCBB3-MC",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/matdcbb3.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Elite Gates solo tenía una foto con fondo de calle; esta es de Controlled Products (lleva marca de agua del distribuidor)."
+ },
+ {
+  "qb": "QB-200",
+  "parte": "K204B0195-1",
+  "pagina": "https://www.gatedepot.com/products/liftmaster-k204b0195-1",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/liftmaster-k204b0195-1.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Fuente de poder 14.5V; Elite Gates solo tenía el K204B0195 (sin -1). Foto de Gate Depot (marca de agua tenue)."
+ },
+ {
+  "qb": "QB-565",
+  "parte": "A12330SGLPK",
+  "pagina": "https://elitegates.net/products/liftmaster-a12330sglpk-33-amp-battery-12v-for-solar-gate-openers",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/A12330SGLPK.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto. La batería de la foto es marca Power-Sonic (la que LiftMaster vende con ese número)."
+ },
+ {
+  "qb": "QB-546",
+  "parte": "K94-50262 (Q277)",
+  "pagina": "https://elitegates.net/products/elite-q277-wire-harness-dc-2000e",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "Elite Gates tiene la ficha (descontinuado) pero bloqueó la consulta por exceso de pedidos; no se pudo verificar la foto. Sin foto."
+ },
+ {
+  "qb": "QB-1081",
+  "parte": "LA412DC",
+  "pagina": "https://elitegates.net/products/liftmaster-la412-primary-arm",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/LIFTMASTER_LA412DC_499aee40-fc56-4838-b82f-3b4474397379.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-490",
+  "parte": "891LM",
+  "pagina": "https://elitegates.net/products/liftmaster-891lm-gate-and-garage-remote-control",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/891lm-elitegates.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates (distribuidor de portones); el fabricante no tiene ficha de este repuesto."
+ },
+ {
+  "qb": "QB-99",
+  "parte": "CSL24UL",
+  "pagina": "https://www.liftmaster.com/24vdc-high-traffic-commercial-slide-gate-operator/p/CSL24UL",
+  "imagen": "https://embed.widencdn.net/img/cgi/pvjliwmnfk/2048px/CSL24UL_hero_1.png",
+  "manual": "https://cgi.widen.net/content/pokumurqoy/original/0139381.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial LiftMaster; manual de instalación."
+ },
+ {
+  "qb": "QB-393",
+  "parte": "S505AL",
+  "pagina": "https://www.liftmaster.com/s505al-resistive-edge/p/S505AL",
+  "imagen": "https://embed.widencdn.net/img/cgi/73huqjucat/2048px/S504_hero_1.png",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Página oficial del S505AL; el archivo de la foto se llama S504 (la misma foto de la familia de bordes)."
+ },
+ {
+  "qb": "QB-1040",
+  "parte": "PB-NLED",
+  "pagina": "https://lockeyusa.com/product/pb-nled/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2018/06/PBNLED.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial Lockey (420x480)."
+ },
+ {
+  "qb": "QB-440",
+  "parte": "2835SN",
+  "pagina": "https://lockeyusa.com/product/2835/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2021/01/2835SN.jpg",
+  "manual": "https://lockeyusa.com/wp-content/uploads/2020/01/2830-2835-Installation-Instructions-updated-1.8.2020-reduced.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "El nombre de la tienda dice «2535-SN» por error; la descripción y la foto son del 2835 en níquel satinado (SN)."
+ },
+ {
+  "qb": "QB-585",
+  "parte": "2835 acabado OIL (foto 2835OB)",
+  "pagina": "https://lockeyusa.com/product/2835/",
+  "imagen": "https://lockeyusa.com/wp-content/uploads/2021/01/2835OB.jpg",
+  "manual": "https://lockeyusa.com/wp-content/uploads/2020/01/2830-2835-Installation-Instructions-updated-1.8.2020-reduced.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "La página lista el acabado Oil Rubbed Bronze (OIL); la foto se llama 2835OB. Combinación sencilla."
+ },
+ {
+  "qb": "QB-165",
+  "parte": "8GU1H",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Batería MK (fabricada por East Penn/Deka). Solo aparece en tiendas de baterías y movilidad, no en distribuidores de portones. Sin foto."
+ },
+ {
+  "qb": "QB-855",
+  "parte": "RB-P-K10C (la tienda: RB-P-K10)",
+  "pagina": "https://www.controlledproducts.com/itemdetail?auto=1&itemcode=RB-P-K10C",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/rb-p-k10c.png",
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "El distribuidor tiene el RB-P-K10C (kit RBAND pulsado); no se encontró el RB-P-K10 sin la C. Revisar si es el mismo."
+ },
+ {
+  "qb": "QB-708",
+  "parte": "LINEAR621 (la tienda: LINEAR621-B8)",
+  "pagina": "https://linear-solutions.com/product/the-value-driven-garage-door-opener/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/Nice-Linear-621-GDO_right_angleWEB2.jpg",
+  "manual": "https://s47334.pcdn.co/wp-content/uploads/Linear-621-661-Manual.pdf",
+  "coincide": false,
+  "fuente": "fabricante",
+  "nota": "La página oficial es del abridor Linear 621 pero no muestra el código exacto LINEAR621-B8 (el -B8 parece ser la versión con riel de banda de 8 ft). Foto y manual del 621."
+ },
+ {
+  "qb": "QB-907",
+  "parte": "HydraSwing 80F",
+  "pagina": "https://secureopeners.com/store/hydraswing-80f-hydra-swing-80-f.html",
+  "imagen": "https://secureopeners.com/store/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/h/s/hs-black.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Es marca HySecurity (Nice). Foto de Secure Openers (distribuidor de operadores de portón), 780 px, en la página específica del 80F; la foto es de la línea HydraSwing."
+ },
+ {
+  "qb": "QB-922",
+  "parte": "35-2 (la tienda: O-35-2)",
+  "pagina": "https://www.controlledproducts.com/itemdetail?auto=1&itemcode=35-2",
+  "imagen": "https://www.controlledproducts.com/ecomm_images/items/large/35-2.jpg",
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "El distribuidor lo lista como 35-2 «Chassis and Arm, Secondary Operator» de Nice; la tienda usa O-35-2 y lo describe como kit con más piezas. Revisar."
+ },
+ {
+  "qb": "QB-709",
+  "parte": "DNT00093 (MTS3)",
+  "pagina": "https://linear-solutions.com/product/mts3-3-button-remote-megacode-transmitter-dnt00093/",
+  "imagen": "https://s47334.pcdn.co/wp-content/uploads/MTS3.jpg",
+  "manual": "https://s47334.pcdn.co/wp-content/uploads/pdf_MTS3_manual.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial (390x385)."
+ },
+ {
+  "qb": "QB-951",
+  "parte": "ON2E/A",
+  "pagina": "https://elitegates.net/products/hysecurity-on2e-a-era-one-remote-control",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/HysecurityON2E-AEraOneRemoteControl.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Control Era One de Nice/HySecurity; foto de Elite Gates."
+ },
+ {
+  "qb": "QB-906",
+  "parte": "MX4621 (Hy5B 2.0)",
+  "pagina": "https://elitegates.net/products/hysecurity-mx4621-hy5b-loop-detector",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/products/MX4621.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Foto de Elite Gates; el número real es MX4621 (HY-5B es el nombre del modelo)."
+ },
+ {
+  "qb": "QB-605",
+  "parte": "BLGOC-2000",
+  "pagina": "https://www.gatedepot.com/products/platinum-access-blgoc-2000-main-board",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "La página existe pero no tiene foto; Elite Gates solo tiene la BLGOC-2400. Sin foto."
+ },
+ {
+  "qb": "QB-343",
+  "parte": "SWOS-KW-M",
+  "pagina": "https://www.gatedepot.com/products/platinum-access-swos-kw-m-swing-output-shaft-keyway-metal",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "Número real deducido: SWOS-KW-M (Swing Output Shaft Keyway - Metal). Gate Depot tiene la ficha pero sin foto."
+ },
+ {
+  "qb": "QB-423",
+  "parte": "BLGOC-2400",
+  "pagina": "https://elitegates.net/products/platinum-access-blgoc-2400-control-board",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/BLGOC-2400.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Platinum no publica repuestos; foto de Elite Gates."
+ },
+ {
+  "qb": "QB-1080",
+  "parte": "LMNUT",
+  "pagina": "https://www.gatedepot.com/products/platinum-access-lmnut-slider-limit-nut",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "La página existe pero no tiene foto. Sin foto."
+ },
+ {
+  "qb": "QB-201",
+  "parte": "BLSL840",
+  "pagina": "https://elitegates.net/products/platinum-access-blsl840-slide-gate-operator",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/BLSL840-Front-View.jpg",
+  "manual": "https://platinumasi.com/wp-content/uploads/2019/05/BLSL840-Manual-1.pdf",
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "La foto de platinumasi.com mide solo 245x290; se usa la de Elite Gates (2500 px). Manual del fabricante."
+ },
+ {
+  "qb": "QB-1075",
+  "parte": "RTM-4B",
+  "pagina": "https://www.gatedepot.com/products/platinum-access-rtm-rtc-transmitters",
+  "imagen": "https://cdn.shopify.com/s/files/1/0855/0363/9768/files/55bacb088985f2.30705492.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "La página tiene la variante RTM-4B Master Transmitter; esta foto muestra solo el control de 4 botones. Foto de Gate Depot (marca de agua tenue)."
+ },
+ {
+  "qb": "QB-543",
+  "parte": "BLGOC-2400LDR",
+  "pagina": "https://elitegates.net/products/platinum-access-blgoc-2400-ldr-loop-rack",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/BLGOC-2400_LDR.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "Platinum no publica repuestos; foto de Elite Gates (la tarjeta dice BLGOC-2400LDR)."
+ },
+ {
+  "qb": "QB-361",
+  "parte": "800-80-30 (Key Switch Box)",
+  "pagina": "https://www.ramsetinc.com/accessories/p/key-switch-box",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/4f3e34d0-f13f-4dd2-911a-acdc9cc280f9/2409-Ramset-1024956.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial; la página es «Key Switch Box», número 800-80-30."
+ },
+ {
+  "qb": "QB-688",
+  "parte": "800-24-21",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Ramset publica la lista de repuestos sin fotos y este número no aparece (la lista del RAM 1000 trae 800-24-22). Sin foto."
+ },
+ {
+  "qb": "QB-774",
+  "parte": "800-83-32",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Ramset no publica este número ni foto de rodillo negro con soporte C. Sin foto."
+ },
+ {
+  "qb": "QB-978",
+  "parte": "800-26-00",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "No aparece en las listas de repuestos de Ramset (el RAM 300 trae 800-26-01). Sin foto."
+ },
+ {
+  "qb": "QB-294",
+  "parte": "800-65-01",
+  "pagina": "https://www.ramsetinc.com/ram5700dc",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/ebb4a874-c82e-40b5-beca-543f585c812b/2023_05_12_RAMSET_Logic+Board_024.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Número deducido por el nombre: la página lista «800-65-01 Control Board, Logic [AC/DC]» y muestra la foto de la tarjeta lógica."
+ },
+ {
+  "qb": "QB-773",
+  "parte": "800-83-38",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Ramset no publica este número. Sin foto."
+ },
+ {
+  "qb": "QB-366",
+  "parte": "Horn Alarm Buzzer (800-70-22)",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Aparece en la lista de repuestos («Horn Alarm Buzzer, 120 dB», 800-70-22) pero sin foto."
+ },
+ {
+  "qb": "QB-31",
+  "parte": "Limit Switch R100",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Aparece en la lista de repuestos sin foto. Sin foto."
+ },
+ {
+  "qb": "QB-173",
+  "parte": "800-20-51 (Limit Switch Nuts R1000/R5500)",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Aparece en la lista de repuestos del RAM 1000 sin foto."
+ },
+ {
+  "qb": "QB-12",
+  "parte": "RAM 300 AC (la tienda: INT'L)",
+  "pagina": "https://www.ramsetinc.com/ram300ac",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/2b3269eb-6bb3-4027-8f61-7ccd55b71439/RAM+300+COVER_MASTER.jpg",
+  "manual": "https://static1.squarespace.com/static/661ede637debc2217e01eaa1/t/666a645f94e4b55538dbb67d/1719949826852/RAM30_300_302_PrintReady.pdf",
+  "coincide": false,
+  "fuente": "fabricante",
+  "nota": "Foto oficial del RAM 300 AC; la versión INT'L (internacional) no tiene página propia. Revisar si se ve igual."
+ },
+ {
+  "qb": "QB-256",
+  "parte": "Cover Assembly R100",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "La página del RAM 100 no muestra la cubierta suelta con número. Sin foto."
+ },
+ {
+  "qb": "QB-405",
+  "parte": "Motor 1/2 HP 120 VAC (swing)",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "La lista de repuestos lo nombra sin foto. Sin foto."
+ },
+ {
+  "qb": "QB-207",
+  "parte": "RAM 100 AC (7th edition)",
+  "pagina": "https://www.ramsetinc.com/ram100",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/11377a96-2d90-4475-bb58-bcc3818ca650/R100+COVER_MASTER.jpg",
+  "manual": "https://static1.squarespace.com/static/661ede637debc2217e01eaa1/t/666a629f53ea68250d162076/1719949826852/R100-1000-5500-MANUAL-7TH.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial; manual de la 7.a edición (R100/1000/5500)."
+ },
+ {
+  "qb": "QB-498",
+  "parte": "RAM 1000 AC",
+  "pagina": "https://www.ramsetinc.com/ram1000ac",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/c6e0358f-8de6-40d7-ad7f-d0b6ffd9c37d/RAM+1000_5500+COVER_MASTER.jpg",
+  "manual": "https://static1.squarespace.com/static/661ede637debc2217e01eaa1/t/666a629f53ea68250d162076/1719949826852/R100-1000-5500-MANUAL-7TH.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Foto oficial (la misma carcasa del RAM 1000/5500)."
+ },
+ {
+  "qb": "QB-550",
+  "parte": "Cam, Limit 1 3/8 (RAM 302)",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "No aparece con foto. Sin foto."
+ },
+ {
+  "qb": "QB-904",
+  "parte": "RAM 5700 DC",
+  "pagina": "https://www.ramsetinc.com/ram5700dc",
+  "imagen": "https://images.squarespace-cdn.com/content/v1/661ede637debc2217e01eaa1/f2045f93-d10f-4d4f-aa96-7ff434df4553/RAM+5700+COVER_MASTER_V02.jpg",
+  "manual": "https://static1.squarespace.com/static/661ede637debc2217e01eaa1/t/666d5cf11b97cd778a7b94a9/1719949826852/5700+DC+V3+%281%29.pdf",
+  "coincide": true,
+  "fuente": "fabricante",
+  "nota": "Ramset solo fabrica el RAM 5700 en versión DC; foto oficial (1500 px). El PDF es el documento del 5700 DC publicado en esa página."
+ },
+ {
+  "qb": "QB-997",
+  "parte": "PR-3123-PQ",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "seco-larm.com bloquea el acceso automático (verificación de Cloudflare, no se forzó) y ningún distribuidor de portones revisado lo tiene. Sin foto: se puede sacar a mano de seco-larm.com en el navegador."
+ },
+ {
+  "qb": "QB-560",
+  "parte": "DP-264-1C7Q",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "seco-larm.com bloquea el acceso automático (verificación de Cloudflare, no se forzó) y ningún distribuidor de portones revisado lo tiene. Sin foto: se puede sacar a mano de seco-larm.com en el navegador."
+ },
+ {
+  "qb": "QB-671",
+  "parte": "E-942F1300/ZQ",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "seco-larm.com bloquea el acceso automático (verificación de Cloudflare, no se forzó) y ningún distribuidor de portones revisado lo tiene. Sin foto: se puede sacar a mano de seco-larm.com en el navegador."
+ },
+ {
+  "qb": "QB-574",
+  "parte": "SD-C101-SBAQ",
+  "pagina": "https://elitegates.net/products/seco-larm-sd-c101-sbaq-grade-1-door-closer",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/SD-C101-SBAQ.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "seco-larm.com bloquea el acceso automático (verificación de Cloudflare); foto de Elite Gates."
+ },
+ {
+  "qb": "QB-1050",
+  "parte": "ST-UV12-S1.0Q",
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "seco-larm.com bloquea el acceso automático (verificación de Cloudflare, no se forzó) y ningún distribuidor de portones revisado lo tiene. Sin foto: se puede sacar a mano de seco-larm.com en el navegador."
+ },
+ {
+  "qb": "QB-305",
+  "parte": "E-931-S45RRQ",
+  "pagina": "https://elitegates.net/products/seco-larm-e-931-s45rrq-photoeye-w-reflector-non-ul",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/E-931-S45RRQ.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "seco-larm.com bloquea el acceso automático; foto de Elite Gates."
+ },
+ {
+  "qb": "QB-750",
+  "parte": "SPM020P-F",
+  "pagina": "https://solartechpower.com/product/spm020p-f/",
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": "fabricante",
+  "nota": "La página oficial existe, pero la única foto mide 150x150 con una franja roja (la otra imagen es una tabla de especificaciones). Sin foto útil."
+ },
+ {
+  "qb": "QB-776",
+  "parte": null,
+  "pagina": null,
+  "imagen": null,
+  "manual": null,
+  "coincide": false,
+  "fuente": null,
+  "nota": "Producto genérico sin número de parte (panel 90 W 24 V). Sin foto."
+ },
+ {
+  "qb": "QB-488",
+  "parte": "DSIP10",
+  "pagina": "https://elitegates.net/products/viking-dsip10-idler-wheel-for-slide-gate-operators",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/VikingDSIP10IdlerWheel.jpg",
+  "manual": null,
+  "coincide": true,
+  "fuente": "distribuidor",
+  "nota": "vikingaccess.com no publica repuestos; foto de Elite Gates."
+ },
+ {
+  "qb": "QB-443",
+  "parte": "L-3 (foto del VA-L3SPS)",
+  "pagina": "https://elitegates.net/products/viking-l3-slide-gate-opener-sps-model",
+  "imagen": "https://cdn.shopify.com/s/files/1/0141/9617/8998/files/VA-L3SPS_with_cover.jpg",
+  "manual": "https://www.vikingaccess.com/_files/ugd/997df4_6185e86036ef486bad6f080477138d76.pdf",
+  "coincide": false,
+  "fuente": "distribuidor",
+  "nota": "La página del L-3 en vikingaccess.com no muestra foto del equipo (solo íconos). La foto es del L3 versión SPS de Elite Gates; la carcasa es la misma, pero el modelo exacto puede ser otro. Manual de usuario del L-3 del fabricante."
+ }
+]

@@ -1,0 +1,1034 @@
+[
+ {
+  "qb": "QB-914",
+  "sku": "EL00C-RAD",
+  "brand": "AES",
+  "cat": "safety",
+  "en": "AES EL00C-RAD E-loop Commercial Radar Loop",
+  "d": "EL00C-RAD AES E-Loop Commercial Radar Loop, Presence Mode, Includes Wireless Detection Module Only. Dual sensor technology. Magnetic field and Radar detection."
+ },
+ {
+  "qb": "QB-673",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "hardware",
+  "en": "ALL O Matic Bldc-pro Control BOX DC / Logic Board",
+  "d": "All-O-Matic BLDC-PRO Control Box DC Control / Logic Board."
+ },
+ {
+  "qb": "QB-53",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "hardware",
+  "en": "ALL O Matic Chain #41 (nickel Plated) 41NP X 10",
+  "d": "ALL O MATIC Roller Chain #41 10 Ft/Box / Nickel Plated."
+ },
+ {
+  "qb": "QB-834",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "hardware",
+  "en": "ALL O Matic Mag-pcb Maglock Board",
+  "d": "MAG-PCB All-O-Matic Maglock Board for a AML-1200B"
+ },
+ {
+  "qb": "QB-663",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "hardware",
+  "en": "ALL O Matic Master Link 41NP CL",
+  "d": null
+ },
+ {
+  "qb": "QB-899",
+  "sku": "SW-325DC",
+  "brand": "ALL-O-MATIC",
+  "cat": "hardware",
+  "en": "ALL O Matic Gearbox for SW-325DC",
+  "d": "GBX-325 All-O-Matic Gearbox for SW-325DC"
+ },
+ {
+  "qb": "QB-954",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "hardware",
+  "en": "ALL O Matic Mache-prime Swing Motor DC",
+  "d": "MACH-PRIME All-O-Matic Mach Prime Column Mount Swing Gate Operator Only, Does Not Include Control Box."
+ },
+ {
+  "qb": "QB-898",
+  "sku": "SW-325DC",
+  "brand": "ALL-O-MATIC",
+  "cat": "hardware",
+  "en": "ALL O Matic SW-325DC Swinger ARM",
+  "d": "SRA-RR325 All-O-Matic Complete Swinger Arm Only For SW-325DC Swing Gate Operator"
+ },
+ {
+  "qb": "QB-944",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "op",
+  "en": "ALL O Matic 1/2 HP AC Overhead Gate Operator - 10' Rail",
+  "d": "1/2 HP AC OVERHEAD GATE OPERATOR - 10' RAIL"
+ },
+ {
+  "qb": "QB-642",
+  "sku": "SL-150DC",
+  "brand": "ALL-O-MATIC",
+  "cat": "op",
+  "en": "ALL O Matic SL-150DC PRO 1/2 HP (W/ Foot Pedal)",
+  "d": "SL-150DC PRO 1/2 HP All-O-Matic Slide Gate Pad Mount Operator, 1/2HP 24VDC Brushless Motor, Continuous Duty, Max Gate Weight: 3000lbs, Max Gate Length:60ft, Integrated Battery Backup Up To 100 Cycles On A 1000lb Gate, In"
+ },
+ {
+  "qb": "QB-466",
+  "sku": "SW-300DC",
+  "brand": "ALL-O-MATIC",
+  "cat": "op",
+  "en": "ALL O Matic SW-300DC PRO",
+  "d": "SW-300DC PRO All-O-Matic Swing Gate Pad Mount Operator, 1/2HP 24VDC Brushless Motor, Continuous Duty, Max Gate Weight:1200lbs, Max Gate Length: 20ft, 24 VDC brushless - ½ HP motor, Intergrated Battery Backup Up To 160 Cy"
+ },
+ {
+  "qb": "QB-666",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "pedestal",
+  "en": "ALL O Matic IN Ground Gooseneck Post 72\" AGN-GN1-72",
+  "d": "ALL O MATIC IN GROUND GOOSENECK POST 72\" AGN-GN1-72."
+ },
+ {
+  "qb": "QB-814",
+  "sku": "",
+  "brand": "ALL-O-MATIC",
+  "cat": "safety",
+  "en": "ALL O Matic Mq-edge LED & Safety Edge KIT for Magna Q 15 FT Barrier ARM",
+  "d": "All-O-Matic MQ-EDGE-15 Magna Q low voltage LED Light Strip & Safety Edge Sensor combination for 15' Arm."
+ },
+ {
+  "qb": "QB-138",
+  "sku": "FLB100",
+  "brand": "Access One",
+  "cat": "access",
+  "en": "Access One FLB100 Firebox (fire department access)",
+  "d": "Access One Technologies FLB100 Universal Fire Lock Box Standard Size. Design for Knox or Padlock applications. Note: Knox lock not included."
+ },
+ {
+  "qb": "QB-988",
+  "sku": "",
+  "brand": "Cartell",
+  "cat": "power",
+  "en": "Cartell Cw-bbc Replacement Battery",
+  "d": "CW-BBC Cartell CR123A Batteries with Battery Clips (2) for CW-SYS"
+ },
+ {
+  "qb": "QB-641",
+  "sku": "",
+  "brand": "Diablo",
+  "cat": "safety",
+  "en": "DIABLO XLP-8 (REPLACES DSP-6LP, DSP-7, DSP-7LP and DML-LP)",
+  "d": "Diablo XLP-8 Loop or Free Exit Probe Detector, 1 channel 1 output, low power, 8-40 VDC or 8-28 VAC. REPLACES DSP-6LP, DSP-7, DSP-7LP and DML-LP"
+ },
+ {
+  "qb": "QB-232",
+  "sku": "1508-195",
+  "brand": "DoorKing",
+  "cat": "access",
+  "en": "1508-195 Doorking UHF Headlight/windshield TAG for DK Prox Card Reader",
+  "d": "1508-195 Doorking UHF Headlight / Windshield Tag for DK Prox Card Reader, Sold In Blocks of 50"
+ },
+ {
+  "qb": "QB-891",
+  "sku": "1895-032",
+  "brand": "DoorKing",
+  "cat": "access",
+  "en": "1895-032 Replacement Keypad",
+  "d": "1895-032 Doorking Replacement Keypad Lighted Yel/Green Replacement for DKS 1837, 1835 and 1802-EPD"
+ },
+ {
+  "qb": "QB-270",
+  "sku": "1515-080",
+  "brand": "DoorKing",
+  "cat": "access",
+  "en": "Doorking Digital Keypad (1515-080)",
+  "d": "1515-080 Doorking Digital Keypad, PCBoard Programming via the keypad or from a DoorKing Android Digital Lock Manager app using Near Field Communication (NFC), Smart Open application allows users to activate their entry c"
+ },
+ {
+  "qb": "QB-848",
+  "sku": "",
+  "brand": "DoorKing",
+  "cat": "access",
+  "en": "Doorking Single Door Controller, Stand-alone, W/ Awid Proximity Card",
+  "d": "1520-080 Doorking Single Door Controller, Stand-alone, W/ AWID Proximity Card Reader, W/ 1000 Memory"
+ },
+ {
+  "qb": "QB-791",
+  "sku": "1200-036",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "1200-036 Doorking Offset Pad",
+  "d": "1200-036 Doorking Offset Pad / Surface Small Architectural Mount, 41.75\" (to Top Plate), 14\" Angle, Offset is for Vehicular Application, 4 x 4 Steel"
+ },
+ {
+  "qb": "QB-823",
+  "sku": "1601-555",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "1601-555 Doorking Octagonal Arm Alum",
+  "d": "1601-555 Doorking Octagonal Arm Alum 14 Ft"
+ },
+ {
+  "qb": "QB-831",
+  "sku": "1830-185",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "1830-185 Doorking Tcp/ip Network Connector",
+  "d": "1830-185 Doorking TCP/IP Network Connector For 1830 Series TES, Local Network Hosting"
+ },
+ {
+  "qb": "QB-472",
+  "sku": "1871-010",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "1871-010 Doorking Control / Logic Board For 1812 Classic Telephone Entry System",
+  "d": "1871-010 Doorking Control / Logic Board For 1812 Classic Telephone Entry System."
+ },
+ {
+  "qb": "QB-534",
+  "sku": "2600-442",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "2600-442 Doorking #40 Roller Chain, Box Of 20'",
+  "d": null
+ },
+ {
+  "qb": "QB-679",
+  "sku": "4502-009",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "4502-009 Doorking Replacement PCB Logic Board for 601, 602, 605, 610, 615, 620, 625, 630 Gateoperato",
+  "d": "4502-009 Doorking Replacement PCB Logic Board for 601, 602, 605, 610, 615, 620, 625, 630 Gate Operators."
+ },
+ {
+  "qb": "QB-542",
+  "sku": "",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "DoorKing 4502-018 Control Board",
+  "d": "4502-018 Doorking PCB Gate Operator 6050/6100/6300"
+ },
+ {
+  "qb": "QB-475",
+  "sku": "",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "Doorking Logic Board 4502-012 Pre 2016",
+  "d": "4502-012 Doorking Logic Board PCB Use On 6050, 6100, 6300 Operator Only ***Non-UL325 2016."
+ },
+ {
+  "qb": "QB-763",
+  "sku": "2358-010",
+  "brand": "DoorKing",
+  "cat": "hardware",
+  "en": "Doorking Tracker Expansion Board (2358-010)",
+  "d": "2358-010 Doorking Tracker Expansion Board"
+ },
+ {
+  "qb": "QB-271",
+  "sku": "1838-081",
+  "brand": "DoorKing",
+  "cat": "intercom",
+  "en": "1838-081 Doorking Access Controller",
+  "d": "1838-081 Doorking Access Controller With 3000 Codes, 16VAC, Maximum 3000 Users, 2 Doors Expandable To 16, 3 Relays For Door/Gate Control, 2 Weigand Inputs, PC Programmable, Memory Included."
+ },
+ {
+  "qb": "QB-761",
+  "sku": "1800-080",
+  "brand": "DoorKing",
+  "cat": "intercom",
+  "en": "Doorking Cellular Voice & Data Adapter Control Box (1800-080)",
+  "d": "1800-080 Doorking Cellular Voice & Data Adapter Control Box, Used With The 1802, 1802-EPD, 1803, 1808, 1818, 1812, 1833, 1834, 1835, 1837 & 1838 DKS Entry Systems with Remote Account Manager software version 6.4 or highe"
+ },
+ {
+  "qb": "QB-760",
+  "sku": "1835-090",
+  "brand": "DoorKing",
+  "cat": "intercom",
+  "en": "Doorking Series Telephone Entry System (1835-090)",
+  "d": "1835-090 Doorking 1835 90 Series Telephone Entry System, 1 Line 20 Character LCD Display, Up to 3000 Phone Numbers, 255 Area Codes, 4-Digit Entry Codes, 3 Relays For Door/Gate Control, PC Programmable, 3000 Memory Includ"
+ },
+ {
+  "qb": "QB-790",
+  "sku": "1812-090",
+  "brand": "DoorKing",
+  "cat": "intercom",
+  "en": "Doorking Telephone Entry System (1812-090)",
+  "d": "1812-090 Doorking 1812 Access Plus Surface Mount Telephone Entry System, Stainless Steel Faceplate, Black Housing, Full Duplex voice communication, Up to 27 phone numbers (23 with intercom), 100 device codes (card, keypa"
+ },
+ {
+  "qb": "QB-747",
+  "sku": "2108-090",
+  "brand": "DoorKing",
+  "cat": "intercom",
+  "en": "Doorking eVolve Video Entry System (2108-090)",
+  "d": "2108-090 Doorking eVolve Residential Video Entry System, Surface Mount, Browser Based Control Dashboard, Ethernet or Cellular Connection, Up to 3 Entry Points, Up to 10 Residents with a Maximum of 4 Numbers per Resident,"
+ },
+ {
+  "qb": "QB-624",
+  "sku": "",
+  "brand": "DoorKing",
+  "cat": "lock",
+  "en": "Doorking 1610-083 Traffic Spikes Flush Mount",
+  "d": "Doorking 1610-083 Traffic Spikes Flush Mount Weighted w/ Lock Down."
+ },
+ {
+  "qb": "QB-631",
+  "sku": "6524-380",
+  "brand": "DoorKing",
+  "cat": "op",
+  "en": "6524-380 Doorking Swing Gate Operator DC 115V",
+  "d": "6524-380 Doorking Swing Gate Operator, 1/2HP Quadra Drive Heavy-Duty DC Motor, Operates 24 Volt DC Built-in Battery Back Up, 115/230V Input, Max Gate Weight 800lbs, Includes Arms (6500-430), Max Gate Length 16', 7.2 Ah b"
+ },
+ {
+  "qb": "QB-931",
+  "sku": "",
+  "brand": "DoorKing",
+  "cat": "op",
+  "en": "Doorking Barrier Gate Operator 1601-381",
+  "d": "1601-381 Doorking Barrier Gate Operator With DC Convenience Open Option, Reduced Rotation Speed, Continuous Duty, 1/2HP 115VAC 5.4amp, Operator Only, White Housing, Includes Photo-Reflective Beam (8080-057), Arm And Hard"
+ },
+ {
+  "qb": "QB-1024",
+  "sku": "9235-382",
+  "brand": "DoorKing",
+  "cat": "op",
+  "en": "Doorking Slide Gate Operator (9235-382)",
+  "d": "9235-382 Doorking Slide Gate Operator 3HP 460V 3P #60 Chain"
+ },
+ {
+  "qb": "QB-966",
+  "sku": "2600-263",
+  "brand": "DoorKing",
+  "cat": "pedestal",
+  "en": "2600-263 Doorking Hardware KIT for 6300 Model Post Mount Swing Gate Operator, (black)",
+  "d": "2600-263 Doorking New Style Hardware Kit For 6300 Model Post Mount Swing Gate Operator, Black"
+ },
+ {
+  "qb": "QB-999",
+  "sku": "8070-080",
+  "brand": "DoorKing",
+  "cat": "remote",
+  "en": "8070-080 Doorking 2 Button Transmitter",
+  "d": "8070-080 Doorking MicroPLUS TX 2B (blocks of 10 only - additional cost for special orders)"
+ },
+ {
+  "qb": "QB-743",
+  "sku": "4302-311",
+  "brand": "DoorKing",
+  "cat": "remote",
+  "en": "Doorking Standard Control Box For 6004, 6400, 6006 Actuator Arm (4302-311)",
+  "d": "4302-311 Doorking 120 VAC Standard Control Box For The 6004, 6400, 6006 Actuator Arm, Includes Two 3.5Ah Batteries (1801-009), One MicroPLUS/Clik Receiver (8040-080), One Photobeam Sensor (8080-057) and Two MicroPLUS Tra"
+ },
+ {
+  "qb": "QB-828",
+  "sku": "9410-010",
+  "brand": "DoorKing",
+  "cat": "safety",
+  "en": "9410-010 Doorking Plug In Loop Detector, 1 Channel, Use With Doorking Operators Only",
+  "d": "Doorking Plug In Loop Detector, 1 Channel, Use With Doorking Operators Only"
+ },
+ {
+  "qb": "QB-757",
+  "sku": "",
+  "brand": "DoorKing",
+  "cat": "safety",
+  "en": "Doorking Plug In Loop Detector, 2 Channel (9409-010 )",
+  "d": "9409-010 Doorking Plug In Loop Detector, 2 Channel, Used With DoorKing Operators Only"
+ },
+ {
+  "qb": "QB-219",
+  "sku": "PTM-120V",
+  "brand": "EMX",
+  "cat": "power",
+  "en": "EMX PTM-120V 7 DAY Digital Timer",
+  "d": "PTM-120V EMX 7 Day Digital Timer, 120 VAC/VDC Power Supply, 16 Events And 15 Daily Program Combinations, Memory Backup In Case Of Power Failure, DIN Rail Mount"
+ },
+ {
+  "qb": "QB-302",
+  "sku": "Q018",
+  "brand": "Elite",
+  "cat": "hardware",
+  "en": "Q018",
+  "d": "Elite motor 1/2 HP 115V 1ph\nFor CSW200 and SL3000 (1/2 HP gate operators)"
+ },
+ {
+  "qb": "QB-524",
+  "sku": "",
+  "brand": "FAAC",
+  "cat": "hardware",
+  "en": "FAAC Nylon Rack with steel reinforcement plus fittings",
+  "d": "4901204 FAAC Nylon Rack with steel reinforcement plus fittings, Box of 4 sections), Each section is 3.28'"
+ },
+ {
+  "qb": "QB-549",
+  "sku": "XP30",
+  "brand": "FAAC",
+  "cat": "safety",
+  "en": "785105 FAAC XP30 Thru Beam Photo Eyes",
+  "d": "785105 FAAC XP30 Thru Beam Photo Eyes, 24VDC, 100' Max Range, Wall/Column Installation Type. Sold and priced per pair"
+ },
+ {
+  "qb": "QB-539",
+  "sku": "DC2000",
+  "brand": "LiftMaster",
+  "cat": "access",
+  "en": "LiftMaster Controller (DC2000)",
+  "d": "DC2000 LiftMaster Controller only (includes Battery), for SL3000UL Operator, UL325 Listed, Belts not included ***Not Compliant with POST 2016 Models***"
+ },
+ {
+  "qb": "QB-370",
+  "sku": "LMMC-MINI",
+  "brand": "LiftMaster",
+  "cat": "access",
+  "en": "Lmmc-mini",
+  "d": "LiftMaster Contactless Smart Card Reader, iClass SE and HID PROX Technologies, RP10 Mini Mullion, Dimensions: 1.9'' x 4.1'' x 0.9'', also known as: DL91112."
+ },
+ {
+  "qb": "QB-874",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "camera",
+  "en": "LiftMaster Smart Garage Camera",
+  "d": "MYQ-C23AXXW LiftMaster Smart Garage Camera, 1080p full HD, 130 degree wide angle, easily attaches to metal surfaces, built-in Wi-Fi & allows for smartphone control with the MyQ App., works with Key by Amazon"
+ },
+ {
+  "qb": "QB-851",
+  "sku": "LC36M",
+  "brand": "LiftMaster",
+  "cat": "commercial",
+  "en": "LC36M Liftmaster Monitored Light Curtain",
+  "d": "LC36M LiftMaster Monitored Light Curtain, Maximum Door Width of 33ft., 36\" of Effective Height Coverage, Eight LEDs Per Side, 22 Cross Beams, Water Resistant IP67, Compatible with Logic 5.0, Medium Duty, DDO8900W, LJ8900"
+ },
+ {
+  "qb": "QB-594",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "commercial",
+  "en": "LiftMaster MAXUM Jackshaft Hoist",
+  "d": "JHDC12X1BMC LiftMaster MAXUM Jackshaft Hoist, Extended Duty, 120/240V Single Phase and 240V 3 Phase 3/4HP, Max Door Weight 1200lbs, includes CPS-U, BBU Capable. ***REMINDER*** Does not include sprocket"
+ },
+ {
+  "qb": "QB-504",
+  "sku": "MHS5011U-L",
+  "brand": "LiftMaster",
+  "cat": "commercial",
+  "en": "LiftMaster MHS5011U-L Medium Duty Logic Slow Speed Hoist Operator [Left Hand]",
+  "d": "MHS5011U-L LiftMaster Medium Duty Logic Slow Speed Hoist Operator, Left Hand, Includes Sprocket, Extra Drive Chain, CPS-U PhotoEyes, 3 Button Station, E.O. Kit Sold Separately ***Not for Residential Use***"
+ },
+ {
+  "qb": "QB-548",
+  "sku": "T753L5",
+  "brand": "LiftMaster",
+  "cat": "commercial",
+  "en": "LiftMaster T753L5 LM Trolley",
+  "d": "LiftMaster T753L5 LM Trolley, Head Only, Logic 5.0 Board"
+ },
+ {
+  "qb": "QB-601",
+  "sku": "MHS5011U-R",
+  "brand": "LiftMaster",
+  "cat": "commercial",
+  "en": "MHS5011U-R LiftMaster Medium Duty Logic Slow Speed Hoist Operator [Right Hand]",
+  "d": "MHS5011U-R LiftMaster Medium Duty Logic Slow Speed Hoist Operator, Right Hand, Includes Sprocket, Extra Drive Chain, CPS-U PhotoEyes, 3 Button Station, E.O. Kit Sold Separately, Includes Door Sprocket 15-41B60LGH ***Not "
+ },
+ {
+  "qb": "QB-704",
+  "sku": "81602-8",
+  "brand": "LiftMaster",
+  "cat": "garage",
+  "en": "LiftMaster Chain Drive Garage Door Operator Kit (81602-8)",
+  "d": "81602-8 LiftMaster Chain Drive Garage Door Operator Kit, DC, Wi-Fi, MyQ Capable, Single Sprocket, Includes One 3-Button Transmitter (893LM), One Wall Console (882LMW) and Battery Backup (485lm), With 8' Chain Rail (G1708"
+ },
+ {
+  "qb": "QB-1067",
+  "sku": "841LM",
+  "brand": "LiftMaster",
+  "cat": "garage",
+  "en": "Liftmaster Automatic Garage Door Lock (841LM)",
+  "d": "841LM LiftMaster Automatic Garage Door Lock for 8360WLB, 8550WLB, 8580WLB, 8587WL, WLED and 8500W. * This device is not backwards compatible, opener must have \"Auto Lock Capable\" printed on carton *"
+ },
+ {
+  "qb": "QB-1049",
+  "sku": "K16-GT2-4",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "K16-GT2-4 LIFTMASTER Drive Belt for RSL12V",
+  "d": null
+ },
+ {
+  "qb": "QB-155",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "K1D8388-1CC",
+  "d": "LiftMaster control board linear actuators \"u\". Control Board used for 2016 and Compatibility:\nLiftMaster LA400PGKUL\nLiftMaster LA412PKGUL\nLiftMaster LA500PKGUL"
+ },
+ {
+  "qb": "QB-485",
+  "sku": "K75-50101",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "K75-50101 LiftMaster Limit Switch Nut for SL-3000 and Roboslide.",
+  "d": "K75-50101 LiftMaster Limit Switch Nut for SL-3000 and Roboslide, use to adjust Travel, also known as: Q032"
+ },
+ {
+  "qb": "QB-1026",
+  "sku": "K76-34697-3",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "Liftmaster APS Encoder 12V for RSL12 (K76-34697-3)",
+  "d": "K76-34697-3 LiftMaster APS Encoder 12V with Harness for RSL12U"
+ },
+ {
+  "qb": "QB-957",
+  "sku": "K180A0357",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "Liftmaster Reset Switch for RSL12U, RSW12U, CSL24U & CSW24U Operators (K180A0357)",
+  "d": "K180A0357 LiftMaster Reset Switch for RSL12U, RSW12U, CSL24U and CSW24U Operators"
+ },
+ {
+  "qb": "QB-635",
+  "sku": "K16-50094",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "K16-50094 Liftmaster Cogged Belt, 4L220 (SL3000 Series).",
+  "d": "K16-50094 LiftMaster Cogged V Belt, 4L220, for SL3000 Series Slide Gate Operators, Also Known as Q020."
+ },
+ {
+  "qb": "QB-599",
+  "sku": "K75-40068",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "K75-40068 LiftMaster Idler Sprocket Kit",
+  "d": null
+ },
+ {
+  "qb": "QB-973",
+  "sku": "LA500HDTKITSTD",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "LA500HDTKITSTD LiftMaster LA500 Toroidal Transformer Kit with EMI Board, 220VAC",
+  "d": null
+ },
+ {
+  "qb": "QB-457",
+  "sku": "K07-50200",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "LiftMaster K07-50200 Coupling 2.5\"",
+  "d": "K07-50200 LiftMaster Coupling 2.5\" Outer Diameter, for use with various Robo Swing Gate Operators, also known as: Q181."
+ },
+ {
+  "qb": "QB-522",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "LiftMaster rolling sprocket kit",
+  "d": "71-1550B50LGH Rolling Sprocket Kit, 700lb Uninsulated Door, 50 Tooth, 1\" Bore X 1/4\" Keyway"
+ },
+ {
+  "qb": "QB-654",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "Liftmaster K1A6408 Absolute Position Encoder Assembly W/plastic Tray",
+  "d": "K1A6408 LiftMaster Absolute Position Encoder Assembly with plastic tray, RPM Board with mounting hardware for RSW12U, RSL12U, CSW24U, CSL24U and HCTDCUL Operators."
+ },
+ {
+  "qb": "QB-1007",
+  "sku": "K77-37708",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "Liftmaster K77-37708 Cover for SL3000501U and SL3000101U",
+  "d": "K77-37708 LiftMaster Cover for SL3000501U and SL3000101U **Made to order, lead time 2-3 weeks"
+ },
+ {
+  "qb": "QB-1072",
+  "sku": "K76-37253",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "Liftmaster Motor for RSL12UL (K76-37253)",
+  "d": "K76-37253 LiftMaster Motor, 1/8HP, 12VDC for RSL12UL Slide Gate Operator."
+ },
+ {
+  "qb": "QB-815",
+  "sku": "MA028",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "MA028 Liftmaster 14'X 4\" Round Padded Aluminium Barrier Gate ARM",
+  "d": "MA028 LM 14'X 4\" Round Padded Aluminum Barrier Gate Arm, Yellow, For MADCBB and MATDCBB, Requires Adapter Collars (MA031)"
+ },
+ {
+  "qb": "QB-818",
+  "sku": "MALED12",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "MALED12 Liftmaster 12'' LED ARM",
+  "d": "MALED12 LiftMaster 12 LED Arm (3 O.D.) for MA/MAT Operators"
+ },
+ {
+  "qb": "QB-175",
+  "sku": "Q401",
+  "brand": "LiftMaster",
+  "cat": "hardware",
+  "en": "Q401 K-001A5872",
+  "d": "K-001A5872 LiftMaster Control Board for 1HP Swing and Slide Gate Operators (SL-3000UL And CSW-200), also known as: Q401A, Q401"
+ },
+ {
+  "qb": "QB-292",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "intercom",
+  "en": "LiftMaster Smart Telephone/Video Entry System (CAPXS)",
+  "d": "CAPXS LiftMaster Smart Video Intercom, Powered by myQ, 5\" color touch screen with 720P display, records video in 1080P Resolution, 25FPS, 135 Directional Field of View, IP54 Weatherproof rate Enclosure, Wiegand Input (26"
+ },
+ {
+  "qb": "QB-562",
+  "sku": "LA400DC",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LA400DC LiftMaster",
+  "d": "Liftmaster LA400DC Residential 24vdc Primary Arm."
+ },
+ {
+  "qb": "QB-579",
+  "sku": "CSL24U",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LiftMaster Cover Kit, Gray, CSL24U, includes Front and Back Covers",
+  "d": "K77-37852 LiftMaster Cover Kit, Gray, CSL24U, includes Front and Back Covers, Labels, Keys, and Lock Assembly."
+ },
+ {
+  "qb": "QB-905",
+  "sku": "LA500",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "LiftMaster Metal Control Box for LA500 K74-39309-1",
+  "d": null
+ },
+ {
+  "qb": "QB-513",
+  "sku": "K77-39426",
+  "brand": "LiftMaster",
+  "cat": "op",
+  "en": "Liftmaster Operator Cover (K77-39426 )",
+  "d": "K77-39426 LiftMaster Operator Cover, Gray with Labels, Keys and Lock Assembly for CSL24UL."
+ },
+ {
+  "qb": "QB-297",
+  "sku": "K20-1050B-1RL",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "K20-1050B-1RL",
+  "d": "LiftMaster Electric Motor 1/2HP, Single Phase, 115V, includes Capacitor, for CSW-200 and SL-3000 Operators, Note: Pre 2016 Units only (2 Required for 1HP Operators)"
+ },
+ {
+  "qb": "QB-394",
+  "sku": "20W33A",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "LiftMaster 33-AH 12V Solar Kit (20W33A)",
+  "d": "20W33A LiftMaster 33-AH 12V Solar Kit, Includes (1) 20W 12V Panel (SP20W12V), (1) 33-AH Battery, (1) Solar Battery Harness (K94-37236). \nKit Components:\n* SP20W12V LiftMaster Solar Panel, 20 Watt 12V, for models CSW24V, "
+ },
+ {
+  "qb": "QB-421",
+  "sku": "DC2000CSW",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "LiftMaster Power Back-up Unit CSW200 (DC2000CSW)",
+  "d": "LiftMaster Power Back-up Unit CSW200"
+ },
+ {
+  "qb": "QB-395",
+  "sku": "LA400XL20W",
+  "brand": "LiftMaster",
+  "cat": "power",
+  "en": "Liftmaster LA400XL20W Solar KIT (LA400XL20W)",
+  "d": "LiftMaster LA400XL20W Solar kit, Includes LA400DC Arm, Control Box (XLSOLARCONTUL), Solar Harness (K94-37236), 2 Solar Panels (SP10W12V), Retro Reflective Monitored Photo Eye (LMRRUL), 2 Batteries (A12330SGLPK), Battery "
+ },
+ {
+  "qb": "QB-985",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "remote",
+  "en": "LIFTMASTER PPLV1-10 One Button Visor Transmitter",
+  "d": "PPLV1-10 LiftMaster Transmitter Passport Lite, 1-Button Remote Control with SEC 2.0 (Pack Of 10), compatible with 850LM, 860LM, PPWR, STAR1000 Receivers"
+ },
+ {
+  "qb": "QB-253",
+  "sku": "",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "LMRRUL LiftMaster Monitored Retro-reflective Photoeye",
+  "d": "LiftMaster LMRRUL Monitored Retro-reflective PhotoEye w/ heater. Long Range Sensing distancee of up to 50 ft, . Warranty 2 years. Includes: Brackets, hardware and 10ft wire and hoods."
+ },
+ {
+  "qb": "QB-970",
+  "sku": "S504AL",
+  "brand": "LiftMaster",
+  "cat": "safety",
+  "en": "LiftMaster S504AL Small Profile Edge w/ Alum Chan 4 ft",
+  "d": "S504AL LiftMaster 4ft Monitored Resistive Edge, Small Profile, with Aluminum Channel, meets 2016 325 UL requirement, IP65 rated"
+ },
+ {
+  "qb": "QB-1034",
+  "sku": "V40XW",
+  "brand": "Lockey",
+  "cat": "lock",
+  "en": "Lockey Detex Panic BAR Weatherized (V40XW)",
+  "d": "Lockey Detex V40XW Grade 1 Weatherized Rim Exit Device. Heavy-Duty panic bar engineered for exterior gates/doors. MIL-STD 810F certified for rain & salt fog resistance."
+ },
+ {
+  "qb": "QB-886",
+  "sku": "TB100",
+  "brand": "Lockey",
+  "cat": "lock",
+  "en": "Lockey Turtle Back TB100 Hydraulic Gate Closer",
+  "d": null
+ },
+ {
+  "qb": "QB-726",
+  "sku": "",
+  "brand": "Lockey",
+  "cat": "lock",
+  "en": "Lockey USA 2835-MGDC Double Combination (marine Grade)",
+  "d": "Lockey USA 2835 Digital Door Lock with a programmable passcode. Lever Handle on inside/outside. Double Combination - Marine Grade finished."
+ },
+ {
+  "qb": "QB-166",
+  "sku": "",
+  "brand": "MK Battery",
+  "cat": "power",
+  "en": "MK Battery 8AU1H",
+  "d": "MK Battery 8AU1H. Maintenance-Free Rechargeable Sealed AGM battery 32AH 12V. Standby use: 3-5 years (ideal for telemetry, remote monitoring, and UPS backup). Cyclic Use: Dual-purpose high-rate performance and deep cycle "
+ },
+ {
+  "qb": "QB-461",
+  "sku": "",
+  "brand": "Mighty Mule",
+  "cat": "remote",
+  "en": "Allstar 9931T-318 Clicker",
+  "d": "Allstar 9931T compatible visor style remote control from Transmitter Solutions can replace any Allstar/Allister/Pulsar 318 MHz remote control w/9 (+/0/-) dip switches. 318 MHz frequency gate or garage door remote transmi"
+ },
+ {
+  "qb": "QB-908",
+  "sku": "SD200V",
+  "brand": "Nice / Linear",
+  "cat": "access",
+  "en": "SlideDriverII-SD200V HySecurity Hydraulic Industrial Slide Gate Operator",
+  "d": "SlideDriverII-SD200V HySecurity Hydraulic Industrial Slide Gate Operator with VFD Motor Control, 5HP (4HP with DC Option), Continuous Duty, Max Gate Capacity 20000lbs, 1200lb Pull Force, Adjustable Travel Speed, ETL List"
+ },
+ {
+  "qb": "QB-514",
+  "sku": "",
+  "brand": "Nice / Linear",
+  "cat": "hardware",
+  "en": "Nice Actuator ARM KIT 912L-2",
+  "d": "HySecurity Secondary arm for Titan12L, T310-AC, or T310-SLR.  12V, 42F\nw/encoder, 42 ft harness & mounting hardware."
+ },
+ {
+  "qb": "QB-1042",
+  "sku": "",
+  "brand": "Nice / Linear",
+  "cat": "op",
+  "en": "Nice HySecurity SwingSmart 535 Swing Gate Operator",
+  "d": "The SwingSmart 535 is built to move swing gates up to 1,500 lbs and 50 feet with ease, combining strength with safety. Its cast steel arm with integral pinch point protection ensures secure operation while the 24V brushl"
+ },
+ {
+  "qb": "QB-427",
+  "sku": "",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Apollo 1500 LA System Single Gate Kit",
+  "d": "Nice Apollo 1500 LA System Single Gate Kit, 816-1 Actuator Arm And CBOX636 Control Box, Battery Operated, 12VDC, Max Gate Weight 600lbs, Max Gate Length 16', Nice 318N Receiver and ABF/A Antenna Kit Included, Battery & C"
+ },
+ {
+  "qb": "QB-456",
+  "sku": "MCS109920",
+  "brand": "Nice / Linear",
+  "cat": "remote",
+  "en": "Nice Linear Multi-code Gate Receiver MCS109920",
+  "d": "MCS109920 1099-20 Linear Receiver Multi-Code 300MHz, 1-Channel, Coaxial, 10 DIP Switches, 115 VAC, 2 Wire, Includes 24VAC Transformer and Whip Antenna, Compatible with 300MHz Multi-Code Transmitters (50 ft)."
+ },
+ {
+  "qb": "QB-510",
+  "sku": "HD25",
+  "brand": "Nice / Linear",
+  "cat": "safety",
+  "en": "HySecurity SlideSmart HD25",
+  "d": "SLGO HD cyles up to 2,500lb 50ft Open/Close speed set independently, choose 0.75, 1 or 1.25 ft/s (23, 30 or 38 cm/s)* Robust zinc rich primer chassis w/black powder coated steel cover. Pad or post mount. *Speed setting c"
+ },
+ {
+  "qb": "QB-422",
+  "sku": "BLSW1016",
+  "brand": "Platinum",
+  "cat": "hardware",
+  "en": "PLATINUM SWING GATE OPERATOR BLSW1016 (Don't forget arm)",
+  "d": "BLSW1016 Platinum Swing Gate Operator. Brushless 1000 lbs. 16' / 1400 lbs. 12'"
+ },
+ {
+  "qb": "QB-535",
+  "sku": "BLSL840",
+  "brand": "Platinum",
+  "cat": "hardware",
+  "en": "Platinum Idler Pulley Wheel for BLSL840, BLSL2250.(ID-WHL-SM)",
+  "d": "Platinum Idler Pulley Wheel for BLSL840, BLSL2250."
+ },
+ {
+  "qb": "QB-289",
+  "sku": "BLSW814",
+  "brand": "Platinum",
+  "cat": "hardware",
+  "en": "PLATINUM SWING GATE OPERATOR BLSW814 (Don't forget ARM)",
+  "d": "Platinum BLSW814 Swing -  OPERATOR ONLY **DONT FORGET ARM**"
+ },
+ {
+  "qb": "QB-685",
+  "sku": "GOC-4200",
+  "brand": "Platinum",
+  "cat": "hardware",
+  "en": "Platinum GOC-4200 Board for ACTP715 & UGP712",
+  "d": null
+ },
+ {
+  "qb": "QB-379",
+  "sku": "MAG24-800",
+  "brand": "Platinum",
+  "cat": "lock",
+  "en": "Platinum Maglock MAG24-800",
+  "d": "Platinum Maglock Max 800 lb."
+ },
+ {
+  "qb": "QB-455",
+  "sku": "PS-350",
+  "brand": "Platinum",
+  "cat": "power",
+  "en": "Platinum Power Supply PS-350",
+  "d": "Platinum Power Supply  PS-350 for all Platinum new models, except BLSL3060 \n & BLSW2212."
+ },
+ {
+  "qb": "QB-142",
+  "sku": "BLGOC-2400",
+  "brand": "Platinum",
+  "cat": "safety",
+  "en": "BLGOC-2400 LDR",
+  "d": "BLGOC-2400LDR Platinum BLGOC-2400 Loop Board Only for BLSL840"
+ },
+ {
+  "qb": "QB-81",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "access",
+  "en": "Ramset Firebox - PAD Lock Type",
+  "d": "Ramset Firebox Pad Lock Type"
+ },
+ {
+  "qb": "QB-496",
+  "sku": "800-20-20",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "800-20-20 Ramset Switch Foot Pedal (R100,R1000,R5500)",
+  "d": "800-20-20 Ramset Switch, Foot Pedal [R100,R1000,R5500]"
+ },
+ {
+  "qb": "QB-770",
+  "sku": "800-83-28",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "800-83-28 RAMSET GUIDE ROLLER - BLACK - 2x6\" W/ UL TYPE BRACKET",
+  "d": null
+ },
+ {
+  "qb": "QB-199",
+  "sku": "800-52-30",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "RAMSET CHAIN BOLT 1/2\" 13 x 3 1/4\" (800-52-30)",
+  "d": "Ramset Chain Tensioner Bolt 1/2\" 13 x 3 1/4\" for slide gate operators (RAM 50/100/1000/3000/5000 series). Specs: 1/2'' - 13 UNC thread, 3 1/4'' lenght. Part Number: 800-52-30."
+ },
+ {
+  "qb": "QB-573",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "Ramset Control Board - DC Driver",
+  "d": "Ramset Control Board, DC Driver Board."
+ },
+ {
+  "qb": "QB-775",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "Ramset Guide Roller - White - 2x6\" w/ \"C\" Bracket 800-83-33",
+  "d": null
+ },
+ {
+  "qb": "QB-769",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "Ramset Guide Roller w/ \"U\" Bracket - White 800-83-62",
+  "d": "Ramset Guide Roller - White - 2x6\" w/ \"U\" Bracket"
+ },
+ {
+  "qb": "QB-208",
+  "sku": "R100",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "Ramset Limit Shaft Assembly [R100]",
+  "d": null
+ },
+ {
+  "qb": "QB-300",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "Ramset Limit Switch NUT 800-20-50",
+  "d": "Ramset limit switch nut - 5/8'' [R50,R100, R5000, R2000s]"
+ },
+ {
+  "qb": "QB-409",
+  "sku": "800-83-30",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "800-83-30 Ramset Guide Roller Assembly - 4\" Black",
+  "d": "800-83-30 Ramset Guide Roller Assembly - Black 4''"
+ },
+ {
+  "qb": "QB-52",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "Ramset Chain #41",
+  "d": "Chain #41, 10 Feet, includes 2 master links, nickel plated steel"
+ },
+ {
+  "qb": "QB-459",
+  "sku": "R100-R1000",
+  "brand": "Ramset",
+  "cat": "hardware",
+  "en": "Ramset Motor C-face - 120VAC 1/2HP [R100-R1000]",
+  "d": "RAMSET MOTOR C-FACE - 120VAC 1/2HP [R100-R1000] (800-04-00)"
+ },
+ {
+  "qb": "QB-515",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "op",
+  "en": "RAM 100 DC",
+  "d": "RAMSET RAM100 DC Ramset Slide Gate Operator, Max Gate Weight: 1800lbs, Max Gate Length: 35', Brushless, 1/2HP, 24VDC, 13 AMPS, Pad Mount, 20 Feet of #41 NP Chain included, Emergency Foot Pedal Release, also known as 800-"
+ },
+ {
+  "qb": "QB-243",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "op",
+  "en": "RAM 1000 ETL (7TH Edition) W/photoeyes",
+  "d": "Ramset RAM 1000 ETL 7th Gen w/2 photo eyes. 1/2 HP"
+ },
+ {
+  "qb": "QB-251",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "op",
+  "en": "RAM 5500 ETL",
+  "d": "Ramset RAM5500 ETL (7TH EDITION) 3/4HP"
+ },
+ {
+  "qb": "QB-903",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "op",
+  "en": "Ramset RAM 5700 - 3/4 HP Intl",
+  "d": "RAM 5700- 3/4 HP SLIDE GATE OPERATOR- INTL120VAC.. S/N:"
+ },
+ {
+  "qb": "QB-1012",
+  "sku": "",
+  "brand": "Ramset",
+  "cat": "safety",
+  "en": "RAMSET ALL SECURE DC *RAIL DRIVE* w/ Photoeyes",
+  "d": "800-99-09 RAMSET ALL SECURE DC *RAIL DRIVE* w/ Photoeyes"
+ },
+ {
+  "qb": "QB-612",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "access",
+  "en": "Seco-larm Single-gang Mortise Cylinder KEY Switch W/leds - Momentary",
+  "d": "Momentary Single-Gang Mortise Cylinder Key Switch with LEDs: Keyed mortise cylinder (included with 2 keys), Mortise cylinder removable for ease of keying, Flush mount, Chrome-plated aluminum back cover fits to single-gan"
+ },
+ {
+  "qb": "QB-633",
+  "sku": "SECO-LARMSTAINLESSSTEEL",
+  "brand": "Seco-Larm",
+  "cat": "hardware",
+  "en": "Seco-larmstainlesssteel Push TO Exit Button",
+  "d": "SD-7202GC-PEQ Seco-Larm Stainless-Steel (Metal Case), Single-Gang Faceplate, Large 2 Square, Illuminated, Momentary Push Button. Five Color-Coded, 12-inch, AGW 18 Wire Leads With Easy-to-attach Spade Lugs for Fast Instal"
+ },
+ {
+  "qb": "QB-571",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "lock",
+  "en": "SECO-LARM Surface Type Door Closer Size 3",
+  "d": "SD-C131-SQ Seco-Larm Door Closer. Size 3, door weight up to 140-lbs (65kg). Adjustable sweep and latch speed, anodized aluminum body, silver finish, and forged steel arms, includes mounting hardware, 1 year warranty."
+ },
+ {
+  "qb": "QB-373",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "lock",
+  "en": "Seco-larm SD-998C-D3AQ 1/2'' Electric RIM Strike",
+  "d": "Seco-Larm SD-998C-D3AQ 1/2″ Tamper-Resistant Electric Rim Strike. 12/24 VDC Operating voltage."
+ },
+ {
+  "qb": "QB-287",
+  "sku": "SECO-LARM",
+  "brand": "Seco-Larm",
+  "cat": "remote",
+  "en": "Seco-larm Iluminated Push TO Exit Button SD-862T-GWSQ",
+  "d": "Seco-Larm 2\" Illuminated Push To Exit Button With Built In RF Transmitter, Powered By 9VDC Battery Included, ABS Plastic Single Gang Plate Included"
+ },
+ {
+  "qb": "QB-780",
+  "sku": "SOL-SPM060M-N",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "AMERESCO/SOLARTECH MONOCRYSTALLINE SOLAR PANEL MODULE 60W - 12V w/ 18 AWG wire (SOL-SPM060M-N)",
+  "d": "SOL-SPM060M-N Solartech Monocrystalline Solar Panel Module 60W - 12V w/ 18 AWG wire."
+ },
+ {
+  "qb": "QB-777",
+  "sku": "SOL-SPM075M-WP-F",
+  "brand": "Solartech",
+  "cat": "power",
+  "en": "Ameresco/solartech Monocrystalline Solar Panel Module 75W - 24V. (SOL-SPM075M-WP-F)",
+  "d": "SOL-SPM075M-WP-F Solartech Monocrystalline Solar Panel Module 75W - 24V, 68 Cell."
+ },
+ {
+  "qb": "QB-502",
+  "sku": "",
+  "brand": "US Automatic",
+  "cat": "hardware",
+  "en": "Automatic Patriot Control Board - Green 500016",
+  "d": "500016 US Automatic Patriot Control Board - Green"
+ },
+ {
+  "qb": "QB-444",
+  "sku": "",
+  "brand": "Viking",
+  "cat": "op",
+  "en": "Viking K-2",
+  "d": "Viking K-2 Residential Slide Gate Operator. Max Gate Capacity: 700 lbs/ 30'. Operational Voltage: 24 VDC. Battery Backup included & 25 ft #40 Nickel Coated Chain. Compatible w/Viking Wireless Products. 3 years warranty."
+ }
+]
