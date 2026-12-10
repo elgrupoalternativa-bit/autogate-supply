@@ -65,7 +65,7 @@ try {
 async function refrescarCatalogo() {
   if (!PANEL_SECRET) return;
   try {
-    const r = await fetch(PANEL_URL, { headers: { 'x-n8n-secret': PANEL_SECRET }, signal: AbortSignal.timeout(20000) });
+    const r = await fetch(PANEL_URL, { headers: { 'x-catalogo-secret': PANEL_SECRET }, signal: AbortSignal.timeout(20000) });
     const j = await r.json();
     if (!j.ok || !Array.isArray(j.productos) || j.productos.length < 100) throw new Error('catalogo raro: ' + (j.error || j.productos?.length));
     const m = {};
@@ -77,10 +77,20 @@ async function refrescarCatalogo() {
 refrescarCatalogo(); setInterval(refrescarCatalogo, 6 * 3600 * 1000);
 
 // ---------- correo via n8n ----------
+// Cuentas de PRUEBA: correo @example.com (nunca es real). Sus correos le llegan a Ricardo y se borran solas en 1 hora.
+const esPrueba = correo => /@example\.com$/i.test(String(correo || ''));
+function limpiarPruebas() {
+  const n = db.contratistas.length;
+  db.contratistas = db.contratistas.filter(c => !(esPrueba(c.correo) && Date.now() - c.creado > 3600e3));
+  if (db.contratistas.length !== n) guardar();
+}
+setInterval(limpiarPruebas, 600e3).unref();
+
 async function n8n(body) {
-  const headers = { 'Content-Type': 'application/json', 'x-ags-clave': N8N_CLAVE, origin: PRUEBA ? 'http://localhost:3910' : 'https://autogatesupply.net' };
+  const prueba = PRUEBA || esPrueba(body.correo);
+  const headers = { 'Content-Type': 'application/json', 'x-ags-clave': N8N_CLAVE, origin: prueba ? 'http://localhost:3910' : 'https://autogatesupply.net' };
   try {
-    const r = await fetch(N8N, { method: 'POST', headers, body: JSON.stringify({ ...body, prueba: PRUEBA || undefined }), signal: AbortSignal.timeout(20000) });
+    const r = await fetch(N8N, { method: 'POST', headers, body: JSON.stringify({ ...body, prueba: prueba || undefined }), signal: AbortSignal.timeout(20000) });
     return r.ok;
   } catch (e) { console.error('n8n:', e.message); return false; }
 }
@@ -231,7 +241,7 @@ async function aprobarPost(req, res) {
   c.estado = 'aprobado'; c.codigo = hash(normCodigo(codigo)); c.tokA = null; c.decidido = Date.now(); c.sesiones = []; guardar();
   const ticket = azar(24);
   tickets.set(hash(ticket), { id: c.id, codigo, vence: Date.now() + 15 * 60e3 });
-  const enviado = await n8n(PRUEBA ? { tipo: 'acceso', lang: c.lang, nombre: c.nombre, wa: c.wa, correo: c.correo, codigo }
+  const enviado = await n8n(PRUEBA || esPrueba(c.correo) ? { tipo: 'acceso', lang: c.lang, nombre: c.nombre, wa: c.wa, correo: c.correo, codigo }
                                    : { tipo: 'acceso', lang: c.lang, nombre: c.nombre, wa: c.wa, ticket });
   const wa = `https://wa.me/${c.wa.replace(/\D/g, '')}?text=${encodeURIComponent(textoWa(c, codigo))}`;
   return html(res, 200, marco('Aprobado', `<h1 style="color:#0b6634">Cuenta aprobada</h1>${datosTabla(c)}
