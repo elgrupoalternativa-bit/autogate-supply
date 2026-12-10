@@ -62,15 +62,32 @@ try {
   const P = JSON.parse(pagina.match(/const P=(\[.*?\]);/s)[1]);
   for (const q of P) if (typeof q.pub === 'number') preciosPro[q.id] = Math.round(q.pub / (1 + PCT_PUBLICO / 100) * (1 + PCT_CONTRATISTA / 100) * 100) / 100;
 } catch (e) { console.error('no pude leer los precios de la pagina:', e.message); }
+let paginaFresca = null;   // index.html con precios y existencia del dia (si hay llave del panel)
 async function refrescarCatalogo() {
   if (!PANEL_SECRET) return;
   try {
     const r = await fetch(PANEL_URL, { headers: { 'x-catalogo-secret': PANEL_SECRET }, signal: AbortSignal.timeout(20000) });
     const j = await r.json();
     if (!j.ok || !Array.isArray(j.productos) || j.productos.length < 100) throw new Error('catalogo raro: ' + (j.error || j.productos?.length));
-    const m = {};
-    for (const p of j.productos) if (p.sku && typeof p.precio_contratista === 'number') m[String(p.sku).toLowerCase()] = p.precio_contratista;
+    const m = {}, porSku = {};
+    for (const p of j.productos) if (p.sku) {
+      porSku[String(p.sku).toLowerCase()] = p;
+      if (typeof p.precio_contratista === 'number') m[String(p.sku).toLowerCase()] = p.precio_contratista;   // tal cual, sin recalcular
+    }
     preciosPro = m; preciosFuente = 'panel ' + (j.actualizado_at || '');
+    // la pagina publica toma del mismo catalogo el precio publico y si hay existencia (sin cantidades)
+    try {
+      const base = fs.readFileSync(path.join(AQUI, 'index.html'), 'utf8');
+      const mm = base.match(/const P=(\[.*?\]);/s);
+      const P = JSON.parse(mm[1]); let n = 0;
+      for (const q of P) {
+        const c = porSku[String(q.qb || '').toLowerCase()]; if (!c) continue;
+        if (typeof c.precio_publico === 'number') { q.pub = c.precio_publico; n++; }
+        q.stock = c.disponible === true ? 1 : c.disponible === false ? 0 : null;
+      }
+      paginaFresca = base.slice(0, mm.index) + 'const P=' + JSON.stringify(P) + ';' + base.slice(mm.index + mm[0].length);
+      console.log('pagina con el catalogo del panel:', n, 'precios publicos');
+    } catch (e) { console.error('no pude armar la pagina fresca:', e.message); }
     console.log('catalogo del panel:', Object.keys(m).length, 'precios de contratista');
   } catch (e) { console.error('no pude leer el catalogo del panel:', e.message); }
 }
@@ -214,7 +231,7 @@ async function api(req, res, url) {
     return json(res, 200, { ok: true, correo: c.correo, nombre: c.nombre, empresa: c.empresa, lang: c.lang, codigo: tk.codigo });
   }
 
-  if (ruta === '/api/salud') return json(res, 200, { ok: true, contratistas: db.contratistas.filter(c => c.estado === 'aprobado').length, precios: Object.keys(preciosPro).length, fuente: preciosFuente });
+  if (ruta === '/api/salud') return json(res, 200, { ok: true, paginaFresca: !!paginaFresca, contratistas: db.contratistas.filter(c => c.estado === 'aprobado').length, precios: Object.keys(preciosPro).length, fuente: preciosFuente });
   return json(res, 404, { ok: false });
 }
 
@@ -261,6 +278,10 @@ function estatico(req, res, url) {
   if (!f.startsWith(PUBLICO + path.sep)) { res.writeHead(400); return res.end(); }
   fs.stat(f, (err, st) => {
     const archivo = (!err && st.isFile()) ? f : path.join(PUBLICO, 'index.html');
+    if (paginaFresca && archivo === path.join(PUBLICO, 'index.html')) {
+      res.writeHead(200, { ...SEG, 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache' });
+      return res.end(req.method === 'HEAD' ? undefined : paginaFresca);
+    }
     const ext = path.extname(archivo).toLowerCase();
     const cache = ext === '.html' ? 'no-cache' : 'public, max-age=604800';
     res.writeHead(200, { ...SEG, 'Content-Type': TIPOS[ext] || 'application/octet-stream', 'Cache-Control': cache });
