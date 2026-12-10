@@ -281,6 +281,7 @@ function estatico(req, res, url) {
   const f = path.normalize(path.join(PUBLICO, permitido ? p : '/index.html'));
   if (!f.startsWith(PUBLICO + path.sep)) { res.writeHead(400); return res.end(); }
   fs.stat(f, (err, st) => {
+    if ((err || !st.isFile()) && p.startsWith('/assets/')) { res.writeHead(404, { ...SEG, 'Cache-Control': 'no-store' }); return res.end(); }   // una imagen que falta no devuelve la pagina
     const archivo = (!err && st.isFile()) ? f : path.join(PUBLICO, 'index.html');
     if (paginaFresca && archivo === path.join(PUBLICO, 'index.html')) {
       res.writeHead(200, { ...SEG, 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache' });
