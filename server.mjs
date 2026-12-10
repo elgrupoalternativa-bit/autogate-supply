@@ -55,12 +55,12 @@ const normCorreo = c => String(c || '').trim().toLowerCase();
 // 2) mientras tanto, o si el panel falla: se calcula desde el precio publico de la pagina (publico = QB + 30 %).
 //    El repositorio es PUBLICO: por eso ningun archivo con precios de contratista vive en el repo.
 const PCT_PUBLICO = 30;
-let preciosPro = {};
+let preciosPro = {}, preciosInst = {};   // contratista = QB +17,4 %; instalador = QB tal cual (Nayra, 10-dic)
 let preciosFuente = 'calculado desde la pagina';
 try {
   const pagina = fs.readFileSync(path.join(AQUI, 'index.html'), 'utf8');
   const P = JSON.parse(pagina.match(/const P=(\[.*?\]);/s)[1]);
-  for (const q of P) if (typeof q.pub === 'number') preciosPro[q.id] = Math.round(q.pub / (1 + PCT_PUBLICO / 100) * (1 + PCT_CONTRATISTA / 100) * 100) / 100;
+  for (const q of P) if (typeof q.pub === 'number') { const qb = q.pub / (1 + PCT_PUBLICO / 100); preciosPro[q.id] = Math.round(qb * (1 + PCT_CONTRATISTA / 100) * 100) / 100; preciosInst[q.id] = Math.round(qb * 100) / 100; }
 } catch (e) { console.error('no pude leer los precios de la pagina:', e.message); }
 let paginaFresca = null;   // index.html con precios y existencia del dia (si hay llave del panel)
 async function refrescarCatalogo() {
@@ -69,12 +69,13 @@ async function refrescarCatalogo() {
     const r = await fetch(PANEL_URL, { headers: { 'x-catalogo-secret': PANEL_SECRET }, signal: AbortSignal.timeout(20000) });
     const j = await r.json();
     if (!j.ok || !Array.isArray(j.productos) || j.productos.length < 100) throw new Error('catalogo raro: ' + (j.error || j.productos?.length));
-    const m = {}, porSku = {};
+    const m = {}, mi = {}, porSku = {};
     for (const p of j.productos) if (p.sku) {
       porSku[String(p.sku).toLowerCase()] = p;
       if (typeof p.precio_contratista === 'number') m[String(p.sku).toLowerCase()] = p.precio_contratista;   // tal cual, sin recalcular
+      if (typeof p.precio_instalador === 'number') mi[String(p.sku).toLowerCase()] = p.precio_instalador;
     }
-    preciosPro = m; preciosFuente = 'panel ' + (j.actualizado_at || '');
+    preciosPro = m; preciosInst = mi; preciosFuente = 'panel ' + (j.actualizado_at || '');
     // la pagina publica toma del mismo catalogo el precio publico y si hay existencia (sin cantidades)
     try {
       const base = fs.readFileSync(path.join(AQUI, 'index.html'), 'utf8');
@@ -167,7 +168,7 @@ const marco = (titulo, dentro) => `<!doctype html><html lang="es"><head><meta ch
 .cod{font:700 30px monospace;letter-spacing:3px;background:#eef1f7;border-radius:10px;padding:12px 16px;display:inline-block;margin:8px 0}p.s{color:#555;font-size:15px}</style></head><body><main><div class="c">${dentro}</div></main></body></html>`;
 function datosTabla(c) {
   const f = (k, v) => v ? `<tr><td>${k}</td><td><b>${esc(v)}</b></td></tr>` : '';
-  return `<table>${f('Empresa', c.empresa)}${f('Nombre', c.nombre)}${f('Correo', c.correo)}${f('WhatsApp', c.wa)}${f('Licencia CSLB', c.licencia)}${f('Permiso de reventa', c.permiso)}${f('Pidió la cuenta', new Date(c.creado).toLocaleString('es-US', { timeZone: 'America/Los_Angeles', dateStyle: 'medium', timeStyle: 'short' }))}</table>`;
+  return `<table>${f('Cuenta', c.tipo ? (c.tipo === 'instalador' ? 'Instalador' : 'Contratista') : '')}${f('Empresa', c.empresa)}${f('Nombre', c.nombre)}${f('Correo', c.correo)}${f('WhatsApp', c.wa)}${f('Licencia CSLB', c.licencia)}${f('Permiso de reventa', c.permiso)}${f('Pidió la cuenta', new Date(c.creado).toLocaleString('es-US', { timeZone: 'America/Los_Angeles', dateStyle: 'medium', timeStyle: 'short' }))}</table>`;
 }
 function textoWa(c, codigo) {
   const es = c.lang !== 'en';
@@ -185,7 +186,7 @@ async function api(req, res, url) {
     const d = await cuerpo(req);
     if (d.hp) return json(res, 200, { ok: true });
     const c = { nombre: t(d.nombre, 120), empresa: t(d.empresa, 120), correo: normCorreo(t(d.correo, 160)), wa: t(d.wa, 30).replace(/[^\d+]/g, ''),
-      licencia: t(d.licencia, 60), permiso: t(d.permiso, 60), lang: d.lang === 'en' ? 'en' : 'es' };
+      licencia: t(d.licencia, 60), permiso: t(d.permiso, 60), lang: d.lang === 'en' ? 'en' : 'es', pide: d.cuenta === 'instalador' ? 'instalador' : 'contratista' };
     if (!c.nombre || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c.correo) || c.wa.replace(/\D/g, '').length < 8) return json(res, 422, { ok: false, error: 'faltan datos' });
     let reg = db.contratistas.find(x => x.correo === c.correo);
     if (reg && reg.estado === 'aprobado') return json(res, 200, { ok: true, yaAprobado: true });
@@ -194,7 +195,7 @@ async function api(req, res, url) {
     Object.assign(reg, c, { estado: 'pendiente', tokA: hash(tokA), actualizado: Date.now() });
     guardar();
     if (PRUEBA) fs.writeFileSync(path.join(DATOS, 'prueba-enlace.txt'), `${BASE}/aprobar?t=${tokA}`);   // solo en el computador
-    const ok = await n8n({ tipo: 'contratista', ...c, aprobar_url: `${BASE}/aprobar?t=${tokA}` });
+    const ok = await n8n({ tipo: 'contratista', ...c, cuenta: c.pide, aprobar_url: `${BASE}/aprobar?t=${tokA}` });
     return json(res, 200, { ok: true, correo: ok });
   }
 
@@ -215,7 +216,8 @@ async function api(req, res, url) {
   if (ruta === '/api/yo' && req.method === 'GET') {
     const c = sesion(req);
     if (!c) return json(res, 200, { ok: false });
-    return json(res, 200, { ok: true, nombre: c.nombre, empresa: c.empresa, precios: preciosPro });
+    const inst = c.tipo === 'instalador';
+    return json(res, 200, { ok: true, nombre: c.nombre, empresa: c.empresa, tipo: inst ? 'instalador' : 'contratista', precios: inst ? preciosInst : preciosPro });
   }
 
   if (ruta === '/api/salir' && req.method === 'POST') {
@@ -231,7 +233,7 @@ async function api(req, res, url) {
     return json(res, 200, { ok: true, correo: c.correo, nombre: c.nombre, empresa: c.empresa, lang: c.lang, codigo: tk.codigo });
   }
 
-  if (ruta === '/api/salud') return json(res, 200, { ok: true, paginaFresca: !!paginaFresca, contratistas: db.contratistas.filter(c => c.estado === 'aprobado').length, precios: Object.keys(preciosPro).length, fuente: preciosFuente });
+  if (ruta === '/api/salud') return json(res, 200, { ok: true, paginaFresca: !!paginaFresca, preciosInst: Object.keys(preciosInst).length, contratistas: db.contratistas.filter(c => c.estado === 'aprobado').length, precios: Object.keys(preciosPro).length, fuente: preciosFuente });
   return json(res, 404, { ok: false });
 }
 
@@ -241,8 +243,9 @@ async function aprobar(req, res, url) {
   if (!c) return html(res, 404, marco('Enlace vencido', '<h1>Este enlace ya no sirve</h1><p>Puede que esa solicitud ya se haya aprobado o rechazado. Si tienes dudas, escríbenos.</p>'));
   {
     return html(res, 200, marco('Aprobar contratista', `<h1>Contratista que pide su cuenta</h1>${datosTabla(c)}
-      <p class="s">Antes de aprobarlo, verifica su licencia y su permiso de reventa en el registro de California. Al aprobarlo verá su precio de contratista (QuickBooks + ${PCT_CONTRATISTA} %).</p>
-      <form method="post"><input type="hidden" name="t" value="${esc(tok)}"><button class="b ok" name="accion" value="aprobar">Aprobar cuenta</button><button class="b no" name="accion" value="rechazar">Rechazar</button></form>`));
+      <p>Pide cuenta de: <b>${c.pide === 'instalador' ? 'INSTALADOR' : 'CONTRATISTA'}</b></p>
+      <p class="s">Antes de aprobarlo, verifica su licencia y su permiso de reventa en el registro de California. Elige con qué precio entra: <b>instalador</b> = precio de QuickBooks tal cual; <b>contratista</b> = QuickBooks + ${PCT_CONTRATISTA} %.</p>
+      <form method="post"><input type="hidden" name="t" value="${esc(tok)}"><button class="b ok" name="accion" value="aprobar_instalador">Aprobar como instalador</button><button class="b ok" name="accion" value="aprobar">Aprobar como contratista</button><button class="b no" name="accion" value="rechazar">Rechazar</button></form>`));
   }
 }
 
@@ -255,6 +258,7 @@ async function aprobarPost(req, res) {
     return html(res, 200, marco('Rechazado', `<h1>Solicitud rechazada</h1>${datosTabla(c)}<p class="s">No le llega ningún aviso automático. Si quieres explicarle por qué, escríbele por WhatsApp.</p><a class="b ok" href="https://wa.me/${esc(c.wa.replace(/\D/g, ''))}">Escribirle por WhatsApp</a>`));
   }
   const codigo = nuevoCodigo();
+  c.tipo = d.accion === 'aprobar_instalador' ? 'instalador' : 'contratista';
   c.estado = 'aprobado'; c.codigo = hash(normCodigo(codigo)); c.tokA = null; c.decidido = Date.now(); c.sesiones = []; guardar();
   const ticket = azar(24);
   tickets.set(hash(ticket), { id: c.id, codigo, vence: Date.now() + 15 * 60e3 });
