@@ -169,6 +169,7 @@ rep('</style>\n</head>', r'''
 exec(open(os.path.join(AQUI, 'diseno_v2.py'), encoding='utf-8').read())  # vista ancha + celular (8-dic)
 exec(open(os.path.join(AQUI, 'movimiento_v3.py'), encoding='utf-8').read())  # logo animado + video real (10-dic)
 exec(open(os.path.join(AQUI, 'cuentas_v4.py'), encoding='utf-8').read())  # cuentas de contratista (10-dic)
+exec(open(os.path.join(AQUI, 'video_v5.py'), encoding='utf-8').read())  # videos de Nayra de fondo (10-dic)
 
 # ---------- fotos oficiales del fabricante + manual (8-dic) ----------
 # El bloque «Documentos» de la demo mostraba dos botones de mentira: ahora solo sale si hay manual real.

@@ -273,7 +273,7 @@ async function aprobarPost(req, res) {
 }
 
 // ---------- archivos estaticos ----------
-const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.json': 'application/json' };
+const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml', '.json': 'application/json', '.mp4': 'video/mp4' };
 function estatico(req, res, url) {
   let p = decodeURIComponent(url.pathname);
   if (p.endsWith('/')) p += 'index.html';
@@ -289,7 +289,17 @@ function estatico(req, res, url) {
     }
     const ext = path.extname(archivo).toLowerCase();
     const cache = ext === '.html' ? 'no-cache' : 'public, max-age=604800';
-    res.writeHead(200, { ...SEG, 'Content-Type': TIPOS[ext] || 'application/octet-stream', 'Cache-Control': cache });
+    const tipo = TIPOS[ext] || 'application/octet-stream';
+    const rango = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+    if (rango && !err && st.isFile()) {   // el video en iPhone (Safari) exige pedir por partes
+      let ini = rango[1] === '' ? Math.max(0, st.size - Number(rango[2])) : Number(rango[1]);
+      let fin = rango[1] !== '' && rango[2] !== '' ? Math.min(Number(rango[2]), st.size - 1) : st.size - 1;
+      if (ini > fin || ini >= st.size) { res.writeHead(416, { 'Content-Range': `bytes */${st.size}` }); return res.end(); }
+      res.writeHead(206, { ...SEG, 'Content-Type': tipo, 'Cache-Control': cache, 'Accept-Ranges': 'bytes', 'Content-Range': `bytes ${ini}-${fin}/${st.size}`, 'Content-Length': fin - ini + 1 });
+      if (req.method === 'HEAD') return res.end();
+      return fs.createReadStream(archivo, { start: ini, end: fin }).pipe(res);
+    }
+    res.writeHead(200, { ...SEG, 'Content-Type': tipo, 'Cache-Control': cache, 'Accept-Ranges': 'bytes', ...(!err && st.isFile() ? { 'Content-Length': st.size } : {}) });
     if (req.method === 'HEAD') return res.end();
     fs.createReadStream(archivo).pipe(res);
   });

@@ -576,6 +576,23 @@ details.guide ol,details.guide ul{padding-left:20px;margin:10px 0 0}
 .login .sub{margin:4px 0 10px}
 #lgCd{text-transform:uppercase;letter-spacing:.12em;font-weight:700}
 
+/* ---- inicio con video de fondo (v5) ---- */
+html,body{overflow-x:clip}
+.vhero{position:relative;isolation:isolate;padding-block:44px 30px;color:#fff}
+.hbg{position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);overflow:hidden;background:#0d1a38}
+.hbg video{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(5px) saturate(1.35) brightness(.95)}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(9,18,42,.86) 0%,rgba(13,30,74,.7) 40%,rgba(20,55,154,.28) 100%)}
+.vhero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.vhero h1 em{color:#ff9a9a}
+.vhero .heroG>div>p{color:#e4eaf7}
+.vhero .stat{background:rgba(255,255,255,.96)}
+.vhero .trust li{background:#fff;color:var(--ink)}
+.vhero .stats,.vhero .marquee,.vhero .stage{color:var(--ink)}
+.vhero .marquee{margin-bottom:4px}
+.vhero .stage{border-color:rgba(255,255,255,.35);box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+@media (max-width:860px){.vhero{padding-block:26px 22px}.hbg::after{background:linear-gradient(180deg,rgba(9,18,42,.8) 0%,rgba(13,30,74,.68) 50%,rgba(20,55,154,.45) 100%)}}
+@media (prefers-reduced-motion:reduce){.hbg video{display:none}.hbg{background:#0d1a38 url(assets/video/fondo.jpg) center/cover}}
+
 .card .ph img.prod,.mcard .mph img.prod,.sres .mini img.prod{object-fit:contain;background:#fff;padding:6%}
 .card .ph:has(img.prod),.mcard .mph:has(img.prod){background:#fff}
 .mcard .mph{overflow:hidden}.mcard .mph img.prod{height:300px;max-height:300px}
@@ -626,7 +643,8 @@ details.guide ol,details.guide ul{padding-left:20px;margin:10px 0 0}
 </div></div>
 
 <main class="wrap">
-  <div class="hero">
+  <div class="hero vhero">
+   <div class="hbg" aria-hidden="true"><video src="assets/video/fondo.mp4" poster="assets/video/fondo.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
    <div class="heroG"><div>
     <h1 data-t="h1" data-html></h1>
     <p data-t="lead"></p>
@@ -1717,4 +1735,5 @@ $('#proBtn').onclick=()=>{if(PRO){salirCuenta();return}goTab('pros');document.qu
 mountSearch();i18n();
 </script>
 <script>try{cargarCuenta(false)}catch(e){}</script>
+<script>(()=>{const v=document.querySelector('.hbg video');if(!v)return;if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();return}const p=v.play&&v.play();if(p&&p.catch)p.catch(()=>{})})();</script>
 </body></html>
