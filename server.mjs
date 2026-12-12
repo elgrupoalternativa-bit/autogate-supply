@@ -92,7 +92,7 @@ async function refrescarCatalogo() {
     console.log('catalogo del panel:', Object.keys(m).length, 'precios de contratista');
   } catch (e) { console.error('no pude leer el catalogo del panel:', e.message); }
 }
-refrescarCatalogo(); setInterval(refrescarCatalogo, 6 * 3600 * 1000);
+refrescarCatalogo(); setInterval(refrescarCatalogo, 3600 * 1000);   // cada hora (12-dic: el panel cambio precios a .99 y la pagina tardo hasta 6 h en verlos)
 
 // ---------- correo via n8n ----------
 // Cuentas de PRUEBA: correo @example.com (nunca es real). Sus correos le llegan a Ricardo y se borran solas en 1 hora.
