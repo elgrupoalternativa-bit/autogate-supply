@@ -16,7 +16,7 @@ import build as B
 WEBHOOK = 'https://n8n-n8n.jhvkj6.easypanel.host/webhook/autogate-pedidos-6996070c'
 CLAVE = 'ags-63434f5481015a20'   # publica a proposito: el flujo ademas exige el Origin de autogatesupply.net
 MARCAS = ['liftmaster', 'all-o-matic', 'doorking', 'ramset', 'nice', 'linear', 'lockey', 'cartell', 'platinum', 'seco-larm',
-          'emx', 'aes', 'access-one', 'diablo', 'doorbird', 'locinox', 'bd-loops', 'mk-battery', 'ameresco', 'nationwide', 'torxun']
+          'emx', 'aes', 'access-one', 'diablo', 'locinox', 'bd-loops', 'mk-battery', 'ameresco', 'nationwide', 'torxun']
 
 s = open(os.path.join(DEMO, 'plantilla.html'), encoding='utf-8').read()
 
@@ -170,6 +170,7 @@ exec(open(os.path.join(AQUI, 'diseno_v2.py'), encoding='utf-8').read())  # vista
 exec(open(os.path.join(AQUI, 'movimiento_v3.py'), encoding='utf-8').read())  # logo animado + video real (10-dic)
 exec(open(os.path.join(AQUI, 'cuentas_v4.py'), encoding='utf-8').read())  # cuentas de contratista (10-dic)
 exec(open(os.path.join(AQUI, 'video_v5.py'), encoding='utf-8').read())  # videos de Nayra de fondo (10-dic)
+exec(open(os.path.join(AQUI, 'marcas_v6.py'), encoding='utf-8').read())  # marcas segun Nayra (15-dic)
 
 # ---------- fotos oficiales del fabricante + manual (8-dic) ----------
 # El bloque «Documentos» de la demo mostraba dos botones de mentira: ahora solo sale si hay manual real.
@@ -203,6 +204,7 @@ m = re.search(r'const P=(\[.*?\]);', html, re.S)
 P = json.loads(m.group(1))
 nf = nm_ = 0
 for q in P:
+    if q['brand'] in QUITADAS: q['brand'] = 'Otras marcas'   # Nayra no las maneja (15-dic): se venden sin nombrar la marca
     if q['id'] in fotos: q['foto'] = q['id'] + '.webp'; nf += 1
     if q['id'] in man: q['man'] = man[q['id']]; nm_ += 1
 html = html[:m.start(1)] + json.dumps(P, ensure_ascii=False, separators=(',', ':')) + html[m.end(1):]
